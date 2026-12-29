@@ -1,0 +1,766 @@
+===== init.qti.kernel.rc =====
+#=============================================================================
+# Copyright (c) 2019-2022 Qualcomm Technologies, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+#
+# Copyright (c) 2009-2012, 2014-2019, The Linux Foundation. All rights reserved.
+#
+# Redistribution and use in source and binary forms, with or without
+# modification, are permitted provided that the following conditions are met:
+#     * Redistributions of source code must retain the above copyright
+#       notice, this list of conditions and the following disclaimer.
+#     * Redistributions in binary form must reproduce the above copyright
+#       notice, this list of conditions and the following disclaimer in the
+#       documentation and/or other materials provided with the distribution.
+#     * Neither the name of The Linux Foundation nor
+#       the names of its contributors may be used to endorse or promote
+#       products derived from this software without specific prior written
+#       permission.
+#
+# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+# AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+# IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+# NON-INFRINGEMENT ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+# CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+# EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+# PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS;
+# OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+# WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+# OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+# ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+#=============================================================================
+import /vendor/etc/init/hw/init.qti.kernel.test.rc
+
+on early-init
+    # Set the console loglevel to < KERN_WARN
+    # Set the default message loglevel to KERN_INFO
+    write /proc/sys/kernel/printk "4 6 1 7"
+
+    start gki.modprobe
+    start vendor.modprobe
+
+    # Mount tracefs in /sys/kernel/tracing as CONFIG_DEBUG_FS might be
+    # disabled and /sys/kernel/debug/tracing might not be available
+    mount tracefs tracefs /sys/kernel/tracing
+    chmod 0755 /sys/kernel/tracing
+
+    chown root system /dev/kmsg
+    chmod 0620 /dev/kmsg
+
+    write /proc/sys/kernel/sched_boost 1
+
+    write /proc/sys/kernel/firmware_config/force_sysfs_fallback 1
+
+on post-fs
+    wait_for_prop vendor.all.modules.ready 1
+
+    # Create cgroup mount point for memory
+    mkdir /sys/fs/cgroup/memory/bg 0750 root system
+    write /sys/fs/cgroup/memory/bg/memory.swappiness 140
+    write /sys/fs/cgroup/memory/bg/memory.move_charge_at_immigrate 1
+    chown root system /sys/fs/cgroup/memory/bg/tasks
+    chmod 0660 /sys/fs/cgroup/memory/bg/tasks
+
+    # update scheduler tunables
+    write /dev/cpuctl/foreground/cpu.uclamp.sched_boost_no_override 1
+    write /dev/cpuctl/top-app/cpu.uclamp.sched_boost_no_override 1
+    write /dev/cpuctl/background/cpu.uclamp.colocate 0
+    write /dev/cpuctl/foreground/cpu.uclamp.colocate 0
+    write /dev/cpuctl/top-app/cpu.uclamp.colocate 1
+
+    # set aggressive read ahead for dm-0 and dm-1 during boot up
+    write /sys/block/dm-0/queue/read_ahead_kb 2048
+    write /sys/block/dm-1/queue/read_ahead_kb 2048
+    write /sys/block/dm-2/queue/read_ahead_kb 2048
+
+on early-boot
+    # Allow subsystem (modem etc) debugging
+    exec_background u:r:vendor_qti_init_shell_bg:s0 -- /vendor/bin/init.qti.write.sh /sys/kernel/boot_adsp/boot 1
+    exec_background u:r:vendor_qti_init_shell_bg:s0 -- /vendor/bin/init.qti.write.sh /sys/kernel/boot_cdsp/boot 1
+    # remove by luoyongjie1@BSP
+    # exec_background u:r:vendor_qti_init_shell_bg:s0 -- /vendor/bin/init.qti.write.sh /sys/devices/virtual/cvp/cvp/boot 1
+
+on boot
+    # Allow access to dload sysfs node
+    chown root system /sys/kernel/dload/emmc_dload
+    chmod 0660 /sys/kernel/dload/emmc_dload
+    chown root system /dev/block/bootdevice/by-name/ramdump
+    chmod 0660 /dev/block/bootdevice/by-name/ramdump
+    chown root system /sys/kernel/dload/dload_mode
+    chmod 0660 /sys/kernel/dload/dload_mode
+
+    # set the io-scheduler to bfq on all mq support devices
+    write /sys/block/sda/queue/scheduler bfq
+    write /sys/block/sdb/queue/scheduler bfq
+    write /sys/block/sdc/queue/scheduler bfq
+    write /sys/block/sdd/queue/scheduler bfq
+    write /sys/block/sde/queue/scheduler bfq
+    write /sys/block/sdf/queue/scheduler bfq
+    write /sys/block/sdg/queue/scheduler bfq
+    write /sys/block/sdh/queue/scheduler bfq
+    write /sys/class/block/mmcblk0/queue/scheduler bfq
+    write /sys/class/block/mmcblk1/queue/scheduler bfq
+
+    # update io-scheduler tunables
+    write /sys/block/sda/queue/iosched/slice_idle 0
+    write /sys/block/sdb/queue/iosched/slice_idle 0
+    write /sys/block/sdc/queue/iosched/slice_idle 0
+    write /sys/block/sdd/queue/iosched/slice_idle 0
+    write /sys/block/sde/queue/iosched/slice_idle 0
+    write /sys/block/sdf/queue/iosched/slice_idle 0
+    write /sys/block/sdg/queue/iosched/slice_idle 0
+    write /sys/block/sdh/queue/iosched/slice_idle 0
+    write /sys/class/block/mmcblk0/queue/iosched/slice_idle 0
+    write /sys/class/block/mmcblk1/queue/iosched/slice_idle 0
+
+    # Allow access to memory hotplug device attributes
+    chown system system /sys/kernel/mem-offline/anon_migrate
+
+on post-fs-data
+    # Create directory used for dump collection
+    mkdir /data/vendor/ssrdump 0770 root system
+
+on property:persist.sys.ssr.enable_debug=*
+    write /sys/module/subsys_pil_tz/parameters/enable_debug ${persist.sys.ssr.enable_debug}
+
+on property:persist.sys.mba_boot_timeout=*
+    write /sys/module/pil_msa/parameters/pbl_mba_boot_timeout_ms ${persist.sys.mba_boot_timeout}
+
+on property:persist.sys.modem_auth_timeout=*
+    write /sys/module/pil_msa/parameters/modem_auth_timeout_ms ${persist.sys.modem_auth_timeout}
+
+on property:persist.sys.pil_proxy_timeout=*
+    write /sys/module/peripheral_loader/parameters/proxy_timeout_ms ${persist.sys.pil_proxy_timeout}
+
+on property:persist.vendor.ssr.enable_ramdumps=1
+    write /sys/module/subsystem_restart/parameters/enable_ramdumps 1
+
+on property:persist.vendor.ssr.enable_ramdumps=0
+    write /sys/module/subsystem_restart/parameters/enable_ramdumps 0
+
+on property:persist.vendor.sys.rawdump_copy=1
+    write /sys/kernel/dload/emmc_dload 1
+
+on property:persist.vendor.sys.rawdump_copy=0
+    write /sys/kernel/dload/emmc_dload 0
+
+service kernel-boot /vendor/bin/sh /vendor/bin/init.qti.kernel.sh
+    class core
+    user root
+    group root
+    disabled
+    oneshot
+
+service kernel-post-boot /vendor/bin/sh /vendor/bin/init.kernel.post_boot.sh
+    class core
+    user root
+    group root system wakelock graphics
+    disabled
+    oneshot
+
+on property:sys.boot_completed=1
+    write /dev/kmsg "Boot completed "
+    #Reset read ahead for dm-0, dm-1 and dm-2 to 512kb
+    write /sys/block/dm-0/queue/read_ahead_kb 512
+    write /sys/block/dm-1/queue/read_ahead_kb 512
+    write /sys/block/dm-2/queue/read_ahead_kb 512
+    write /proc/sys/vm/page-cluster 0
+    start kernel-boot
+    start kernel-post-boot
+
+on charger
+    start kernel-post-boot
+
+service vendor.msm_irqbalance /vendor/bin/msm_irqbalance -f /system/vendor/etc/msm_irqbalance.conf
+    class core
+    user root
+    group root
+    disabled
+
+service gki.modprobe /vendor/bin/system_dlkm_modprobe.sh
+    class main
+    user root
+    group root system
+    disabled
+    stdio_to_kmsg
+    seclabel u:r:vendor_modprobe:s0
+    oneshot
+
+service vendor.modprobe /vendor/bin/vendor_modprobe.sh
+    class main
+    user root
+    group root system
+    disabled
+    stdio_to_kmsg
+    seclabel u:r:vendor_modprobe:s0
+    oneshot
+===== vendor_modprobe.sh =====
+#! /vendor/bin/sh
+#=============================================================================
+# Copyright (c) 2019-2022 Qualcomm Technologies, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+#=============================================================================
+
+VENDOR_DIR="/vendor/lib/modules"
+VENDOR_DLKM_DIR="/vendor_dlkm/lib/modules"
+
+MODPROBE="/vendor/bin/modprobe"
+
+# vendor modules partition could be /vendor/lib/modules or /vendor_dlkm/lib/modules
+POSSIBLE_DIRS="${VENDOR_DLKM_DIR} ${VENDOR_DIR}"
+audio_arch=`getprop ro.boot.audio`
+
+for dir in ${POSSIBLE_DIRS} ;
+do
+	if [ ! -e ${dir}/modules.load ]; then
+		continue
+	fi
+
+	if [ "$audio_arch" == "audioreach" ]; then
+		if [ -e ${dir}/modules.audio.ar.blocklist ]; then
+			audio_blocklist_expr="$(sed -n -e 's/blocklist \(.*\)/\1/p' ${dir}/modules.audio.ar.blocklist | sed -e 's/-/_/g' -e 's/^/-e /')"
+		else
+			audio_blocklist_expr="-e %"
+		fi
+	elif [ "$audio_arch" == "audioreach_vio" ]; then
+		if [ -e ${dir}/modules.audio.ar_vio.blocklist ]; then
+			audio_blocklist_expr="$(sed -n -e 's/blocklist \(.*\)/\1/p' ${dir}/modules.audio.ar_vio.blocklist | sed -e 's/-/_/g' -e 's/^/-e /')"
+		else
+			audio_blocklist_expr="-e %"
+		fi
+	else
+		if [ -e ${dir}/modules.audio.legacy.blocklist ]; then
+			audio_blocklist_expr="$(sed -n -e 's/blocklist \(.*\)/\1/p' ${dir}/modules.audio.legacy.blocklist | sed -e 's/-/_/g' -e 's/^/-e /')"
+		else
+			audio_blocklist_expr="-e %"
+		fi
+	fi
+
+	if [ -e ${dir}/modules.blocklist ]; then
+		blocklist_expr="$(sed -n -e 's/blocklist \(.*\)/\1/p' ${dir}/modules.blocklist | sed -e 's/-/_/g' -e 's/^/-e /')"
+	else
+		# Use pattern that won't be found in modules list so that all modules pass through grep below
+		blocklist_expr="-e %"
+	fi
+	# Filter out modules in blocklist - we would see unnecessary errors otherwise
+	load_modules=$(sed = ${dir}/modules.load | sed 'N;s/\n/\t/' | sort -uk2 | sort -nk1 | cut -f2- | grep -w -v ${blocklist_expr} | grep -w -v ${audio_blocklist_expr})
+	first_module=$(echo ${load_modules} | cut -d " " -f1)
+	other_modules=$(echo ${load_modules} | cut -d " " -f2-)
+	if ! ${MODPROBE} -b -s -d ${dir} -a ${first_module} > /dev/null ; then
+		continue
+	fi
+	# load modules individually in case one of them fails to init
+	for module in ${other_modules}; do
+		( ${MODPROBE} -b -d ${dir} -a ${module} > /dev/null ) &
+	done
+
+	wait
+
+	setprop vendor.all.modules.ready 1
+	exit 0
+done
+
+exit 1
+===== system_dlkm_modprobe.sh =====
+#! /vendor/bin/sh
+#=============================================================================
+# Copyright (c) 2022 Qualcomm Technologies, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+#=============================================================================
+
+SYSTEM_DLKM_DIR="/system_dlkm/lib/modules"
+VENDOR_DLKM_DIR="/vendor_dlkm/lib/modules"
+
+MODPROBE="/vendor/bin/modprobe"
+
+for dir in ${SYSTEM_DLKM_DIR} ;
+do
+	if [ ! -e ${dir}/*/modules.load ]; then
+		continue
+	fi
+	if [ -e ${VENDOR_DLKM_DIR}/system_dlkm.modules.blocklist ] && grep -q blocklist ${VENDOR_DLKM_DIR}/system_dlkm.modules.blocklist; then
+		blocklist_expr="$(sed -n -e 's/blocklist \(.*\)/\1/p' ${VENDOR_DLKM_DIR}/system_dlkm.modules.blocklist | sed -e 's/-/_/g' -e 's/^/-e /')"
+	else
+		# Use pattern that won't be found in modules list so that all modules pass through grep below
+		blocklist_expr="-e %"
+	fi
+	# Filter out modules in blocklist - we would see unnecessary errors otherwise
+	load_modules=$(cat ${dir}/*/modules.load | grep -w -v ${blocklist_expr})
+	first_module=$(echo ${load_modules} | cut -d " " -f1)
+	other_modules=$(echo ${load_modules} | cut -d " " -f2-)
+	if ! ${MODPROBE} -b -s -d ${dir}/*/ -a ${first_module} > /dev/null ; then
+		continue
+	fi
+	# load modules individually in case one of them fails to init
+	for module in ${other_modules}; do
+		( ${MODPROBE} -b -s -d ${dir}/*/ -a ${module} > /dev/null ) &
+	done
+
+	wait
+
+	exit 0
+done
+
+exit 1
+===== modules.load =====
+msm_sysstats.ko
+msm_show_resume_irq.ko
+mhi.ko
+mhi_dev_uci.ko
+mhi_dev_netdev.ko
+mhi_dev_dtr.ko
+mhi_dev_satellite.ko
+mhi_cntrl_qcom.ko
+phy-qcom-ufs-qmp-v4-waipio.ko
+phy-qcom-ufs-qmp-v4.ko
+phy-qcom-ufs-qmp-v4-khaje.ko
+phy-qcom-ufs-qmp-v4-lahaina.ko
+phy-qcom-ufs-qmp-v4-kona.ko
+pinctrl-spmi-gpio.ko
+pinctrl-spmi-mpp.ko
+pwm-qti-lpg.ko
+pci-msm-drv.ko
+gpucc-crow.ko
+videocc-crow.ko
+camcc-crow.ko
+debugcc-crow.ko
+debugcc-kalama.ko
+gpucc-kalama.ko
+bam_dma.ko
+msm_gpi.ko
+qcom_cpuss_sleep_stats.ko
+pdr_interface.ko
+qmi_helpers.ko
+heap_mem_ext_v01.ko
+msm_memshare.ko
+smp2p.ko
+smp2p_sleepstate.ko
+qsee_ipc_irq_bridge.ko
+glink_probe.ko
+glink_pkt.ko
+pmic_glink.ko
+qti_battery_debug.ko
+charger-ulog-glink.ko
+altmode-glink.ko
+pmic-glink-debug.ko
+soc_sleep_stats.ko
+cdsprm.ko
+sysmon_subsystem_stats.ko
+subsystem_sleep_stats.ko
+adsp_sleepmon.ko
+eud.ko
+microdump_collector.ko
+llcc_perfmon.ko
+cdsp-loader.ko
+pmic-pon-log.ko
+boot_stats.ko
+rq_stats.ko
+core_hang_detect.ko
+usb_bam.ko
+memlat.ko
+memlat_scmi.ko
+cpufreq_stats_scmi.ko
+rimps_log.ko
+qcom_ramdump.ko
+panel_event_notifier.ko
+dmesg_dumper.ko
+sys_pm_vx.ko
+plh_scmi.ko
+qdss_bridge.ko
+fsa4480-i2c.ko
+msm_show_epoch.ko
+gh_tlmm_vm_mem_access.ko
+sps_drv.ko
+spss_utils.ko
+spcom.ko
+msm_performance.ko
+qcom_va_minidump.ko
+qbt_handler.ko
+hung_task_enh.ko
+qfprom-sys.ko
+wcd_usbss_i2c.ko
+qti-fixed-regulator.ko
+qpnp-amoled-regulator.ko
+qti-ocp-notifier.ko
+hvc_gunyah.ko
+msm_geni_serial.ko
+frpc-adsprpc.ko
+rdbg.ko
+qcom_iommu_debug.ko
+lt9611uxc.ko
+qseecom_proxy.ko
+sg.ko
+spi-msm-geni.ko
+spmi-pmic-arb-debug.ko
+msm_sharedmem.ko
+phy-generic.ko
+phy-qcom-emu.ko
+phy-msm-ssusb-qmp.ko
+phy-msm-snps-eusb2.ko
+phy-msm-m31-eusb2.ko
+dwc3-msm.ko
+ehset.ko
+f_fs_ipc_log.ko
+usb_f_cdev.ko
+usb_f_ccid.ko
+usb_f_qdss.ko
+usb_f_gsi.ko
+usb_f_diag.ko
+ucsi_glink.ko
+usbmon.ko
+repeater.ko
+repeater-qti-pmic-eusb2.ko
+repeater-i2c-eusb2.ko
+redriver.ko
+nb7vpq904m.ko
+pm8941-pwrkey.ko
+qcom-hv-haptics.ko
+i2c-msm-geni.ko
+i3c-master-msm-geni.ko
+qcom_ipc_lite.ko
+synx-driver.ko
+qcom-pon.ko
+reboot-mode.ko
+qti_battery_charger.ko
+qcom-spmi-temp-alarm.ko
+bcl_soc.ko
+cpu_voltage_cooling.ko
+ddr_cdev.ko
+max31760_fan.ko
+msm_lmh_dcvs.ko
+policy_engine.ko
+qti_qmi_cdev.ko
+qti_qmi_sensor_v2.ko
+qti_cpufreq_cdev.ko
+qti_devfreq_cdev.ko
+qti_userspace_cdev.ko
+sdpm_clk.ko
+qcom_edac.ko
+qcom-cpufreq-hw-debug.ko
+qcom_lpm.ko
+leds-qti-flash.ko
+leds-qti-tri-led.ko
+leds-qpnp-vibrator-ldo.ko
+memlat_vendor.ko
+cpufreq_stats_vendor.ko
+plh_vendor.ko
+ipa_fmwk.ko
+ep_pcie_drv.ko
+mhi_dev_drv.ko
+mhi_dev_net.ko
+qcom_pil_info.ko
+rproc_qcom_common.ko
+qcom_q6v5.ko
+qcom_q6v5_pas.ko
+qcom_spss.ko
+qcom_esoc.ko
+qcom_sysmon.ko
+qcom_glink.ko
+qcom_glink_smem.ko
+qcom_glink_spss.ko
+qcom_smd.ko
+gh_irq_lend.ko
+gh_mem_notifier.ko
+qcom-spmi-adc5-gen3.ko
+qcom-vadc-common.ko
+qti-glink-adc.ko
+industrialio-buffer-cb.ko
+nvmem_qfprom.ko
+icc-test.ko
+xcharge_chg_manager.ko
+bootloader_log.ko
+mz_bl_lock.ko
+boot_mode.ko
+meizu_private.ko
+mz_rpmb_ctl.ko
+mzprobe.ko
+meizu_key_value.ko
+mz_rstinfo.ko
+mz_hang_dump.ko
+mz_debug_vendor_hooks.ko
+mz_reclaim_opt.ko
+smartswap_zram.ko
+smart_zsmalloc.ko
+mz_thermal_log.ko
+maudit.ko
+slimbus.ko
+slim-qcom-ngd-ctrl.ko
+hwmon.ko
+qti_amoled_ecm.ko
+coresight.ko
+coresight-tmc.ko
+coresight-funnel.ko
+coresight-replicator.ko
+coresight-stm.ko
+coresight-cti.ko
+coresight-tpda.ko
+coresight-tpdm.ko
+coresight-csr.ko
+coresight-dummy.ko
+coresight-remote-etm.ko
+coresight-tgu.ko
+coresight-hwevent.ko
+stm_core.ko
+stm_p_basic.ko
+stm_p_ost.ko
+stm_console.ko
+stm_ftrace.ko
+snd-usb-audio-qmi.ko
+snd-soc-hdmi-codec.ko
+cfg80211.ko
+mac80211.ko
+qrtr-smd.ko
+qrtr-mhi.ko
+qrtr-gunyah.ko
+kunit.ko
+q6_notifier_dlkm.ko
+spf_core_dlkm.ko
+audpkt_ion_dlkm.ko
+gpr_dlkm.ko
+audio_pkt_dlkm.ko
+q6_dlkm.ko
+adsp_loader_dlkm.ko
+audio_prm_dlkm.ko
+q6_pdr_dlkm.ko
+pinctrl_lpi_dlkm.ko
+swr_dlkm.ko
+swr_ctrl_dlkm.ko
+snd_event_dlkm.ko
+wcd_core_dlkm.ko
+mbhc_dlkm.ko
+wcd9xxx_dlkm.ko
+stub_dlkm.ko
+machine_dlkm.ko
+swr_dmic_dlkm.ko
+swr_haptics_dlkm.ko
+hdmi_dlkm.ko
+lpass_cdc_wsa2_macro_dlkm.ko
+lpass_cdc_wsa_macro_dlkm.ko
+lpass_cdc_va_macro_dlkm.ko
+lpass_cdc_rx_macro_dlkm.ko
+lpass_cdc_tx_macro_dlkm.ko
+lpass_cdc_dlkm.ko
+wsa884x_dlkm.ko
+wsa883x_dlkm.ko
+wcd938x_dlkm.ko
+wcd938x_slave_dlkm.ko
+cs35l45_dlkm.ko
+cirrus_cali_dlkm.ko
+dummy_dlkm.ko
+wcd939x_dlkm.ko
+wcd939x_slave_dlkm.ko
+wcd937x_dlkm.ko
+wcd937x_slave_dlkm.ko
+q6_notifier_dlkm.ko
+spf_core_dlkm.ko
+audpkt_ion_dlkm.ko
+gpr_dlkm.ko
+audio_pkt_dlkm.ko
+q6_dlkm.ko
+adsp_loader_dlkm.ko
+audio_prm_dlkm.ko
+q6_pdr_dlkm.ko
+pinctrl_lpi_dlkm.ko
+swr_dlkm.ko
+swr_ctrl_dlkm.ko
+snd_event_dlkm.ko
+wcd_core_dlkm.ko
+mbhc_dlkm.ko
+wcd9xxx_dlkm.ko
+stub_dlkm.ko
+machine_dlkm.ko
+swr_dmic_dlkm.ko
+swr_haptics_dlkm.ko
+hdmi_dlkm.ko
+lpass_cdc_wsa2_macro_dlkm.ko
+lpass_cdc_wsa_macro_dlkm.ko
+lpass_cdc_va_macro_dlkm.ko
+lpass_cdc_rx_macro_dlkm.ko
+lpass_cdc_tx_macro_dlkm.ko
+lpass_cdc_dlkm.ko
+wsa884x_dlkm.ko
+wsa883x_dlkm.ko
+wcd938x_dlkm.ko
+wcd938x_slave_dlkm.ko
+cs35l45_dlkm.ko
+cirrus_cali_dlkm.ko
+dummy_dlkm.ko
+wcd939x_dlkm.ko
+wcd939x_slave_dlkm.ko
+wcd937x_dlkm.ko
+wcd937x_slave_dlkm.ko
+stm_st54se_gpio.ko
+tz_log_dlkm.ko
+qcedev-mod_dlkm.ko
+qcrypto-msm_dlkm.ko
+qce50_dlkm.ko
+hdcp_qseecom_dlkm.ko
+smcinvoke_dlkm.ko
+qrng_dlkm.ko
+qca_cld3_kiwi_v2.ko
+cnss2.ko
+cnss_plat_ipc_qmi_svc.ko
+wlan_firmware_service.ko
+cnss_nl.ko
+cnss_prealloc.ko
+cnss_utils.ko
+aks-adc-joystick.ko
+aks-ads1015.ko
+q6_notifier_dlkm.ko
+spf_core_dlkm.ko
+audpkt_ion_dlkm.ko
+gpr_dlkm.ko
+audio_pkt_dlkm.ko
+q6_dlkm.ko
+adsp_loader_dlkm.ko
+audio_prm_dlkm.ko
+q6_pdr_dlkm.ko
+pinctrl_lpi_dlkm.ko
+swr_dlkm.ko
+swr_ctrl_dlkm.ko
+snd_event_dlkm.ko
+wcd_core_dlkm.ko
+mbhc_dlkm.ko
+wcd9xxx_dlkm.ko
+stub_dlkm.ko
+machine_dlkm.ko
+swr_dmic_dlkm.ko
+swr_haptics_dlkm.ko
+hdmi_dlkm.ko
+lpass_cdc_wsa2_macro_dlkm.ko
+lpass_cdc_wsa_macro_dlkm.ko
+lpass_cdc_va_macro_dlkm.ko
+lpass_cdc_rx_macro_dlkm.ko
+lpass_cdc_tx_macro_dlkm.ko
+lpass_cdc_dlkm.ko
+wsa884x_dlkm.ko
+wsa883x_dlkm.ko
+wcd938x_dlkm.ko
+wcd938x_slave_dlkm.ko
+cs35l45_dlkm.ko
+cirrus_cali_dlkm.ko
+dummy_dlkm.ko
+wcd939x_dlkm.ko
+wcd939x_slave_dlkm.ko
+wcd937x_dlkm.ko
+wcd937x_slave_dlkm.ko
+q6_notifier_dlkm.ko
+spf_core_dlkm.ko
+audpkt_ion_dlkm.ko
+gpr_dlkm.ko
+audio_pkt_dlkm.ko
+q6_dlkm.ko
+adsp_loader_dlkm.ko
+audio_prm_dlkm.ko
+q6_pdr_dlkm.ko
+pinctrl_lpi_dlkm.ko
+swr_dlkm.ko
+swr_ctrl_dlkm.ko
+snd_event_dlkm.ko
+wcd_core_dlkm.ko
+mbhc_dlkm.ko
+wcd9xxx_dlkm.ko
+stub_dlkm.ko
+machine_dlkm.ko
+swr_dmic_dlkm.ko
+swr_haptics_dlkm.ko
+hdmi_dlkm.ko
+lpass_cdc_wsa2_macro_dlkm.ko
+lpass_cdc_wsa_macro_dlkm.ko
+lpass_cdc_va_macro_dlkm.ko
+lpass_cdc_rx_macro_dlkm.ko
+lpass_cdc_tx_macro_dlkm.ko
+lpass_cdc_dlkm.ko
+wsa884x_dlkm.ko
+wsa883x_dlkm.ko
+wcd938x_dlkm.ko
+wcd938x_slave_dlkm.ko
+cs35l45_dlkm.ko
+cirrus_cali_dlkm.ko
+dummy_dlkm.ko
+wcd939x_dlkm.ko
+wcd939x_slave_dlkm.ko
+wcd937x_dlkm.ko
+wcd937x_slave_dlkm.ko
+btpower.ko
+bt_fm_slim.ko
+radio-i2c-rtc6226-qca.ko
+camera.ko
+gsim.ko
+ipam.ko
+ipanetm.ko
+rndisipam.ko
+ipa_clientsm.ko
+rmnet_core.ko
+rmnet_ctl.ko
+rmnet_offload.ko
+rmnet_perf_tether.ko
+rmnet_perf.ko
+rmnet_shs.ko
+rmnet_aps.ko
+rmnet_sch.ko
+rmnet_wlan.ko
+msm_drm.ko
+stm_st54se_gpio.ko
+msm-eva.ko
+msm_ext_display.ko
+sync_fence.ko
+msm_hw_fence.ko
+msm-mmrm.ko
+mmrm_test_module.ko
+cs_press_f71.ko
+cs_press_m68.ko
+haptic_hv.ko
+pwm_ir.ko
+ai11ba.ko
+vl53l1.ko
+stm_nfc_i2c.ko
+nxp-nci.ko
+tz_log_dlkm.ko
+qcedev-mod_dlkm.ko
+qcrypto-msm_dlkm.ko
+qce50_dlkm.ko
+hdcp_qseecom_dlkm.ko
+smcinvoke_dlkm.ko
+qrng_dlkm.ko
+nt36xxx-i2c.ko
+goodix_ts.ko
+mz_gesture_ts.ko
+msm_video.ko
+v4l2loopback.ko
+nxp-sr100.ko
+msm_kgsl.ko
+===== msm_drm文件信息 =====
+-rw-r--r-- 1 root root u:object_r:vendor_file:s0  5534048 2009-01-01 08:00 /vendor_dlkm/lib/modules/msm_drm.ko
+cc34219e06183c4ad44959f2631fcff40af939cb603dbafea64258874d9e8214  /vendor_dlkm/lib/modules/msm_drm.ko
+===== 当前驱动加载状态 =====
+msm_drm 3063808 18 - Live 0x0000000000000000 (OE)
+msm_hw_fence 139264 1 msm_drm, Live 0x0000000000000000 (OE)
+sync_fence 28672 1 msm_drm, Live 0x0000000000000000 (OE)
+msm_mmrm 53248 4 msm_drm,camera,msm_eva,msm_video, Live 0x0000000000000000 (OE)
+dwc3_msm 110592 4 msm_drm,usb_f_gsi,usb_f_qdss, Live 0x0000000000000000 (E)
+pm8941_pwrkey 20480 1 msm_drm, Live 0x0000000000000000 (E)
+panel_event_notifier 16384 7 msm_drm,cs_press_f71,qti_battery_charger,goodix_ts,nt36xxx_i2c,qti_amoled_ecm,cs_press_m68, Live 0x0000000000000000 (E)
+gh_mem_notifier 16384 3 msm_drm,goodix_ts,gh_tlmm_vm_mem_access, Live 0x0000000000000000 (E)
+gh_irq_lend 20480 2 msm_drm,goodix_ts, Live 0x0000000000000000 (E)
+fsa4480_i2c 16384 3 machine_dlkm,msm_drm,mbhc_dlkm, Live 0x0000000000000000 (E)
+wcd_usbss_i2c 45056 5 machine_dlkm,msm_drm,wcd939x_dlkm,mbhc_dlkm,dwc3_msm, Live 0x0000000000000000 (E)
+qcom_va_minidump 24576 6 kiwi_v2,msm_drm,camera,msm_kgsl,ipam,gsim, Live 0x0000000000000000 (E)
+hdcp_qseecom_dlkm 32768 1 msm_drm, Live 0x0000000000000000 (OE)
+altmode_glink 24576 1 msm_drm, Live 0x0000000000000000 (E)
+msm_ext_display 20480 2 msm_drm,hdmi_dlkm,[permanent], Live 0x0000000000000000 (OE)
+meizu_sys 20480 11 msm_drm,camera,vl53l1,haptic_hv,ai11ba,goodix_ts,cs_press_m68,mz_gesture_ts,mz_thermal_log,mz_bl_lock,xcharge_chg_interface, Live 0x0000000000000000 (E)
+spmi_pmic_arb 49152 1 msm_drm, Live 0x0000000000000000 (E)
+qcom_iommu_util 94208 8 kiwi_v2,msm_drm,camera,coresight_tmc,msm_kgsl,ipam,qcom_iommu_debug,arm_smmu,[permanent], Live 0x0000000000000000 (E)
+pinctrl_msm 53248 93 msm_drm,cnss2,goodix_ts,gh_tlmm_vm_mem_access,i3c_master_msm_geni,wcd_core_dlkm,sdhci_msm,pinctrl_kalama,pinctrl_crow, Live 0x0000000000000000 (E)
+msm_dma_iommu_mapping 28672 2 msm_drm,qcom_dma_heaps, Live 0x0000000000000000 (E)
+mem_buf_dev 114688 11 msm_drm,camera,msm_eva,msm_kgsl,msm_video,qcedev_mod_dlkm,frpc_adsprpc,smcinvoke_dlkm,mem_buf,qcom_dma_heaps,mem_buf_msgq, Live 0x0000000000000000 (E)
+llcc_qcom 45056 5 msm_drm,camera,msm_kgsl,msm_eva,msm_video, Live 0x0000000000000000 (E)
+gh_rm_drv 122880 12 msm_drm,msm_eva,msm_hw_fence,goodix_ts,qrtr_gunyah,gh_tlmm_vm_mem_access,hvc_gunyah,dmesg_dumper,gh_mem_notifier,gh_irq_lend,mem_buf_dev,gunyah, Live 0x0000000000000000 (E)
+gh_msgq 24576 4 msm_drm,msm_eva,mem_buf_msgq,gh_rm_drv, Live 0x0000000000000000 (E)
+qcom_rpmh 69632 6 msm_drm,camera,dcvs_fp,rpmh_regulator,icc_bcm_voter,clk_rpmh,[permanent], Live 0x0000000000000000 (E)
+qcom_ipc_logging 40960 61 msm_drm,ipa_clientsm,ipanetm,vl53l1,usb_f_gsi,rndisipam,usb_f_qdss,nxp_sr100,audio_pkt_dlkm,ai11ba,cnss2,cnss_plat_ipc_qmi_svc,ipam,mhi_dev_drv,dwc3_msm,gsim,slim_qcom_ngd_ctrl,mhi_dev_net,nxp_nci,mhi_dev_satellite,spi_msm_geni,f_fs_ipc_log,qti_ocp_notifier,msm_geni_serial,pmic_pon_log,i3c_master_msm_geni,spcom,qsee_ipc_irq_bridge,ep_pcie_drv,mhi_dev_uci,i2c_msm_geni,rmnet_ctl,sps_drv,ucsi_glink,altmode_glink,charger_ulog_glink,glink_probe,msm_gpi,mhi_cntrl_qcom,qcom_esoc,mhi_dev_dtr,mhi_dev_netdev,snd_usb_audio_qmi,mhi,glink_pkt,bam_dma,pmic_glink,pci_msm_drv,smp2p,qcom_glink_smem,qcom_glink,bcl_pmic5,sdhci_msm,ufs_qcom,msm_qmp,qcom_aoss,qrtr,rpmh_regulator,qcom_tsens,qcom_pdc,qcom_rpmh, Live 0x0000000000000000 (E)
+qcom_scm 131072 30 msm_drm,camera,msm_kgsl,msm_eva,msm_video,msm_hw_fence,tz_log_dlkm,ipam,coresight_tpdm,frpc_adsprpc,phy_msm_m31_eusb2,core_hang_detect,phy_msm_snps_eusb2,eud,qcom_cpuss_sleep_stats,qcom_q6v5_pas,smcinvoke_dlkm,qcom_spss,sdhci_msm,arm_smmu,ufs_qcom,qcom_dload_mode,pinctrl_msm,memory_dump_v2,llcc_qcom,mdt_loader,secure_buffer,crypto_qti_hwkm,qcom_pdc,qcom_wdt_core, Live 0x0000000000000000 (E)
