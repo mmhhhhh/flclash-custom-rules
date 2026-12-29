@@ -1,0 +1,3 @@
+0000000000007110 D cmd_set_prop_map
+000000000016cfb0 T xjmz_dsi_panel_tx_cmd_set
+000000000016cfd4 t dsi_panel_tx_cmd_set
