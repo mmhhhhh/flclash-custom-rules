@@ -7,10 +7,10 @@
 #include <kallsyms.h>
 
 KPM_NAME("adfr40");
-KPM_VERSION("0.2.0");
+KPM_VERSION("0.3.0");
 KPM_LICENSE("GPL v2");
 KPM_AUTHOR("ChatGPT");
-KPM_DESCRIPTION("Clamp ADFR mode-2 requests below 40Hz to 40Hz on Meizu 20 Pro");
+KPM_DESCRIPTION("Block ADFR mode-2 requests below 40Hz on Meizu 20 Pro");
 
 static void *adfr_target;
 
@@ -21,9 +21,8 @@ static void adfr_before(hook_fargs3_t *fargs, void *udata)
     unsigned int fps = packed & 0xffff;
 
     if (mode == 2 && fps >= 1 && fps <= 39) {
-        unsigned int changed = (mode << 16) | 40;
-        fargs->arg1 = (uint64_t)changed;
-        pr_info("adfr40: mode=%u fps %u -> 40\n", mode, fps);
+        fargs->skip_origin = 1;
+        pr_info("adfr40: blocked mode=%u fps=%u\\n", mode, fps);
     }
 }
 
