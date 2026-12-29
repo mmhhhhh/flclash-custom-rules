@@ -1,0 +1,256 @@
+
+/sdcard/Download/msm_drm_original.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000176674 <dsi_panel_set_adfr>:
+  176674: d503233f     	paciasp
+  176678: f800865e     	str	x30, [x18], #0x8
+  17667c: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+  176680: f9000bf9     	str	x25, [sp, #0x10]
+  176684: 910003fd     	mov	x29, sp
+  176688: a9025ff8     	stp	x24, x23, [sp, #0x20]
+  17668c: a90357f6     	stp	x22, x21, [sp, #0x30]
+  176690: a9044ff4     	stp	x20, x19, [sp, #0x40]
+  176694: b4000960     	cbz	x0, 0x1767c0 <dsi_panel_set_adfr+0x14c>
+  176698: aa0003f5     	mov	x21, x0
+  17669c: f9429408     	ldr	x8, [x0, #0x528]
+  1766a0: b4000908     	cbz	x8, 0x1767c0 <dsi_panel_set_adfr+0x14c>
+  1766a4: 2a0103f4     	mov	w20, w1
+  1766a8: b9483aa9     	ldr	w9, [x21, #0x838]
+  1766ac: 35000949     	cbnz	w9, 0x1767d4 <dsi_panel_set_adfr+0x160>
+  1766b0: b9402d03     	ldr	w3, [x8, #0x2c]
+  1766b4: 7101e07f     	cmp	w3, #0x78
+  1766b8: 540009e1     	b.ne	0x1767f4 <dsi_panel_set_adfr+0x180>
+  1766bc: 910fc2b3     	add	x19, x21, #0x3f0
+  1766c0: 2a0203f6     	mov	w22, w2
+  1766c4: aa1303e0     	mov	x0, x19
+  1766c8: 94000000     	bl	0x1766c8 <dsi_panel_set_adfr+0x54>
+		00000000001766c8:  R_AARCH64_CALL26	mutex_lock
+  1766cc: 395c52a8     	ldrb	w8, [x21, #0x714]
+  1766d0: 34000608     	cbz	w8, 0x176790 <dsi_panel_set_adfr+0x11c>
+  1766d4: 53107e88     	lsr	w8, w20, #16
+  1766d8: 90000019     	adrp	x25, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001766d8:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x73e0
+  1766dc: 7100091f     	cmp	w8, #0x2
+  1766e0: 1a9f9518     	csinc	w24, w8, wzr, ls
+  1766e4: 370000f6     	tbnz	w22, #0x0, 0x176700 <dsi_panel_set_adfr+0x8c>
+  1766e8: 2a1f03f7     	mov	w23, wzr
+  1766ec: 52800028     	mov	w8, #0x1                // =1
+  1766f0: 34000258     	cbz	w24, 0x176738 <dsi_panel_set_adfr+0xc4>
+  1766f4: b9400329     	ldr	w9, [x25]
+		00000000001766f4:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x73e0
+  1766f8: 6b18013f     	cmp	w9, w24
+  1766fc: 540001e0     	b.eq	0x176738 <dsi_panel_set_adfr+0xc4>
+  176700: aa1503e0     	mov	x0, x21
+  176704: 528004e1     	mov	w1, #0x27               // =39
+  176708: 94000000     	bl	0x176708 <dsi_panel_set_adfr+0x94>
+		0000000000176708:  R_AARCH64_CALL26	.text+0x16cfd4
+  17670c: 2a0003f7     	mov	w23, w0
+  176710: 34000120     	cbz	w0, 0x176734 <dsi_panel_set_adfr+0xc0>
+  176714: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176714:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x473e1
+  176718: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176718:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x26ca9
+  17671c: f94002a3     	ldr	x3, [x21]
+  176720: 91000021     	add	x1, x1, #0x0
+		0000000000176720:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x473e1
+  176724: 91000042     	add	x2, x2, #0x0
+		0000000000176724:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x26ca9
+  176728: aa1f03e0     	mov	x0, xzr
+  17672c: 2a1703e4     	mov	w4, w23
+  176730: 94000000     	bl	0x176730 <dsi_panel_set_adfr+0xbc>
+		0000000000176730:  R_AARCH64_CALL26	drm_dev_printk
+  176734: 2a1f03e8     	mov	w8, wzr
+  176738: 34000058     	cbz	w24, 0x176740 <dsi_panel_set_adfr+0xcc>
+  17673c: b9000338     	str	w24, [x25]
+		000000000017673c:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x73e0
+  176740: 12003e96     	and	w22, w20, #0xffff
+  176744: 34000088     	cbz	w8, 0x176754 <dsi_panel_set_adfr+0xe0>
+  176748: b9483ea8     	ldr	w8, [x21, #0x83c]
+  17674c: 6b0802df     	cmp	w22, w8
+  176750: 54000220     	b.eq	0x176794 <dsi_panel_set_adfr+0x120>
+  176754: b9400322     	ldr	w2, [x25]
+		0000000000176754:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x73e0
+  176758: 7100045f     	cmp	w2, #0x1
+  17675c: 540005c1     	b.ne	0x176814 <dsi_panel_set_adfr+0x1a0>
+  176760: b9483ea8     	ldr	w8, [x21, #0x83c]
+  176764: 6b0802df     	cmp	w22, w8
+  176768: 54000160     	b.eq	0x176794 <dsi_panel_set_adfr+0x120>
+  17676c: 12003e88     	and	w8, w20, #0xffff
+  176770: 7100051f     	cmp	w8, #0x1
+  176774: 540007e0     	b.eq	0x176870 <dsi_panel_set_adfr+0x1fc>
+  176778: 7100a11f     	cmp	w8, #0x28
+  17677c: 540007e0     	b.eq	0x176878 <dsi_panel_set_adfr+0x204>
+  176780: 7100291f     	cmp	w8, #0xa
+  176784: 540007e1     	b.ne	0x176880 <dsi_panel_set_adfr+0x20c>
+  176788: 52800521     	mov	w1, #0x29               // =41
+  17678c: 1400003e     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176790: 2a1f03f7     	mov	w23, wzr
+  176794: aa1303e0     	mov	x0, x19
+  176798: 94000000     	bl	0x176798 <dsi_panel_set_adfr+0x124>
+		0000000000176798:  R_AARCH64_CALL26	mutex_unlock
+  17679c: 2a1703e0     	mov	w0, w23
+  1767a0: f9400bf9     	ldr	x25, [sp, #0x10]
+  1767a4: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+  1767a8: a94357f6     	ldp	x22, x21, [sp, #0x30]
+  1767ac: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+  1767b0: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+  1767b4: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  1767b8: d50323bf     	autiasp
+  1767bc: d65f03c0     	ret
+  1767c0: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001767c0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2cd5
+  1767c4: 91000000     	add	x0, x0, #0x0
+		00000000001767c4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2cd5
+  1767c8: 94000000     	bl	0x1767c8 <dsi_panel_set_adfr+0x154>
+		00000000001767c8:  R_AARCH64_CALL26	_printk
+  1767cc: 128002b7     	mov	w23, #-0x16             // =-22
+  1767d0: 17fffff3     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  1767d4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001767d4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x526fc
+  1767d8: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001767d8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4ce75
+  1767dc: 91000000     	add	x0, x0, #0x0
+		00000000001767dc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x526fc
+  1767e0: 91000021     	add	x1, x1, #0x0
+		00000000001767e0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4ce75
+  1767e4: 2a1403e2     	mov	w2, w20
+  1767e8: 94000000     	bl	0x1767e8 <dsi_panel_set_adfr+0x174>
+		00000000001767e8:  R_AARCH64_CALL26	_printk
+  1767ec: 128002b7     	mov	w23, #-0x16             // =-22
+  1767f0: 17ffffeb     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  1767f4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001767f4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x5273b
+  1767f8: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001767f8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4ce75
+  1767fc: 91000000     	add	x0, x0, #0x0
+		00000000001767fc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x5273b
+  176800: 91000021     	add	x1, x1, #0x0
+		0000000000176800:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4ce75
+  176804: 2a1403e2     	mov	w2, w20
+  176808: 94000000     	bl	0x176808 <dsi_panel_set_adfr+0x194>
+		0000000000176808:  R_AARCH64_CALL26	_printk
+  17680c: 128002b7     	mov	w23, #-0x16             // =-22
+  176810: 17ffffe3     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  176814: 7100085f     	cmp	w2, #0x2
+  176818: 540001c1     	b.ne	0x176850 <dsi_panel_set_adfr+0x1dc>
+  17681c: 12003e89     	and	w9, w20, #0xffff
+  176820: 51000528     	sub	w8, w9, #0x1
+  176824: 7100ed1f     	cmp	w8, #0x3b
+  176828: 54000588     	b.hi	0x1768d8 <dsi_panel_set_adfr+0x264>
+  17682c: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+		000000000017682c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x5b63e
+  176830: 91000129     	add	x9, x9, #0x0
+		0000000000176830:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x5b63e
+  176834: 1000008a     	adr	x10, 0x176844 <dsi_panel_set_adfr+0x1d0>
+  176838: 3868692b     	ldrb	w11, [x9, x8]
+  17683c: 8b0b094a     	add	x10, x10, x11, lsl #2
+  176840: d61f0140     	br	x10
+  176844: d503249f     	bti	j
+  176848: 528004c1     	mov	w1, #0x26               // =38
+  17684c: 1400003e     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176850: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176850:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3b778
+  176854: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176854:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4ce75
+  176858: 91000000     	add	x0, x0, #0x0
+		0000000000176858:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3b778
+  17685c: 91000021     	add	x1, x1, #0x0
+		000000000017685c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4ce75
+  176860: 2a1803e3     	mov	w3, w24
+  176864: 2a1603e4     	mov	w4, w22
+  176868: 94000000     	bl	0x176868 <dsi_panel_set_adfr+0x1f4>
+		0000000000176868:  R_AARCH64_CALL26	_printk
+  17686c: 17ffffca     	b	0x176794 <dsi_panel_set_adfr+0x120>
+  176870: 52800501     	mov	w1, #0x28               // =40
+  176874: 14000004     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176878: 52800581     	mov	w1, #0x2c               // =44
+  17687c: 14000002     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176880: 52800561     	mov	w1, #0x2b               // =43
+  176884: aa1503e0     	mov	x0, x21
+  176888: 94000000     	bl	0x176888 <dsi_panel_set_adfr+0x214>
+		0000000000176888:  R_AARCH64_CALL26	.text+0x16cfd4
+  17688c: 2a0003f7     	mov	w23, w0
+  176890: 35000060     	cbnz	w0, 0x17689c <dsi_panel_set_adfr+0x228>
+  176894: b9083eb6     	str	w22, [x21, #0x83c]
+  176898: 14000006     	b	0x1768b0 <dsi_panel_set_adfr+0x23c>
+  17689c: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		000000000017689c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x38b71
+  1768a0: f94002a1     	ldr	x1, [x21]
+  1768a4: 91000000     	add	x0, x0, #0x0
+		00000000001768a4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x38b71
+  1768a8: 2a1703e2     	mov	w2, w23
+  1768ac: 94000000     	bl	0x1768ac <dsi_panel_set_adfr+0x238>
+		00000000001768ac:  R_AARCH64_CALL26	_printk
+  1768b0: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001768b0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1eaba
+  1768b4: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		00000000001768b4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4ce75
+  1768b8: 91000000     	add	x0, x0, #0x0
+		00000000001768b8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1eaba
+  1768bc: 91000021     	add	x1, x1, #0x0
+		00000000001768bc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4ce75
+  1768c0: 2a1603e2     	mov	w2, w22
+  1768c4: 2a1403e3     	mov	w3, w20
+  1768c8: 94000000     	bl	0x1768c8 <dsi_panel_set_adfr+0x254>
+		00000000001768c8:  R_AARCH64_CALL26	_printk
+  1768cc: 52800028     	mov	w8, #0x1                // =1
+  1768d0: 392112a8     	strb	w8, [x21, #0x844]
+  1768d4: 17ffffb0     	b	0x176794 <dsi_panel_set_adfr+0x120>
+  1768d8: 7101e13f     	cmp	w9, #0x78
+  1768dc: 54000061     	b.ne	0x1768e8 <dsi_panel_set_adfr+0x274>
+  1768e0: 528003a1     	mov	w1, #0x1d               // =29
+  1768e4: 14000018     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  1768e8: d503249f     	bti	j
+  1768ec: 52800481     	mov	w1, #0x24               // =36
+  1768f0: 14000015     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  1768f4: d503249f     	bti	j
+  1768f8: 528004a1     	mov	w1, #0x25               // =37
+  1768fc: 14000012     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176900: d503249f     	bti	j
+  176904: 52800461     	mov	w1, #0x23               // =35
+  176908: 1400000f     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  17690c: d503249f     	bti	j
+  176910: 52800441     	mov	w1, #0x22               // =34
+  176914: 1400000c     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176918: d503249f     	bti	j
+  17691c: 52800421     	mov	w1, #0x21               // =33
+  176920: 14000009     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176924: d503249f     	bti	j
+  176928: 52800401     	mov	w1, #0x20               // =32
+  17692c: 14000006     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176930: d503249f     	bti	j
+  176934: 528003e1     	mov	w1, #0x1f               // =31
+  176938: 14000003     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  17693c: d503249f     	bti	j
+  176940: 528003c1     	mov	w1, #0x1e               // =30
+  176944: aa1503e0     	mov	x0, x21
+  176948: 94000000     	bl	0x176948 <dsi_panel_set_adfr+0x2d4>
+		0000000000176948:  R_AARCH64_CALL26	.text+0x16cfd4
+  17694c: 2a0003f7     	mov	w23, w0
+  176950: 35000060     	cbnz	w0, 0x17695c <dsi_panel_set_adfr+0x2e8>
+  176954: b9083eb6     	str	w22, [x21, #0x83c]
+  176958: 14000006     	b	0x176970 <dsi_panel_set_adfr+0x2fc>
+  17695c: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		000000000017695c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x38b71
+  176960: f94002a1     	ldr	x1, [x21]
+  176964: 91000000     	add	x0, x0, #0x0
+		0000000000176964:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x38b71
+  176968: 2a1703e2     	mov	w2, w23
+  17696c: 94000000     	bl	0x17696c <dsi_panel_set_adfr+0x2f8>
+		000000000017696c:  R_AARCH64_CALL26	_printk
+  176970: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176970:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x582e3
+  176974: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+		0000000000176974:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4ce75
+  176978: 91000000     	add	x0, x0, #0x0
+		0000000000176978:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x582e3
+  17697c: 91000021     	add	x1, x1, #0x0
+		000000000017697c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4ce75
+  176980: 2a1603e2     	mov	w2, w22
+  176984: 2a1403e3     	mov	w3, w20
+  176988: 94000000     	bl	0x176988 <dsi_panel_set_adfr+0x314>
+		0000000000176988:  R_AARCH64_CALL26	_printk
+  17698c: 392112bf     	strb	wzr, [x21, #0x844]
+  176990: 17ffff81     	b	0x176794 <dsi_panel_set_adfr+0x120>

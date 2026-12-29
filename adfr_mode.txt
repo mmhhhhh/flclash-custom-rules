@@ -1,0 +1,45 @@
+
+/sdcard/Download/msm_drm_original.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000015eb70 <dsi_display_set_adfr_mode>:
+  15eb70: d503233f     	paciasp
+  15eb74: f800865e     	str	x30, [x18], #0x8
+  15eb78: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+  15eb7c: 910003fd     	mov	x29, sp
+  15eb80: b4000300     	cbz	x0, 0x15ebe0 <dsi_display_set_adfr_mode+0x70>
+  15eb84: f9408400     	ldr	x0, [x0, #0x108]
+  15eb88: b40002c0     	cbz	x0, 0x15ebe0 <dsi_display_set_adfr_mode+0x70>
+  15eb8c: 39611008     	ldrb	w8, [x0, #0x844]
+  15eb90: 34000288     	cbz	w8, 0x15ebe0 <dsi_display_set_adfr_mode+0x70>
+  15eb94: 90000008     	adrp	x8, 0x15e000 <dsi_post_clkon_cb+0x600>
+		000000000015eb94:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x6b10
+  15eb98: b9400108     	ldr	w8, [x8]
+		000000000015eb98:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x6b10
+  15eb9c: 6b01011f     	cmp	w8, w1
+  15eba0: 5400006a     	b.ge	0x15ebac <dsi_display_set_adfr_mode+0x3c>
+  15eba4: 528003c1     	mov	w1, #0x1e               // =30
+  15eba8: 1400000c     	b	0x15ebd8 <dsi_display_set_adfr_mode+0x68>
+  15ebac: 90000008     	adrp	x8, 0x15e000 <dsi_post_clkon_cb+0x600>
+		000000000015ebac:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x6b14
+  15ebb0: b9400108     	ldr	w8, [x8]
+		000000000015ebb0:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x6b14
+  15ebb4: 6b01011f     	cmp	w8, w1
+  15ebb8: 5400006a     	b.ge	0x15ebc4 <dsi_display_set_adfr_mode+0x54>
+  15ebbc: 52800281     	mov	w1, #0x14               // =20
+  15ebc0: 14000006     	b	0x15ebd8 <dsi_display_set_adfr_mode+0x68>
+  15ebc4: 90000008     	adrp	x8, 0x15e000 <dsi_post_clkon_cb+0x600>
+		000000000015ebc4:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x6b18
+  15ebc8: b9400108     	ldr	w8, [x8]
+		000000000015ebc8:  R_AARCH64_LDST32_ABS_LO12_NC	.data+0x6b18
+  15ebcc: 6b01011f     	cmp	w8, w1
+  15ebd0: 52800148     	mov	w8, #0xa                // =10
+  15ebd4: 1a9fb501     	csinc	w1, w8, wzr, lt
+  15ebd8: 2a1f03e2     	mov	w2, wzr
+  15ebdc: 94000000     	bl	0x15ebdc <dsi_display_set_adfr_mode+0x6c>
+		000000000015ebdc:  R_AARCH64_CALL26	dsi_panel_set_adfr
+  15ebe0: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+  15ebe4: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  15ebe8: d50323bf     	autiasp
+  15ebec: d65f03c0     	ret
