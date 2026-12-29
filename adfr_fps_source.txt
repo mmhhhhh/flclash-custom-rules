@@ -1,0 +1,844 @@
+000000000006c9d4 <sde_crtc_commit_kickoff>:
+   6c9d4: d503233f     	paciasp
+   6c9d8: d10283ff     	sub	sp, sp, #0xa0
+   6c9dc: f800865e     	str	x30, [x18], #0x8
+   6c9e0: a9047bfd     	stp	x29, x30, [sp, #0x40]
+   6c9e4: 910103fd     	add	x29, sp, #0x40
+   6c9e8: a9056ffc     	stp	x28, x27, [sp, #0x50]
+   6c9ec: a90667fa     	stp	x26, x25, [sp, #0x60]
+   6c9f0: a9075ff8     	stp	x24, x23, [sp, #0x70]
+   6c9f4: a90857f6     	stp	x22, x21, [sp, #0x80]
+   6c9f8: a9094ff4     	stp	x20, x19, [sp, #0x90]
+   6c9fc: d5384108     	mrs	x8, SP_EL0
+   6ca00: f942f108     	ldr	x8, [x8, #0x5e0]
+   6ca04: f81f83a8     	stur	x8, [x29, #-0x8]
+   6ca08: a93effbf     	stp	xzr, xzr, [x29, #-0x18]
+   6ca0c: b4003c00     	cbz	x0, 0x6d18c <sde_crtc_commit_kickoff+0x7b8>
+   6ca10: aa0003f4     	mov	x20, x0
+   6ca14: f9400017     	ldr	x23, [x0]
+   6ca18: b4003af7     	cbz	x23, 0x6d174 <sde_crtc_commit_kickoff+0x7a0>
+   6ca1c: f9401ee8     	ldr	x8, [x23, #0x38]
+   6ca20: b4003aa8     	cbz	x8, 0x6d174 <sde_crtc_commit_kickoff+0x7a0>
+   6ca24: f9400509     	ldr	x9, [x8, #0x8]
+   6ca28: b4003be9     	cbz	x9, 0x6d1a4 <sde_crtc_commit_kickoff+0x7d0>
+   6ca2c: f9404128     	ldr	x8, [x9, #0x80]
+   6ca30: b4003c68     	cbz	x8, 0x6d1bc <sde_crtc_commit_kickoff+0x7e8>
+   6ca34: f9401d08     	ldr	x8, [x8, #0x38]
+   6ca38: b4003c28     	cbz	x8, 0x6d1bc <sde_crtc_commit_kickoff+0x7e8>
+   6ca3c: b9469288     	ldr	w8, [x20, #0x690]
+   6ca40: 34003ca8     	cbz	w8, 0x6d1d4 <sde_crtc_commit_kickoff+0x800>
+   6ca44: f942ee93     	ldr	x19, [x20, #0x5d8]
+   6ca48: d5384108     	mrs	x8, SP_EL0
+   6ca4c: a90087e8     	stp	x8, x1, [sp, #0x8]
+   6ca50: f90013e9     	str	x9, [sp, #0x20]
+   6ca54: d503201f     	nop
+   6ca58: b4000073     	cbz	x19, 0x6ca64 <sde_crtc_commit_kickoff+0x90>
+   6ca5c: f942ae76     	ldr	x22, [x19, #0x558]
+   6ca60: 14000002     	b	0x6ca68 <sde_crtc_commit_kickoff+0x94>
+   6ca64: aa1f03f6     	mov	x22, xzr
+   6ca68: 52800035     	mov	w21, #0x1               // =1
+   6ca6c: 5282b788     	mov	w8, #0x15bc             // =5564
+   6ca70: 910ce2f9     	add	x25, x23, #0x338
+   6ca74: 8b08029b     	add	x27, x20, x8
+   6ca78: f9000ff7     	str	x23, [sp, #0x18]
+   6ca7c: 393d2295     	strb	w21, [x20, #0xf48]
+   6ca80: f9419ef3     	ldr	x19, [x23, #0x338]
+   6ca84: eb13033f     	cmp	x25, x19
+   6ca88: 54000b80     	b.eq	0x6cbf8 <sde_crtc_commit_kickoff+0x224>
+   6ca8c: 710006df     	cmp	w22, #0x1
+   6ca90: 9000001a     	adrp	x26, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ca90:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4b3e5
+   6ca94: 2a1f03f8     	mov	w24, wzr
+   6ca98: 1a9f17f7     	cset	w23, eq
+   6ca9c: 9100035a     	add	x26, x26, #0x0
+		000000000006ca9c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4b3e5
+   6caa0: 14000008     	b	0x6cac0 <sde_crtc_commit_kickoff+0xec>
+   6caa4: b9423d08     	ldr	w8, [x8, #0x23c]
+   6caa8: 7100091f     	cmp	w8, #0x2
+   6caac: 1a9f17e8     	cset	w8, eq
+   6cab0: 2a180118     	orr	w24, w8, w24
+   6cab4: f9400273     	ldr	x19, [x19]
+   6cab8: eb13033f     	cmp	x25, x19
+   6cabc: 54000a00     	b.eq	0x6cbfc <sde_crtc_commit_kickoff+0x228>
+   6cac0: f9402668     	ldr	x8, [x19, #0x48]
+   6cac4: eb14011f     	cmp	x8, x20
+   6cac8: 54ffff61     	b.ne	0x6cab4 <sde_crtc_commit_kickoff+0xe0>
+   6cacc: f942ee81     	ldr	x1, [x20, #0x5d8]
+   6cad0: aa1403e0     	mov	x0, x20
+   6cad4: d100227c     	sub	x28, x19, #0x8
+   6cad8: 94000000     	bl	0x6cad8 <sde_crtc_commit_kickoff+0x104>
+		000000000006cad8:  R_AARCH64_CALL26	.text+0x6d4c8
+   6cadc: 2a0003e8     	mov	w8, w0
+   6cae0: d10063a1     	sub	x1, x29, #0x18
+   6cae4: aa1c03e0     	mov	x0, x28
+   6cae8: f81e83a8     	stur	x8, [x29, #-0x18]
+   6caec: 94000000     	bl	0x6caec <sde_crtc_commit_kickoff+0x118>
+		000000000006caec:  R_AARCH64_CALL26	sde_encoder_prepare_for_kickoff
+   6caf0: 34000040     	cbz	w0, 0x6caf8 <sde_crtc_commit_kickoff+0x124>
+   6caf4: 39000375     	strb	w21, [x27]
+   6caf8: 34000336     	cbz	w22, 0x6cb5c <sde_crtc_commit_kickoff+0x188>
+   6cafc: b400065c     	cbz	x28, 0x6cbc4 <sde_crtc_commit_kickoff+0x1f0>
+   6cb00: 394b4268     	ldrb	w8, [x19, #0x2d0]
+   6cb04: 6b17011f     	cmp	w8, w23
+   6cb08: 540002c0     	b.eq	0x6cb60 <sde_crtc_commit_kickoff+0x18c>
+   6cb0c: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cb0c:  R_AARCH64_ADR_PREL_PG_HI21	__drm_debug
+   6cb10: 390b4277     	strb	w23, [x19, #0x2d0]
+   6cb14: 2a1703e4     	mov	w4, w23
+   6cb18: 39400108     	ldrb	w8, [x8]
+		000000000006cb18:  R_AARCH64_LDST8_ABS_LO12_NC	__drm_debug
+   6cb1c: 361000e8     	tbz	w8, #0x2, 0x6cb38 <sde_crtc_commit_kickoff+0x164>
+   6cb20: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cb20:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x143b
+   6cb24: 52800020     	mov	w0, #0x1                // =1
+   6cb28: 91000021     	add	x1, x1, #0x0
+		000000000006cb28:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x143b
+   6cb2c: 2a1703e2     	mov	w2, w23
+   6cb30: 94000000     	bl	0x6cb30 <sde_crtc_commit_kickoff+0x15c>
+		000000000006cb30:  R_AARCH64_CALL26	__drm_dbg
+   6cb34: 394b4264     	ldrb	w4, [x19, #0x2d0]
+   6cb38: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cb38:  R_AARCH64_ADR_PREL_PG_HI21	sde_dbg_base_evtlog
+   6cb3c: 5297dde5     	mov	w5, #0xbeef             // =48879
+   6cb40: aa1a03e1     	mov	x1, x26
+   6cb44: 5280f642     	mov	w2, #0x7b2              // =1970
+   6cb48: 12800003     	mov	w3, #-0x1               // =-1
+   6cb4c: 72b81bc5     	movk	w5, #0xc0de, lsl #16
+   6cb50: f9400100     	ldr	x0, [x8]
+		000000000006cb50:  R_AARCH64_LDST64_ABS_LO12_NC	sde_dbg_base_evtlog
+   6cb54: 94000000     	bl	0x6cb54 <sde_crtc_commit_kickoff+0x180>
+		000000000006cb54:  R_AARCH64_CALL26	sde_evtlog_log
+   6cb58: 14000002     	b	0x6cb60 <sde_crtc_commit_kickoff+0x18c>
+   6cb5c: b40003fc     	cbz	x28, 0x6cbd8 <sde_crtc_commit_kickoff+0x204>
+   6cb60: f9408e68     	ldr	x8, [x19, #0x118]
+   6cb64: b5fffa08     	cbnz	x8, 0x6caa4 <sde_crtc_commit_kickoff+0xd0>
+   6cb68: b940b668     	ldr	w8, [x19, #0xb4]
+   6cb6c: 34fff9e8     	cbz	w8, 0x6caa8 <sde_crtc_commit_kickoff+0xd4>
+   6cb70: f9405e69     	ldr	x9, [x19, #0xb8]
+   6cb74: b4000069     	cbz	x9, 0x6cb80 <sde_crtc_commit_kickoff+0x1ac>
+   6cb78: b9423d28     	ldr	w8, [x9, #0x23c]
+   6cb7c: 17ffffcb     	b	0x6caa8 <sde_crtc_commit_kickoff+0xd4>
+   6cb80: 7100051f     	cmp	w8, #0x1
+   6cb84: 54000061     	b.ne	0x6cb90 <sde_crtc_commit_kickoff+0x1bc>
+   6cb88: 2a1f03e8     	mov	w8, wzr
+   6cb8c: 17ffffc7     	b	0x6caa8 <sde_crtc_commit_kickoff+0xd4>
+   6cb90: f9406269     	ldr	x9, [x19, #0xc0]
+   6cb94: b5ffff29     	cbnz	x9, 0x6cb78 <sde_crtc_commit_kickoff+0x1a4>
+   6cb98: 7100091f     	cmp	w8, #0x2
+   6cb9c: 54ffff60     	b.eq	0x6cb88 <sde_crtc_commit_kickoff+0x1b4>
+   6cba0: f9406669     	ldr	x9, [x19, #0xc8]
+   6cba4: b5fffea9     	cbnz	x9, 0x6cb78 <sde_crtc_commit_kickoff+0x1a4>
+   6cba8: 71000d1f     	cmp	w8, #0x3
+   6cbac: 54fffee0     	b.eq	0x6cb88 <sde_crtc_commit_kickoff+0x1b4>
+   6cbb0: f9406a69     	ldr	x9, [x19, #0xd0]
+   6cbb4: b5fffe29     	cbnz	x9, 0x6cb78 <sde_crtc_commit_kickoff+0x1a4>
+   6cbb8: 7100111f     	cmp	w8, #0x4
+   6cbbc: 54fffe60     	b.eq	0x6cb88 <sde_crtc_commit_kickoff+0x1b4>
+   6cbc0: 14000195     	b	0x6d214 <sde_crtc_commit_kickoff+0x840>
+   6cbc4: 90000000     	adrp	x0, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cbc4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1823e
+   6cbc8: aa1a03e1     	mov	x1, x26
+   6cbcc: 91000000     	add	x0, x0, #0x0
+		000000000006cbcc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1823e
+   6cbd0: 5280f4c2     	mov	w2, #0x7a6              // =1958
+   6cbd4: 94000000     	bl	0x6cbd4 <sde_crtc_commit_kickoff+0x200>
+		000000000006cbd4:  R_AARCH64_CALL26	_printk
+   6cbd8: 90000000     	adrp	x0, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cbd8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1823e
+   6cbdc: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cbdc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x50ca8
+   6cbe0: 91000000     	add	x0, x0, #0x0
+		000000000006cbe0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1823e
+   6cbe4: 91000021     	add	x1, x1, #0x0
+		000000000006cbe4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x50ca8
+   6cbe8: 5282dc02     	mov	w2, #0x16e0             // =5856
+   6cbec: 94000000     	bl	0x6cbec <sde_crtc_commit_kickoff+0x218>
+		000000000006cbec:  R_AARCH64_CALL26	_printk
+   6cbf0: 2a1f03e8     	mov	w8, wzr
+   6cbf4: 17ffffad     	b	0x6caa8 <sde_crtc_commit_kickoff+0xd4>
+   6cbf8: 2a1f03f8     	mov	w24, wzr
+   6cbfc: 39400368     	ldrb	w8, [x27]
+   6cc00: 340000e8     	cbz	w8, 0x6cc1c <sde_crtc_commit_kickoff+0x248>
+   6cc04: b85f43a8     	ldur	w8, [x29, #-0xc]
+   6cc08: 7100091f     	cmp	w8, #0x2
+   6cc0c: b9151288     	str	w8, [x20, #0x1510]
+   6cc10: 540000a1     	b.ne	0x6cc24 <sde_crtc_commit_kickoff+0x250>
+   6cc14: 2a1f03f7     	mov	w23, wzr
+   6cc18: 14000009     	b	0x6cc3c <sde_crtc_commit_kickoff+0x268>
+   6cc1c: 2a1f03f7     	mov	w23, wzr
+   6cc20: 14000008     	b	0x6cc40 <sde_crtc_commit_kickoff+0x26c>
+   6cc24: 385f03a2     	ldurb	w2, [x29, #-0x10]
+   6cc28: aa1403e0     	mov	x0, x20
+   6cc2c: f9400be1     	ldr	x1, [sp, #0x10]
+   6cc30: 94000000     	bl	0x6cc30 <sde_crtc_commit_kickoff+0x25c>
+		000000000006cc30:  R_AARCH64_CALL26	sde_crtc_reset_hw
+   6cc34: 7100001f     	cmp	w0, #0x0
+   6cc38: 1a9f07f7     	cset	w23, ne
+   6cc3c: 3900037f     	strb	wzr, [x27]
+   6cc40: 94000000     	bl	0x6cc40 <sde_crtc_commit_kickoff+0x26c>
+		000000000006cc40:  R_AARCH64_CALL26	ktime_get
+   6cc44: f945b688     	ldr	x8, [x20, #0xb68]
+   6cc48: d29ef9e9     	mov	x9, #0xf7cf             // =63439
+   6cc4c: f2bc6a69     	movk	x9, #0xe353, lsl #16
+   6cc50: b94b628a     	ldr	w10, [x20, #0xb60]
+   6cc54: f2d374a9     	movk	x9, #0x9ba5, lsl #32
+   6cc58: cb080008     	sub	x8, x0, x8
+   6cc5c: f2e41889     	movk	x9, #0x20c4, lsl #48
+   6cc60: 9b497d08     	smulh	x8, x8, x9
+   6cc64: 11000549     	add	w9, w10, #0x1
+   6cc68: 5288480a     	mov	w10, #0x4240            // =16960
+   6cc6c: 9347fd0b     	asr	x11, x8, #7
+   6cc70: 72a001ea     	movk	w10, #0xf, lsl #16
+   6cc74: 8b48fd68     	add	x8, x11, x8, lsr #63
+   6cc78: b90b6289     	str	w9, [x20, #0xb60]
+   6cc7c: eb0a011f     	cmp	x8, x10
+   6cc80: 54000303     	b.lo	0x6cce0 <sde_crtc_commit_kickoff+0x30c>
+   6cc84: 5292d00a     	mov	w10, #0x9680            // =38528
+   6cc88: 92407d08     	and	x8, x8, #0xffffffff
+   6cc8c: 72a0130a     	movk	w10, #0x98, lsl #16
+   6cc90: aa0003f6     	mov	x22, x0
+   6cc94: 9baa7d29     	umull	x9, w9, w10
+   6cc98: 9ac80928     	udiv	x8, x9, x8
+   6cc9c: 90000009     	adrp	x9, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cc9c:  R_AARCH64_ADR_PREL_PG_HI21	__drm_debug
+   6cca0: 39400129     	ldrb	w9, [x9]
+		000000000006cca0:  R_AARCH64_LDST8_ABS_LO12_NC	__drm_debug
+   6cca4: b90b7288     	str	w8, [x20, #0xb70]
+   6cca8: 36100189     	tbz	w9, #0x2, 0x6ccd8 <sde_crtc_commit_kickoff+0x304>
+   6ccac: 529999a9     	mov	w9, #0xcccd             // =52429
+   6ccb0: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ccb0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28179
+   6ccb4: 72b99989     	movk	w9, #0xcccc, lsl #16
+   6ccb8: b9407282     	ldr	w2, [x20, #0x70]
+   6ccbc: 91000021     	add	x1, x1, #0x0
+		000000000006ccbc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28179
+   6ccc0: 52800020     	mov	w0, #0x1                // =1
+   6ccc4: 9ba97d09     	umull	x9, w8, w9
+   6ccc8: d363fd23     	lsr	x3, x9, #35
+   6cccc: 12800129     	mov	w9, #-0xa               // =-10
+   6ccd0: 1b092064     	madd	w4, w3, w9, w8
+   6ccd4: 94000000     	bl	0x6ccd4 <sde_crtc_commit_kickoff+0x300>
+		000000000006ccd4:  R_AARCH64_CALL26	__drm_dbg
+   6ccd8: f905b696     	str	x22, [x20, #0xb68]
+   6ccdc: b90b629f     	str	wzr, [x20, #0xb60]
+   6cce0: f945be88     	ldr	x8, [x20, #0xb78]
+   6cce4: b40001e8     	cbz	x8, 0x6cd20 <sde_crtc_commit_kickoff+0x34c>
+   6cce8: 94000000     	bl	0x6cce8 <sde_crtc_commit_kickoff+0x314>
+		000000000006cce8:  R_AARCH64_CALL26	ktime_get
+   6ccec: b94b8288     	ldr	w8, [x20, #0xb80]
+   6ccf0: f945be8a     	ldr	x10, [x20, #0xb78]
+   6ccf4: 11000509     	add	w9, w8, #0x1
+   6ccf8: b90b8289     	str	w9, [x20, #0xb80]
+   6ccfc: 5289ba69     	mov	w9, #0x4dd3             // =19923
+   6cd00: f8287940     	str	x0, [x10, x8, lsl #3]
+   6cd04: 72a20c49     	movk	w9, #0x1062, lsl #16
+   6cd08: b94b8288     	ldr	w8, [x20, #0xb80]
+   6cd0c: 52807d0a     	mov	w10, #0x3e8             // =1000
+   6cd10: 9b097d09     	mul	x9, x8, x9
+   6cd14: d366fd29     	lsr	x9, x9, #38
+   6cd18: 1b0aa128     	msub	w8, w9, w10, w8
+   6cd1c: b90b8288     	str	w8, [x20, #0xb80]
+   6cd20: d503201f     	nop
+   6cd24: 9131a29a     	add	x26, x20, #0xc68
+   6cd28: 88dfff48     	ldar	w8, [x26]
+   6cd2c: 34000928     	cbz	w8, 0x6ce50 <sde_crtc_commit_kickoff+0x47c>
+   6cd30: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cd30:  R_AARCH64_ADR_PREL_PG_HI21	sde_dbg_base_evtlog
+   6cd34: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cd34:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3145c
+   6cd38: 5297dde6     	mov	w6, #0xbeef             // =48879
+   6cd3c: b9407284     	ldr	w4, [x20, #0x70]
+   6cd40: 91000021     	add	x1, x1, #0x0
+		000000000006cd40:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3145c
+   6cd44: 52822e02     	mov	w2, #0x1170             // =4464
+   6cd48: f9400100     	ldr	x0, [x8]
+		000000000006cd48:  R_AARCH64_LDST64_ABS_LO12_NC	sde_dbg_base_evtlog
+   6cd4c: 12800003     	mov	w3, #-0x1               // =-1
+   6cd50: 52822225     	mov	w5, #0x1111             // =4369
+   6cd54: 72b81bc6     	movk	w6, #0xc0de, lsl #16
+   6cd58: 94000000     	bl	0x6cd58 <sde_crtc_commit_kickoff+0x384>
+		000000000006cd58:  R_AARCH64_CALL26	sde_evtlog_log
+   6cd5c: 9131c296     	add	x22, x20, #0xc70
+   6cd60: 9132a288     	add	x8, x20, #0xca8
+   6cd64: c8dffd09     	ldar	x9, [x8]
+   6cd68: eb09011f     	cmp	x8, x9
+   6cd6c: 54000061     	b.ne	0x6cd78 <sde_crtc_commit_kickoff+0x3a4>
+   6cd70: aa1603e0     	mov	x0, x22
+   6cd74: 94000000     	bl	0x6cd74 <sde_crtc_commit_kickoff+0x3a0>
+		000000000006cd74:  R_AARCH64_CALL26	kthread_flush_work
+   6cd78: 910242c8     	add	x8, x22, #0x90
+   6cd7c: c8dffd09     	ldar	x9, [x8]
+   6cd80: eb09011f     	cmp	x8, x9
+   6cd84: 54000061     	b.ne	0x6cd90 <sde_crtc_commit_kickoff+0x3bc>
+   6cd88: 910162c0     	add	x0, x22, #0x58
+   6cd8c: 94000000     	bl	0x6cd8c <sde_crtc_commit_kickoff+0x3b8>
+		000000000006cd8c:  R_AARCH64_CALL26	kthread_flush_work
+   6cd90: 9103a2c8     	add	x8, x22, #0xe8
+   6cd94: c8dffd09     	ldar	x9, [x8]
+   6cd98: eb09011f     	cmp	x8, x9
+   6cd9c: 54000061     	b.ne	0x6cda8 <sde_crtc_commit_kickoff+0x3d4>
+   6cda0: 9102c2c0     	add	x0, x22, #0xb0
+   6cda4: 94000000     	bl	0x6cda4 <sde_crtc_commit_kickoff+0x3d0>
+		000000000006cda4:  R_AARCH64_CALL26	kthread_flush_work
+   6cda8: 910502c8     	add	x8, x22, #0x140
+   6cdac: c8dffd09     	ldar	x9, [x8]
+   6cdb0: eb09011f     	cmp	x8, x9
+   6cdb4: 54000061     	b.ne	0x6cdc0 <sde_crtc_commit_kickoff+0x3ec>
+   6cdb8: 910422c0     	add	x0, x22, #0x108
+   6cdbc: 94000000     	bl	0x6cdbc <sde_crtc_commit_kickoff+0x3e8>
+		000000000006cdbc:  R_AARCH64_CALL26	kthread_flush_work
+   6cdc0: 910662c8     	add	x8, x22, #0x198
+   6cdc4: c8dffd09     	ldar	x9, [x8]
+   6cdc8: eb09011f     	cmp	x8, x9
+   6cdcc: 54000061     	b.ne	0x6cdd8 <sde_crtc_commit_kickoff+0x404>
+   6cdd0: 910582c0     	add	x0, x22, #0x160
+   6cdd4: 94000000     	bl	0x6cdd4 <sde_crtc_commit_kickoff+0x400>
+		000000000006cdd4:  R_AARCH64_CALL26	kthread_flush_work
+   6cdd8: 9107c2c8     	add	x8, x22, #0x1f0
+   6cddc: c8dffd09     	ldar	x9, [x8]
+   6cde0: eb09011f     	cmp	x8, x9
+   6cde4: 54000061     	b.ne	0x6cdf0 <sde_crtc_commit_kickoff+0x41c>
+   6cde8: 9106e2c0     	add	x0, x22, #0x1b8
+   6cdec: 94000000     	bl	0x6cdec <sde_crtc_commit_kickoff+0x418>
+		000000000006cdec:  R_AARCH64_CALL26	kthread_flush_work
+   6cdf0: 910922c8     	add	x8, x22, #0x248
+   6cdf4: c8dffd09     	ldar	x9, [x8]
+   6cdf8: eb09011f     	cmp	x8, x9
+   6cdfc: 54000061     	b.ne	0x6ce08 <sde_crtc_commit_kickoff+0x434>
+   6ce00: 910842c0     	add	x0, x22, #0x210
+   6ce04: 94000000     	bl	0x6ce04 <sde_crtc_commit_kickoff+0x430>
+		000000000006ce04:  R_AARCH64_CALL26	kthread_flush_work
+   6ce08: 910a82c8     	add	x8, x22, #0x2a0
+   6ce0c: c8dffd09     	ldar	x9, [x8]
+   6ce10: eb09011f     	cmp	x8, x9
+   6ce14: 54000061     	b.ne	0x6ce20 <sde_crtc_commit_kickoff+0x44c>
+   6ce18: 9109a2c0     	add	x0, x22, #0x268
+   6ce1c: 94000000     	bl	0x6ce1c <sde_crtc_commit_kickoff+0x448>
+		000000000006ce1c:  R_AARCH64_CALL26	kthread_flush_work
+   6ce20: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ce20:  R_AARCH64_ADR_PREL_PG_HI21	sde_dbg_base_evtlog
+   6ce24: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ce24:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3145c
+   6ce28: 5297dde6     	mov	w6, #0xbeef             // =48879
+   6ce2c: b9407284     	ldr	w4, [x20, #0x70]
+   6ce30: 91000021     	add	x1, x1, #0x0
+		000000000006ce30:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3145c
+   6ce34: 52822f62     	mov	w2, #0x117b             // =4475
+   6ce38: f9400100     	ldr	x0, [x8]
+		000000000006ce38:  R_AARCH64_LDST64_ABS_LO12_NC	sde_dbg_base_evtlog
+   6ce3c: 52800083     	mov	w3, #0x4                // =4
+   6ce40: 52844445     	mov	w5, #0x2222             // =8738
+   6ce44: 72b81bc6     	movk	w6, #0xc0de, lsl #16
+   6ce48: 94000000     	bl	0x6ce48 <sde_crtc_commit_kickoff+0x474>
+		000000000006ce48:  R_AARCH64_CALL26	sde_evtlog_log
+   6ce4c: 14000008     	b	0x6ce6c <sde_crtc_commit_kickoff+0x498>
+   6ce50: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ce50:  R_AARCH64_ADR_PREL_PG_HI21	__drm_debug
+   6ce54: 39400108     	ldrb	w8, [x8]
+		000000000006ce54:  R_AARCH64_LDST8_ABS_LO12_NC	__drm_debug
+   6ce58: 361000a8     	tbz	w8, #0x2, 0x6ce6c <sde_crtc_commit_kickoff+0x498>
+   6ce5c: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ce5c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xf30a
+   6ce60: 52800020     	mov	w0, #0x1                // =1
+   6ce64: 91000021     	add	x1, x1, #0x0
+		000000000006ce64:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xf30a
+   6ce68: 94000000     	bl	0x6ce68 <sde_crtc_commit_kickoff+0x494>
+		000000000006ce68:  R_AARCH64_CALL26	__drm_dbg
+   6ce6c: d503201f     	nop
+   6ce70: f942ee88     	ldr	x8, [x20, #0x5d8]
+   6ce74: b9400d08     	ldr	w8, [x8, #0xc]
+   6ce78: b9150288     	str	w8, [x20, #0x1500]
+   6ce7c: 140000e7     	b	0x6d218 <sde_crtc_commit_kickoff+0x844>
+   6ce80: 140000e6     	b	0x6d218 <sde_crtc_commit_kickoff+0x844>
+   6ce84: 52800028     	mov	w8, #0x1                // =1
+   6ce88: b8e80349     	ldaddal	w8, w9, [x26]
+   6ce8c: 0b090108     	add	w8, w8, w9
+   6ce90: 90000009     	adrp	x9, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006ce90:  R_AARCH64_ADR_PREL_PG_HI21	__drm_debug
+   6ce94: f94013f3     	ldr	x19, [sp, #0x20]
+   6ce98: 7100051f     	cmp	w8, #0x1
+   6ce9c: b9400129     	ldr	w9, [x9]
+		000000000006ce9c:  R_AARCH64_LDST32_ABS_LO12_NC	__drm_debug
+   6cea0: 54000201     	b.ne	0x6cee0 <sde_crtc_commit_kickoff+0x50c>
+   6cea4: 361000c9     	tbz	w9, #0x2, 0x6cebc <sde_crtc_commit_kickoff+0x4e8>
+   6cea8: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cea8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1fe7f
+   6ceac: b9407282     	ldr	w2, [x20, #0x70]
+   6ceb0: 91000021     	add	x1, x1, #0x0
+		000000000006ceb0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1fe7f
+   6ceb4: 52800020     	mov	w0, #0x1                // =1
+   6ceb8: 94000000     	bl	0x6ceb8 <sde_crtc_commit_kickoff+0x4e4>
+		000000000006ceb8:  R_AARCH64_CALL26	__drm_dbg
+   6cebc: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cebc:  R_AARCH64_ADR_PREL_PG_HI21	sde_dbg_base_evtlog
+   6cec0: b9407284     	ldr	w4, [x20, #0x70]
+   6cec4: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cec4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x313df
+   6cec8: 52824f02     	mov	w2, #0x1278             // =4728
+   6cecc: 91000021     	add	x1, x1, #0x0
+		000000000006cecc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x313df
+   6ced0: 12800003     	mov	w3, #-0x1               // =-1
+   6ced4: f9400100     	ldr	x0, [x8]
+		000000000006ced4:  R_AARCH64_LDST64_ABS_LO12_NC	sde_dbg_base_evtlog
+   6ced8: 52866665     	mov	w5, #0x3333             // =13107
+   6cedc: 1400000f     	b	0x6cf18 <sde_crtc_commit_kickoff+0x544>
+   6cee0: 361000c9     	tbz	w9, #0x2, 0x6cef8 <sde_crtc_commit_kickoff+0x524>
+   6cee4: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cee4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x594ca
+   6cee8: b9407282     	ldr	w2, [x20, #0x70]
+   6ceec: 91000021     	add	x1, x1, #0x0
+		000000000006ceec:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x594ca
+   6cef0: 52800020     	mov	w0, #0x1                // =1
+   6cef4: 94000000     	bl	0x6cef4 <sde_crtc_commit_kickoff+0x520>
+		000000000006cef4:  R_AARCH64_CALL26	__drm_dbg
+   6cef8: 90000008     	adrp	x8, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cef8:  R_AARCH64_ADR_PREL_PG_HI21	sde_dbg_base_evtlog
+   6cefc: 90000001     	adrp	x1, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cefc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x313df
+   6cf00: b9407284     	ldr	w4, [x20, #0x70]
+   6cf04: 91000021     	add	x1, x1, #0x0
+		000000000006cf04:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x313df
+   6cf08: 52824f62     	mov	w2, #0x127b             // =4731
+   6cf0c: 12800003     	mov	w3, #-0x1               // =-1
+   6cf10: f9400100     	ldr	x0, [x8]
+		000000000006cf10:  R_AARCH64_LDST64_ABS_LO12_NC	sde_dbg_base_evtlog
+   6cf14: 52888885     	mov	w5, #0x4444             // =17476
+   6cf18: 5297dde6     	mov	w6, #0xbeef             // =48879
+   6cf1c: 72b81bc6     	movk	w6, #0xc0de, lsl #16
+   6cf20: 94000000     	bl	0x6cf20 <sde_crtc_commit_kickoff+0x54c>
+		000000000006cf20:  R_AARCH64_CALL26	sde_evtlog_log
+   6cf24: f945a288     	ldr	x8, [x20, #0xb40]
+   6cf28: aa1303e0     	mov	x0, x19
+   6cf2c: 91000508     	add	x8, x8, #0x1
+   6cf30: f905a288     	str	x8, [x20, #0xb40]
+   6cf34: 94000000     	bl	0x6cf34 <sde_crtc_commit_kickoff+0x560>
+		000000000006cf34:  R_AARCH64_CALL26	sde_vbif_clear_errors
+   6cf38: 340007b7     	cbz	w23, 0x6d02c <sde_crtc_commit_kickoff+0x658>
+   6cf3c: f9400288     	ldr	x8, [x20]
+   6cf40: f941a913     	ldr	x19, [x8, #0x350]
+   6cf44: 910d4109     	add	x9, x8, #0x350
+   6cf48: eb13013f     	cmp	x9, x19
+   6cf4c: 54000680     	b.eq	0x6d01c <sde_crtc_commit_kickoff+0x648>
+   6cf50: 90000017     	adrp	x23, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cf50:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4bad7
+   6cf54: 9000001c     	adrp	x28, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cf54:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3d116
+   6cf58: 90000015     	adrp	x21, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cf58:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18b8b0
+   6cf5c: 9000001a     	adrp	x26, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cf5c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3a6b9
+   6cf60: f9435296     	ldr	x22, [x20, #0x6a0]
+   6cf64: 910002f7     	add	x23, x23, #0x0
+		000000000006cf64:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4bad7
+   6cf68: 9100039c     	add	x28, x28, #0x0
+		000000000006cf68:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3d116
+   6cf6c: 910002b5     	add	x21, x21, #0x0
+		000000000006cf6c:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18b8b0
+   6cf70: 9100035a     	add	x26, x26, #0x0
+		000000000006cf70:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3a6b9
+   6cf74: 1400000a     	b	0x6cf9c <sde_crtc_commit_kickoff+0x5c8>
+   6cf78: aa1a03e0     	mov	x0, x26
+   6cf7c: aa1c03e1     	mov	x1, x28
+   6cf80: 5280f742     	mov	w2, #0x7ba              // =1978
+   6cf84: 94000000     	bl	0x6cf84 <sde_crtc_commit_kickoff+0x5b0>
+		000000000006cf84:  R_AARCH64_CALL26	_printk
+   6cf88: f9400288     	ldr	x8, [x20]
+   6cf8c: f9400273     	ldr	x19, [x19]
+   6cf90: 910d4109     	add	x9, x8, #0x350
+   6cf94: eb13013f     	cmp	x9, x19
+   6cf98: 54000420     	b.eq	0x6d01c <sde_crtc_commit_kickoff+0x648>
+   6cf9c: f942ee89     	ldr	x9, [x20, #0x5d8]
+   6cfa0: b944d66a     	ldr	w10, [x19, #0x4d4]
+   6cfa4: b9400d29     	ldr	w9, [x9, #0xc]
+   6cfa8: 1aca2529     	lsr	w9, w9, w10
+   6cfac: 3607ff09     	tbz	w9, #0x0, 0x6cf8c <sde_crtc_commit_kickoff+0x5b8>
+   6cfb0: f9427269     	ldr	x9, [x19, #0x4e0]
+   6cfb4: b4fffec9     	cbz	x9, 0x6cf8c <sde_crtc_commit_kickoff+0x5b8>
+   6cfb8: d1002268     	sub	x8, x19, #0x8
+   6cfbc: b4fffde8     	cbz	x8, 0x6cf78 <sde_crtc_commit_kickoff+0x5a4>
+   6cfc0: b4fffdd6     	cbz	x22, 0x6cf78 <sde_crtc_commit_kickoff+0x5a4>
+   6cfc4: f940dedb     	ldr	x27, [x22, #0x1b8]
+   6cfc8: b400011b     	cbz	x27, 0x6cfe8 <sde_crtc_commit_kickoff+0x614>
+   6cfcc: eb15037f     	cmp	x27, x21
+   6cfd0: 54000141     	b.ne	0x6cff8 <sde_crtc_commit_kickoff+0x624>
+   6cfd4: b9455261     	ldr	w1, [x19, #0x550]
+   6cfd8: aa1603e0     	mov	x0, x22
+   6cfdc: 2a1f03e2     	mov	w2, wzr
+   6cfe0: d63f0360     	blr	x27
+   6cfe4: 17ffffe9     	b	0x6cf88 <sde_crtc_commit_kickoff+0x5b4>
+   6cfe8: aa1703e0     	mov	x0, x23
+   6cfec: aa1c03e1     	mov	x1, x28
+   6cff0: 5280f7e2     	mov	w2, #0x7bf              // =1983
+   6cff4: 17ffffe4     	b	0x6cf84 <sde_crtc_commit_kickoff+0x5b0>
+   6cff8: d29b2bc0     	mov	x0, #0xd95e             // =55646
+   6cffc: 90000002     	adrp	x2, 0x6c000 <_sde_crtc_blend_setup_mixer+0x734>
+		000000000006cffc:  R_AARCH64_ADR_PREL_PG_HI21	.data+0xff70
+   6d000: f2a57900     	movk	x0, #0x2bc8, lsl #16
+   6d004: aa1b03e1     	mov	x1, x27
+   6d008: f2d9dc40     	movk	x0, #0xcee2, lsl #32
+   6d00c: 91000042     	add	x2, x2, #0x0
+		000000000006d00c:  R_AARCH64_ADD_ABS_LO12_NC	.data+0xff70
+   6d010: f2e89b60     	movk	x0, #0x44db, lsl #48
+   6d014: 94000000     	bl	0x6d014 <sde_crtc_commit_kickoff+0x640>
+		000000000006d014:  R_AARCH64_CALL26	__cfi_slowpath_diag
+   6d018: 17ffffef     	b	0x6cfd4 <sde_crtc_commit_kickoff+0x600>
+   6d01c: aa1403e0     	mov	x0, x20
+   6d020: 2a1f03e1     	mov	w1, wzr
+   6d024: 94000000     	bl	0x6d024 <sde_crtc_commit_kickoff+0x650>
+		000000000006d024:  R_AARCH64_CALL26	.text+0x6b074
+   6d028: f94013f3     	ldr	x19, [sp, #0x20]
+   6d02c: f94b4688     	ldr	x8, [x20, #0x1688]
+   6d030: f240011f     	tst	x8, #0x1
+   6d034: 1a9f17e8     	cset	w8, eq
+   6d038: 2a180108     	orr	w8, w8, w24
+   6d03c: 370000c8     	tbnz	w8, #0x0, 0x6d054 <sde_crtc_commit_kickoff+0x680>
+   6d040: f944d280     	ldr	x0, [x20, #0x9a0]
+   6d044: 2a1f03e1     	mov	w1, wzr
+   6d048: b9595a63     	ldr	w3, [x19, #0x1958]
+   6d04c: 2a1f03e2     	mov	w2, wzr
+   6d050: 94000000     	bl	0x6d050 <sde_crtc_commit_kickoff+0x67c>
+		000000000006d050:  R_AARCH64_CALL26	sde_fence_update_hw_fences_txq
+   6d054: f9400333     	ldr	x19, [x25]
+   6d058: 14000002     	b	0x6d060 <sde_crtc_commit_kickoff+0x68c>
+   6d05c: f9400273     	ldr	x19, [x19]
+   6d060: eb13033f     	cmp	x25, x19
+   6d064: 54000100     	b.eq	0x6d084 <sde_crtc_commit_kickoff+0x6b0>
+   6d068: f9402668     	ldr	x8, [x19, #0x48]
+   6d06c: eb14011f     	cmp	x8, x20
+   6d070: 54ffff61     	b.ne	0x6d05c <sde_crtc_commit_kickoff+0x688>
+   6d074: d1002260     	sub	x0, x19, #0x8
+   6d078: 52800021     	mov	w1, #0x1                // =1
+   6d07c: 94000000     	bl	0x6d07c <sde_crtc_commit_kickoff+0x6a8>
+		000000000006d07c:  R_AARCH64_CALL26	sde_encoder_kickoff
+   6d080: 17fffff7     	b	0x6d05c <sde_crtc_commit_kickoff+0x688>
+   6d084: f943ae88     	ldr	x8, [x20, #0x758]
+   6d088: 393d229f     	strb	wzr, [x20, #0xf48]
+   6d08c: b4000068     	cbz	x8, 0x6d098 <sde_crtc_commit_kickoff+0x6c4>
+   6d090: d4210000     	brk	#0x800
+   6d094: 1400000b     	b	0x6d0c0 <sde_crtc_commit_kickoff+0x6ec>
+   6d098: f9400fe8     	ldr	x8, [sp, #0x18]
+   6d09c: 91068115     	add	x21, x8, #0x1a0
+   6d0a0: aa1503e0     	mov	x0, x21
+   6d0a4: 94000000     	bl	0x6d0a4 <sde_crtc_commit_kickoff+0x6d0>
+		000000000006d0a4:  R_AARCH64_CALL26	_raw_spin_lock_irqsave
+   6d0a8: f942ee88     	ldr	x8, [x20, #0x5d8]
+   6d0ac: aa0003e1     	mov	x1, x0
+   6d0b0: aa1503e0     	mov	x0, x21
+   6d0b4: f9409d08     	ldr	x8, [x8, #0x138]
+   6d0b8: f903ae88     	str	x8, [x20, #0x758]
+   6d0bc: 94000000     	bl	0x6d0bc <sde_crtc_commit_kickoff+0x6e8>
+		000000000006d0bc:  R_AARCH64_CALL26	_raw_spin_unlock_irqrestore
+   6d0c0: d503201f     	nop
+   6d0c4: 14000044     	b	0x6d1d4 <sde_crtc_commit_kickoff+0x800>
+   6d0c8: d503249f     	bti	j
+   6d0cc: 90000009     	adrp	x9, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d0cc:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+   6d0d0: d538d088     	mrs	x8, TPIDR_EL1
+   6d0d4: 91000129     	add	x9, x9, #0x0
+		000000000006d0d4:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+   6d0d8: 9000000a     	adrp	x10, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d0d8:  R_AARCH64_ADR_PREL_PG_HI21	__cpu_online_mask
+   6d0dc: 9100014a     	add	x10, x10, #0x0
+		000000000006d0dc:  R_AARCH64_ADD_ABS_LO12_NC	__cpu_online_mask
+   6d0e0: b8696908     	ldr	w8, [x8, x9]
+   6d0e4: d343fd09     	lsr	x9, x8, #3
+   6d0e8: 927d6529     	and	x9, x9, #0x1ffffff8
+   6d0ec: f8696949     	ldr	x9, [x10, x9]
+   6d0f0: 9ac82528     	lsr	x8, x9, x8
+   6d0f4: 36000708     	tbz	w8, #0x0, 0x6d1d4 <sde_crtc_commit_kickoff+0x800>
+   6d0f8: f94007e9     	ldr	x9, [sp, #0x8]
+   6d0fc: 91004133     	add	x19, x9, #0x10
+   6d100: 88dffe68     	ldar	w8, [x19]
+   6d104: 11000508     	add	w8, w8, #0x1
+   6d108: b9001128     	str	w8, [x9, #0x10]
+   6d10c: 90000008     	adrp	x8, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d10c:  R_AARCH64_ADR_PREL_PG_HI21	__tracepoint_tracing_mark_write+0x40
+   6d110: 91000108     	add	x8, x8, #0x0
+		000000000006d110:  R_AARCH64_ADD_ABS_LO12_NC	__tracepoint_tracing_mark_write+0x40
+   6d114: c8dffd15     	ldar	x21, [x8]
+   6d118: b4000195     	cbz	x21, 0x6d148 <sde_crtc_commit_kickoff+0x774>
+   6d11c: 90000014     	adrp	x20, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d11c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x19e66
+   6d120: 91000294     	add	x20, x20, #0x0
+		000000000006d120:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x19e66
+   6d124: c8dffea8     	ldar	x8, [x21]
+   6d128: 528008a1     	mov	w1, #0x45               // =69
+   6d12c: f94006a0     	ldr	x0, [x21, #0x8]
+   6d130: aa1403e3     	mov	x3, x20
+   6d134: f94007e2     	ldr	x2, [sp, #0x8]
+   6d138: 2a1f03e4     	mov	w4, wzr
+   6d13c: d63f0100     	blr	x8
+   6d140: f8418ea8     	ldr	x8, [x21, #0x18]!
+   6d144: b5ffff08     	cbnz	x8, 0x6d124 <sde_crtc_commit_kickoff+0x750>
+   6d148: c8dffe68     	ldar	x8, [x19]
+   6d14c: f1000508     	subs	x8, x8, #0x1
+   6d150: f94007e9     	ldr	x9, [sp, #0x8]
+   6d154: b9001128     	str	w8, [x9, #0x10]
+   6d158: 540000a0     	b.eq	0x6d16c <sde_crtc_commit_kickoff+0x798>
+   6d15c: f94007e8     	ldr	x8, [sp, #0x8]
+   6d160: 91004108     	add	x8, x8, #0x10
+   6d164: c8dffd08     	ldar	x8, [x8]
+   6d168: b5000368     	cbnz	x8, 0x6d1d4 <sde_crtc_commit_kickoff+0x800>
+   6d16c: 94000000     	bl	0x6d16c <sde_crtc_commit_kickoff+0x798>
+		000000000006d16c:  R_AARCH64_CALL26	preempt_schedule_notrace
+   6d170: 14000019     	b	0x6d1d4 <sde_crtc_commit_kickoff+0x800>
+   6d174: 90000000     	adrp	x0, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d174:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4407
+   6d178: 90000001     	adrp	x1, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d178:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x5989e
+   6d17c: 91000000     	add	x0, x0, #0x0
+		000000000006d17c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4407
+   6d180: 91000021     	add	x1, x1, #0x0
+		000000000006d180:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x5989e
+   6d184: 528011e2     	mov	w2, #0x8f               // =143
+   6d188: 1400000c     	b	0x6d1b8 <sde_crtc_commit_kickoff+0x7e4>
+   6d18c: 90000000     	adrp	x0, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d18c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x573d8
+   6d190: 90000001     	adrp	x1, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d190:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x313df
+   6d194: 91000000     	add	x0, x0, #0x0
+		000000000006d194:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x573d8
+   6d198: 91000021     	add	x1, x1, #0x0
+		000000000006d198:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x313df
+   6d19c: 52824622     	mov	w2, #0x1231             // =4657
+   6d1a0: 1400000c     	b	0x6d1d0 <sde_crtc_commit_kickoff+0x7fc>
+   6d1a4: 90000000     	adrp	x0, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d1a4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f4bd
+   6d1a8: 90000001     	adrp	x1, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d1a8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x5989e
+   6d1ac: 91000000     	add	x0, x0, #0x0
+		000000000006d1ac:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f4bd
+   6d1b0: 91000021     	add	x1, x1, #0x0
+		000000000006d1b0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x5989e
+   6d1b4: 52801282     	mov	w2, #0x94               // =148
+   6d1b8: 94000000     	bl	0x6d1b8 <sde_crtc_commit_kickoff+0x7e4>
+		000000000006d1b8:  R_AARCH64_CALL26	_printk
+   6d1bc: 90000000     	adrp	x0, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d1bc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x573d8
+   6d1c0: 90000001     	adrp	x1, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d1c0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x313df
+   6d1c4: 91000000     	add	x0, x0, #0x0
+		000000000006d1c4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x573d8
+   6d1c8: 91000021     	add	x1, x1, #0x0
+		000000000006d1c8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x313df
+   6d1cc: 52824722     	mov	w2, #0x1239             // =4665
+   6d1d0: 94000000     	bl	0x6d1d0 <sde_crtc_commit_kickoff+0x7fc>
+		000000000006d1d0:  R_AARCH64_CALL26	_printk
+   6d1d4: d5384108     	mrs	x8, SP_EL0
+   6d1d8: f942f108     	ldr	x8, [x8, #0x5e0]
+   6d1dc: f85f83a9     	ldur	x9, [x29, #-0x8]
+   6d1e0: eb09011f     	cmp	x8, x9
+   6d1e4: 54000161     	b.ne	0x6d210 <sde_crtc_commit_kickoff+0x83c>
+   6d1e8: a9494ff4     	ldp	x20, x19, [sp, #0x90]
+   6d1ec: a94857f6     	ldp	x22, x21, [sp, #0x80]
+   6d1f0: a9475ff8     	ldp	x24, x23, [sp, #0x70]
+   6d1f4: a94667fa     	ldp	x26, x25, [sp, #0x60]
+   6d1f8: a9456ffc     	ldp	x28, x27, [sp, #0x50]
+   6d1fc: a9447bfd     	ldp	x29, x30, [sp, #0x40]
+   6d200: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   6d204: 910283ff     	add	sp, sp, #0xa0
+   6d208: d50323bf     	autiasp
+   6d20c: d65f03c0     	ret
+   6d210: 94000000     	bl	0x6d210 <sde_crtc_commit_kickoff+0x83c>
+		000000000006d210:  R_AARCH64_CALL26	__stack_chk_fail
+   6d214: d42aa240     	brk	#0x5512
+   6d218: d503249f     	bti	j
+   6d21c: f9800351     	prfm	pstl1strm, [x26]
+   6d220: 885f7f48     	ldxr	w8, [x26]
+   6d224: 11000508     	add	w8, w8, #0x1
+   6d228: 8809ff48     	stlxr	w9, w8, [x26]
+   6d22c: 35ffffa9     	cbnz	w9, 0x6d220 <sde_crtc_commit_kickoff+0x84c>
+   6d230: d5033bbf     	dmb	ish
+   6d234: 17ffff17     	b	0x6ce90 <sde_crtc_commit_kickoff+0x4bc>
+   6d238: d503249f     	bti	j
+   6d23c: 90000009     	adrp	x9, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d23c:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+   6d240: d538d088     	mrs	x8, TPIDR_EL1
+   6d244: 91000129     	add	x9, x9, #0x0
+		000000000006d244:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+   6d248: 9000000a     	adrp	x10, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d248:  R_AARCH64_ADR_PREL_PG_HI21	__cpu_online_mask
+   6d24c: 9100014a     	add	x10, x10, #0x0
+		000000000006d24c:  R_AARCH64_ADD_ABS_LO12_NC	__cpu_online_mask
+   6d250: b8696908     	ldr	w8, [x8, x9]
+   6d254: d343fd09     	lsr	x9, x8, #3
+   6d258: 927d6529     	and	x9, x9, #0x1ffffff8
+   6d25c: f8696949     	ldr	x9, [x10, x9]
+   6d260: 9ac82528     	lsr	x8, x9, x8
+   6d264: 3607bfa8     	tbz	w8, #0x0, 0x6ca58 <sde_crtc_commit_kickoff+0x84>
+   6d268: f94007e9     	ldr	x9, [sp, #0x8]
+   6d26c: aa1703f8     	mov	x24, x23
+   6d270: 91004135     	add	x21, x9, #0x10
+   6d274: 88dffea8     	ldar	w8, [x21]
+   6d278: 11000508     	add	w8, w8, #0x1
+   6d27c: b9001128     	str	w8, [x9, #0x10]
+   6d280: 90000008     	adrp	x8, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d280:  R_AARCH64_ADR_PREL_PG_HI21	__tracepoint_tracing_mark_write+0x40
+   6d284: 91000108     	add	x8, x8, #0x0
+		000000000006d284:  R_AARCH64_ADD_ABS_LO12_NC	__tracepoint_tracing_mark_write+0x40
+   6d288: c8dffd16     	ldar	x22, [x8]
+   6d28c: b4000196     	cbz	x22, 0x6d2bc <sde_crtc_commit_kickoff+0x8e8>
+   6d290: 90000017     	adrp	x23, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d290:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x19e66
+   6d294: 910002f7     	add	x23, x23, #0x0
+		000000000006d294:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x19e66
+   6d298: c8dffec8     	ldar	x8, [x22]
+   6d29c: 52800841     	mov	w1, #0x42               // =66
+   6d2a0: f94006c0     	ldr	x0, [x22, #0x8]
+   6d2a4: aa1703e3     	mov	x3, x23
+   6d2a8: f94007e2     	ldr	x2, [sp, #0x8]
+   6d2ac: 2a1f03e4     	mov	w4, wzr
+   6d2b0: d63f0100     	blr	x8
+   6d2b4: f8418ec8     	ldr	x8, [x22, #0x18]!
+   6d2b8: b5ffff08     	cbnz	x8, 0x6d298 <sde_crtc_commit_kickoff+0x8c4>
+   6d2bc: aa1803f7     	mov	x23, x24
+   6d2c0: c8dffea8     	ldar	x8, [x21]
+   6d2c4: f1000508     	subs	x8, x8, #0x1
+   6d2c8: f94007e9     	ldr	x9, [sp, #0x8]
+   6d2cc: b9001128     	str	w8, [x9, #0x10]
+   6d2d0: 540000a0     	b.eq	0x6d2e4 <sde_crtc_commit_kickoff+0x910>
+   6d2d4: f94007e8     	ldr	x8, [sp, #0x8]
+   6d2d8: 91004108     	add	x8, x8, #0x10
+   6d2dc: c8dffd08     	ldar	x8, [x8]
+   6d2e0: b5ffbbc8     	cbnz	x8, 0x6ca58 <sde_crtc_commit_kickoff+0x84>
+   6d2e4: 94000000     	bl	0x6d2e4 <sde_crtc_commit_kickoff+0x910>
+		000000000006d2e4:  R_AARCH64_CALL26	preempt_schedule_notrace
+   6d2e8: 17fffddc     	b	0x6ca58 <sde_crtc_commit_kickoff+0x84>
+   6d2ec: d503249f     	bti	j
+   6d2f0: 90000009     	adrp	x9, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d2f0:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+   6d2f4: d538d088     	mrs	x8, TPIDR_EL1
+   6d2f8: 91000129     	add	x9, x9, #0x0
+		000000000006d2f8:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+   6d2fc: 9000000a     	adrp	x10, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d2fc:  R_AARCH64_ADR_PREL_PG_HI21	__cpu_online_mask
+   6d300: 9100014a     	add	x10, x10, #0x0
+		000000000006d300:  R_AARCH64_ADD_ABS_LO12_NC	__cpu_online_mask
+   6d304: b8696908     	ldr	w8, [x8, x9]
+   6d308: d343fd09     	lsr	x9, x8, #3
+   6d30c: 927d6529     	and	x9, x9, #0x1ffffff8
+   6d310: f8696949     	ldr	x9, [x10, x9]
+   6d314: 9ac82528     	lsr	x8, x9, x8
+   6d318: 3607d068     	tbz	w8, #0x0, 0x6cd24 <sde_crtc_commit_kickoff+0x350>
+   6d31c: f94007e9     	ldr	x9, [sp, #0x8]
+   6d320: 91004133     	add	x19, x9, #0x10
+   6d324: 88dffe68     	ldar	w8, [x19]
+   6d328: 11000508     	add	w8, w8, #0x1
+   6d32c: b9001128     	str	w8, [x9, #0x10]
+   6d330: 90000008     	adrp	x8, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d330:  R_AARCH64_ADR_PREL_PG_HI21	__tracepoint_tracing_mark_write+0x40
+   6d334: 91000108     	add	x8, x8, #0x0
+		000000000006d334:  R_AARCH64_ADD_ABS_LO12_NC	__tracepoint_tracing_mark_write+0x40
+   6d338: c8dffd15     	ldar	x21, [x8]
+   6d33c: b4000195     	cbz	x21, 0x6d36c <sde_crtc_commit_kickoff+0x998>
+   6d340: 90000016     	adrp	x22, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d340:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xf290
+   6d344: 910002d6     	add	x22, x22, #0x0
+		000000000006d344:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xf290
+   6d348: c8dffea8     	ldar	x8, [x21]
+   6d34c: 52800841     	mov	w1, #0x42               // =66
+   6d350: f94006a0     	ldr	x0, [x21, #0x8]
+   6d354: aa1603e3     	mov	x3, x22
+   6d358: f94007e2     	ldr	x2, [sp, #0x8]
+   6d35c: 2a1f03e4     	mov	w4, wzr
+   6d360: d63f0100     	blr	x8
+   6d364: f8418ea8     	ldr	x8, [x21, #0x18]!
+   6d368: b5ffff08     	cbnz	x8, 0x6d348 <sde_crtc_commit_kickoff+0x974>
+   6d36c: c8dffe68     	ldar	x8, [x19]
+   6d370: f1000508     	subs	x8, x8, #0x1
+   6d374: f94007e9     	ldr	x9, [sp, #0x8]
+   6d378: b9001128     	str	w8, [x9, #0x10]
+   6d37c: 540000a0     	b.eq	0x6d390 <sde_crtc_commit_kickoff+0x9bc>
+   6d380: f94007e8     	ldr	x8, [sp, #0x8]
+   6d384: 91004108     	add	x8, x8, #0x10
+   6d388: c8dffd08     	ldar	x8, [x8]
+   6d38c: b5ffccc8     	cbnz	x8, 0x6cd24 <sde_crtc_commit_kickoff+0x350>
+   6d390: 94000000     	bl	0x6d390 <sde_crtc_commit_kickoff+0x9bc>
+		000000000006d390:  R_AARCH64_CALL26	preempt_schedule_notrace
+   6d394: 17fffe64     	b	0x6cd24 <sde_crtc_commit_kickoff+0x350>
+   6d398: d503249f     	bti	j
+   6d39c: 90000009     	adrp	x9, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d39c:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+   6d3a0: d538d088     	mrs	x8, TPIDR_EL1
+   6d3a4: 91000129     	add	x9, x9, #0x0
+		000000000006d3a4:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+   6d3a8: 9000000a     	adrp	x10, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d3a8:  R_AARCH64_ADR_PREL_PG_HI21	__cpu_online_mask
+   6d3ac: 9100014a     	add	x10, x10, #0x0
+		000000000006d3ac:  R_AARCH64_ADD_ABS_LO12_NC	__cpu_online_mask
+   6d3b0: b8696908     	ldr	w8, [x8, x9]
+   6d3b4: d343fd09     	lsr	x9, x8, #3
+   6d3b8: 927d6529     	and	x9, x9, #0x1ffffff8
+   6d3bc: f8696949     	ldr	x9, [x10, x9]
+   6d3c0: 9ac82528     	lsr	x8, x9, x8
+   6d3c4: 3607d568     	tbz	w8, #0x0, 0x6ce70 <sde_crtc_commit_kickoff+0x49c>
+   6d3c8: f94007e9     	ldr	x9, [sp, #0x8]
+   6d3cc: 91004133     	add	x19, x9, #0x10
+   6d3d0: 88dffe68     	ldar	w8, [x19]
+   6d3d4: 11000508     	add	w8, w8, #0x1
+   6d3d8: b9001128     	str	w8, [x9, #0x10]
+   6d3dc: 90000008     	adrp	x8, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d3dc:  R_AARCH64_ADR_PREL_PG_HI21	__tracepoint_tracing_mark_write+0x40
+   6d3e0: 91000108     	add	x8, x8, #0x0
+		000000000006d3e0:  R_AARCH64_ADD_ABS_LO12_NC	__tracepoint_tracing_mark_write+0x40
+   6d3e4: c8dffd15     	ldar	x21, [x8]
+   6d3e8: b4000195     	cbz	x21, 0x6d418 <sde_crtc_commit_kickoff+0xa44>
+   6d3ec: 90000016     	adrp	x22, 0x6d000 <sde_crtc_commit_kickoff+0x62c>
+		000000000006d3ec:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xf290
+   6d3f0: 910002d6     	add	x22, x22, #0x0
+		000000000006d3f0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xf290
+   6d3f4: c8dffea8     	ldar	x8, [x21]
+   6d3f8: 528008a1     	mov	w1, #0x45               // =69
+   6d3fc: f94006a0     	ldr	x0, [x21, #0x8]
+   6d400: aa1603e3     	mov	x3, x22
+   6d404: f94007e2     	ldr	x2, [sp, #0x8]
+   6d408: 2a1f03e4     	mov	w4, wzr
+   6d40c: d63f0100     	blr	x8
+   6d410: f8418ea8     	ldr	x8, [x21, #0x18]!
+   6d414: b5ffff08     	cbnz	x8, 0x6d3f4 <sde_crtc_commit_kickoff+0xa20>
+   6d418: c8dffe68     	ldar	x8, [x19]
+   6d41c: f1000508     	subs	x8, x8, #0x1
+   6d420: f94007e9     	ldr	x9, [sp, #0x8]
+   6d424: b9001128     	str	w8, [x9, #0x10]
+   6d428: 540000a0     	b.eq	0x6d43c <sde_crtc_commit_kickoff+0xa68>
+   6d42c: f94007e8     	ldr	x8, [sp, #0x8]
+   6d430: 91004108     	add	x8, x8, #0x10
+   6d434: c8dffd08     	ldar	x8, [x8]
+   6d438: b5ffd1c8     	cbnz	x8, 0x6ce70 <sde_crtc_commit_kickoff+0x49c>
+   6d43c: 94000000     	bl	0x6d43c <sde_crtc_commit_kickoff+0xa68>
+		000000000006d43c:  R_AARCH64_CALL26	preempt_schedule_notrace
+   6d440: 17fffe8c     	b	0x6ce70 <sde_crtc_commit_kickoff+0x49c>
+   6d444: b8bfc348     	ldapr	w8, [x26]
+   6d448: f8bfc109     	ldapr	x9, [x8]
+   6d44c: f8bfc109     	ldapr	x9, [x8]
+   6d450: f8bfc109     	ldapr	x9, [x8]
+   6d454: f8bfc109     	ldapr	x9, [x8]
+   6d458: f8bfc109     	ldapr	x9, [x8]
+   6d45c: f8bfc109     	ldapr	x9, [x8]
+   6d460: f8bfc109     	ldapr	x9, [x8]
+   6d464: f8bfc109     	ldapr	x9, [x8]
+   6d468: d53cd048     	mrs	x8, TPIDR_EL2
+   6d46c: b8bfc268     	ldapr	w8, [x19]
+   6d470: f8bfc115     	ldapr	x21, [x8]
+   6d474: f8bfc2a8     	ldapr	x8, [x21]
+   6d478: f8bfc268     	ldapr	x8, [x19]
+   6d47c: f8bfc108     	ldapr	x8, [x8]
+   6d480: d53cd048     	mrs	x8, TPIDR_EL2
+   6d484: b8bfc2a8     	ldapr	w8, [x21]
+   6d488: f8bfc116     	ldapr	x22, [x8]
+   6d48c: f8bfc2c8     	ldapr	x8, [x22]
+   6d490: f8bfc2a8     	ldapr	x8, [x21]
+   6d494: f8bfc108     	ldapr	x8, [x8]
+   6d498: d53cd048     	mrs	x8, TPIDR_EL2
+   6d49c: b8bfc268     	ldapr	w8, [x19]
+   6d4a0: f8bfc115     	ldapr	x21, [x8]
+   6d4a4: f8bfc2a8     	ldapr	x8, [x21]
+   6d4a8: f8bfc268     	ldapr	x8, [x19]
+   6d4ac: f8bfc108     	ldapr	x8, [x8]
+   6d4b0: d53cd048     	mrs	x8, TPIDR_EL2
+   6d4b4: b8bfc268     	ldapr	w8, [x19]
+   6d4b8: f8bfc115     	ldapr	x21, [x8]
+   6d4bc: f8bfc2a8     	ldapr	x8, [x21]
+   6d4c0: f8bfc268     	ldapr	x8, [x19]
+   6d4c4: f8bfc108     	ldapr	x8, [x8]
+
