@@ -1,0 +1,352 @@
+===== APatch目录结构 =====
+/data/adb/ap/bin/bootctl
+/data/adb/ap/bin/busybox
+/data/adb/ap/bin/kptools
+/data/adb/ap/log/dmesg.log
+/data/adb/ap/log/dmesg.log.old.log
+/data/adb/ap/log/logcat.log
+/data/adb/ap/log/logcat.log.old.log
+/data/adb/ap/module_configs/hybrid_mount/tmp.config
+/data/adb/ap/ori.img
+/data/adb/ap/package_config
+/data/adb/ap/package_config.lock
+/data/adb/ap/su_path
+/data/adb/ap/version
+===== APatch启动脚本关键词 =====
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+Binary file /data/adb/ap/bin/apd matches
+===== Hybrid Mount阶段脚本 =====
+--- /data/adb/modules/hybrid_mount/boot-completed.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Remove only the obsolete pre-runtime-manager semaphore from older installs.
+# Current operation locks are file locks released automatically when the process exits.
+rmdir /dev/hybrid_mount_single_instance 2>/dev/null || :
+--- /data/adb/modules/hybrid_mount/emulated-soft-reboot.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# ksud invokes stage scripts by name, not Rust subcommands.
+MODDIR="${0%/*}"
+exec "$MODDIR/hybrid-mount" runtime prepare-reboot
+--- /data/adb/modules/hybrid_mount/metainstall.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+
+# metainstall.sh - partition symlink-only handling.
+# Hard rule: the only permitted operation is `ln -sf "./system/$partition" "$MODPATH/$partition"`.
+# No cp -a && rm -rf, no mv system/<partition>, and no normalisation logic.
+
+# The value must be this module's id from module.prop, not the binary name or the
+# /data/adb/hybrid-mount runtime directory: a module being installed compares it against
+# the directory it sees under /data/adb/modules to work out which metamodule it is under.
+if [ "$KSU" = "true" ]; then
+  export KSU_HAS_METAMODULE="true"
+  export KSU_METAMODULE="hybrid_mount"
+fi
+
+if [ "$APATCH" = "true" ]; then
+  export APATCH_HAS_METAMODULE="true"
+  export APATCH_METAMODULE="hybrid_mount"
+fi
+
+export HYBRID_MOUNT="true"
+
+MANAGED_PARTITIONS="odm product system_ext vendor mi_ext my_bigball my_carrier my_company my_engineering my_heytap my_manifest my_preload my_product my_region my_reserve my_stock oem optics prism"
+
+ui_print "- Hybrid Mount metainstall"
+
+# KernelSU's built-in installer resolves these functions dynamically while
+# install_module runs. Keep the canonical system/<partition> hierarchy intact
+# and translate the official REPLACE variable into OverlayFS opaque metadata.
+handle_partition() {
+  :
+}
+
+mark_replace() {
+  replace_target="$1"
+  mkdir -p "$replace_target" || return 1
+  setfattr -n trusted.overlay.opaque -v y "$replace_target"
+}
+
+install_module
+
+for partition in $MANAGED_PARTITIONS; do
+  # A module may already provide the promoted partition at the top level and
+  # keep system/<partition> as its compatibility alias.  Passing an existing
+  # directory to `ln` creates the link *inside* that directory (for example
+  # product/product), which later forces a mount over the whole partition.
+  if [ -e "$MODPATH/$partition" ] || [ -L "$MODPATH/$partition" ]; then
+    continue
+  fi
+
+  if [ ! -d "$MODPATH/system/$partition" ]; then
+    continue
+  fi
+
+  if [ -d "/$partition" ] && [ -L "/system/$partition" ]; then
+    ln -sf "./system/$partition" "$MODPATH/$partition"
+    ui_print "- linked /$partition"
+  fi
+done
+
+# An empty system directory has nothing to mount, so remove it to skip the system mount.
+if [ -d "$MODPATH/system" ] && [ -z "$(ls -A "$MODPATH/system" 2>/dev/null)" ]; then
+  rmdir "$MODPATH/system" 2>/dev/null
+  ui_print "- removed empty /system directory (skip system mount)"
+fi
+
+ui_print "- installation partition layout ready"
+--- /data/adb/modules/hybrid_mount/metamount.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+exec "${0%/*}/hybrid-mount" boot metamount
+--- /data/adb/modules/hybrid_mount/post-mount.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+exec "${0%/*}/hybrid-mount" boot post-mount
+--- /data/adb/modules/hybrid_mount/uninstall.sh
+#!/system/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+
+# uninstall.sh - uninstall cleanup: remove the runtime directory.
+# The manager uninstalls the module source directory; /data/adb/modules is untouched here.
+
+rm -rf "/data/adb/hybrid-mount"
+
+exit 0
+===== APatch最近启动日志 =====
+05-05 00:57:35.478  1225  1225 D APatchD : apd::module_config: Cleared temp config: /data/adb/ap/module_configs/hybrid_mount/tmp.config
+05-05 00:57:35.507  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+05-05 00:57:38.989  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+05-05 00:57:38.990  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+05-05 00:57:38.996  1323  1323 I HybridMount: hybrid_mount::framework::boot::hook: skip boot stage Metamount: apatch=true
+05-05 00:57:39.291  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+05-05 00:57:39.291  1225  1225 I APatchD : apd::metamodule: Executing metamodule post-mount.sh
+05-05 00:57:39.291  1225  1225 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/post-mount.sh
+05-05 00:57:39.301  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=startup
+05-05 00:57:39.301  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=startup, status=ok, elapsed_ms=0.3
+05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=config
+05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::config: module blacklist loaded: entries=8
+05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::boot: config info: moduledir = "/data/adb/modules"
+05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::boot: runtime: pid=1385, effective_mount_source=APatch, ksu_ioctl_active=false
+05-05 00:57:39.303  1385  1385 I HybridMount: hybrid_mount::framework::boot: capability: overlayfs_supported=true
+05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::framework::boot: capability: tmpfs_xattr_supported=false
+05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=config, status=ok, elapsed_ms=2.0
+05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=scan
+05-05 00:57:39.306  1385  1385 I HybridMount: hybrid_mount::framework::boot: scanned modules: 14
+05-05 00:57:39.306  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=scan, status=ok, elapsed_ms=2.5
+05-05 00:57:39.307  1385  1385 I HybridMount: hybrid_mount::mount::vfs: vfs key type does not answer; checking the bundled module (wants_vfs=false)
+05-05 00:57:39.307  1385  1385 I HybridMount: hybrid_mount::mount::vfs::lkm: trying VFS module candidate: /data/adb/modules/hybrid_mount/vfs/binaries/hybridmount-android13-5.15.ko
+05-05 00:57:39.313  1387  1387 I APatchD : apd::cli: command: Insmod { module: "/data/adb/modules/hybrid_mount/vfs/binaries/hybridmount-android13-5.15.ko", params: [] }
+05-05 00:57:39.400  1385  1385 I HybridMount: hybrid_mount::platform::sys::lkm: kernel module effect confirmed: loader=/data/adb/apd
+05-05 00:57:39.401  1385  1385 I HybridMount: hybrid_mount::framework::boot: vfs provider probe: wants_vfs=false, available=true, foreign_nomount=false, strict=false
+05-05 00:57:39.401  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=plan
+05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::framework::boot: plan: overlay_ops=9, overlay_modules=5, magic_modules=0, vfs_modules=0
+05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::framework::boot: plan metrics: modules=14, nodes=81, overlay_ops=9, shallow_targets=0, overlay_modules=5, magic_modules=0, vfs_modules=0
+05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=plan, status=ok, elapsed_ms=0.7
+05-05 00:57:39.403  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::framework::boot: module snapshot saved: modules=14
+05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=1.7
+05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::framework::boot: planned state saved: overlay_modules=5, magic_modules=0
+05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay storage sizing inputs: overlay_module_roots=5, shallow_copy_roots=0, total_paths=5
+05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::platform::sys::temp: runtime temporary directory created: base=/mnt, path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF
+05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=storage
+05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage setup start: mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, requested_mode=ext4, sizing_paths=5, image=/data/adb/hybrid-mount/modules.img
+05-05 00:57:39.406  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: storage backend select: mode=ext4
+05-05 00:57:39.407  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image plan: source_bytes=26702848, source_entries=120, image_bytes=67108864, block_size=1024, sizing_paths=5
+05-05 00:57:39.407  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image format start: path=/data/adb/hybrid-mount/modules.img
+05-05 00:57:39.418  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image format complete: path=/data/adb/hybrid-mount/modules.img, implementation=/system/bin/mke2fs, block_size=1024, bytes_per_inode=4096, features=^has_journal
+05-05 00:57:39.418  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image check start: path=/data/adb/hybrid-mount/modules.img, implementation=system_e2fsck
+05-05 00:57:39.430  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image check complete: path=/data/adb/hybrid-mount/modules.img
+05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image mounted: image=/data/adb/hybrid-mount/modules.img, target=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke start: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke ioctl skipped: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, reason=non_ksu, fallback=lkm
+05-05 00:57:39.976  1398  1398 I APatchD : apd::cli: command: Insmod { module: "/data/adb/modules/hybrid_mount/lkm/binaries/nuke-android13-5.15.ko", params: ["mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK", "symaddr=0xffffffd987d01140"] }
+05-05 00:57:40.053  1398  1398 E APatchD : apd::cli: Error: load module failed: /data/adb/modules/hybrid_mount/lkm/binaries/nuke-android13-5.15.ko
+05-05 00:57:40.063  1385  1385 I HybridMount: hybrid_mount::platform::sys::lkm: kernel module effect confirmed: loader=/data/adb/apd
+05-05 00:57:40.064  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke complete: backend=lkm, path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:40.064  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage setup complete: mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:40.065  1385  1385 I HybridMount: hybrid_mount::framework::boot: storage state saved: requested_mode=ext4, actual_mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:40.065  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging start: root=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, modules=5
+05-05 00:57:40.091  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging tree complete: dirs=74, files=9, symlinks=0, whiteouts=0, opaque=48, bytes=26183185, destination_mount=fs=ext4,mount=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK,source=/dev/block/loop45,device=7:360,propagation=private
+05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging complete: root=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, operations=9, shallow_targets=0, normalized_layer_roots=12
+05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=storage, status=ok, elapsed_ms=686.4
+05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::framework::boot: magic staging skipped: reason=no_magic_modules
+05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=overlay
+05-05 00:57:40.094  1385  1385 W HybridMount: hybrid_mount::mount::overlayfs::exec: fsopen failed, fallback to legacy mount: fsconfig lowerdir /mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/com.omarea.vtools/system/app:/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/com.xiaomi.xmsf/system/app:/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/iwan_20261108182051/system/app:/system/app: Invalid argument (os error 22)
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=overlay, status=ok, elapsed_ms=4.4
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=magic
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=magic, status=ok, elapsed_ms=0.0
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=vfs
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::framework::boot: vfs phase skipped: reason=no_vfs_modules
+05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=vfs, status=ok, elapsed_ms=0.0
+05-05 00:57:40.098  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=0.7
+05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=cleanup
+05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage teardown start: mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage teardown complete: mode=ext4
+05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::platform::sys::temp: runtime temporary directory removed: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF
+05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=cleanup, status=ok, elapsed_ms=1.3
+05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+05-05 00:57:40.101  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=0.8
+05-05 00:57:40.105  1400  1400 D APatchD : apd::module_config: Config file not found: /data/adb/ap/module_configs/hybrid_mount/tmp.config
+05-05 00:57:40.105  1400  1400 D APatchD : apd::module_config: Saved 1 entries to /data/adb/ap/module_configs/hybrid_mount/tmp.config
+05-05 00:57:40.115  1385  1385 I HybridMount: hybrid_mount::framework::boot: mount pipeline completed
+05-05 00:57:40.118  1225  1225 I APatchD : apd::metamodule: Metamodule post-mount.sh executed successfully
+05-05 00:57:40.118  1225  1225 I APatchD : apd::module: /data/adb/post-mount.d not exists, skip
+05-05 00:57:40.118  1225  1225 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/post-mount.sh
+05-05 00:57:40.122  1401  1401 I HybridMount: hybrid_mount::framework::boot: boot generation already applied; skipping duplicate mount hook
+12-29 16:06:02.525  2676  2676 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+12-29 16:06:08.010  3047  3047 W ThanoxLog: ContextImplSubModule hookEnforce...
+12-29 16:06:08.011  3047  3047 W ThanoxLog: ContextImplSubModule hookEnforce OK:[VeRRkHIyPNQ.QksBLSk.na.XC_MethodHook$Unhook@7a75525]
+12-29 16:06:12.257  5560  5560 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+12-29 16:06:12.257  5560  5560 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/boot-completed.sh
+12-29 16:06:12.285  5560  5560 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/boot-completed.sh
