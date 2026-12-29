@@ -1,0 +1,55 @@
+name: Build ADFR40 KPM
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/build-adfr40.yml"
+      - "kpm/adfr40.c"
+      - "kpm/adfr40.lds"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld git
+
+      - name: Get KernelPatch headers
+        run: git clone --depth=1 https://github.com/bmax121/KernelPatch.git "$RUNNER_TEMP/KernelPatch"
+
+      - name: Build KPM
+        shell: bash
+        run: |
+          set -euo pipefail
+          KP="$RUNNER_TEMP/KernelPatch"
+          mkdir -p build
+          clang --target=aarch64-none-elf -nostdinc \
+            -fno-pic -fno-PIC -fno-pie -fno-stack-protector \
+            -fno-asynchronous-unwind-tables -fno-unwind-tables \
+            -fno-exceptions -O2 \
+            -I"$KP/kpms/demo-hello" \
+            -I"$KP/kernel/include" \
+            -I"$KP/kernel/patch/include" \
+            -I"$KP/kernel/linux/include" \
+            -I"$KP/kernel/linux/arch/arm64/include" \
+            -I"$KP/kernel/linux/tools/arch/arm64/include" \
+            -c kpm/adfr40.c -o build/adfr40.o
+          ld.lld -r -T kpm/adfr40.lds -o build/adfr40.kpm build/adfr40.o
+          file build/adfr40.kpm
+          sha256sum build/adfr40.kpm
+
+      - name: Upload KPM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: adfr40-kpm
+          path: build/adfr40.kpm
+          if-no-files-found: error
