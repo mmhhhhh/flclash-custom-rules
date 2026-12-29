@@ -1,0 +1,236 @@
+
+/sdcard/Download/msm_drm_original.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000095f34 <sde_encoder_phys_cmd_cont_splash_mode_set>:
+   960d0: f2aa2e60     	movk	x0, #0x5173, lsl #16
+   960d4: 90000002     	adrp	x2, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   960d8: f2dea900     	movk	x0, #0xf548, lsl #32
+   960dc: 91000042     	add	x2, x2, #0x0
+   960e0: f2fb62c0     	movk	x0, #0xdb16, lsl #48
+   960e4: aa0803e1     	mov	x1, x8
+   960e8: 94000000     	bl	0x960e8 <sde_encoder_phys_cmd_cont_splash_mode_set+0x1b4>
+   960ec: a94003e8     	ldp	x8, x0, [sp]
+   960f0: 17ffffda     	b	0x96058 <sde_encoder_phys_cmd_cont_splash_mode_set+0x124>
+   960f4: d2807060     	mov	x0, #0x383              // =899
+   960f8: 90000002     	adrp	x2, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   960fc: f2b38480     	movk	x0, #0x9c24, lsl #16
+   96100: 91000042     	add	x2, x2, #0x0
+   96104: f2d3c5a0     	movk	x0, #0x9e2d, lsl #32
+   96108: aa0803e1     	mov	x1, x8
+   9610c: f2eaa780     	movk	x0, #0x553c, lsl #48
+   96110: f90007e8     	str	x8, [sp, #0x8]
+   96114: 94000000     	bl	0x96114 <sde_encoder_phys_cmd_cont_splash_mode_set+0x1e0>
+   96118: f94007e8     	ldr	x8, [sp, #0x8]
+   9611c: 17ffffda     	b	0x96084 <sde_encoder_phys_cmd_cont_splash_mode_set+0x150>
+   96120: d281ab00     	mov	x0, #0xd58              // =3416
+   96124: 90000002     	adrp	x2, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96128: f2a81f00     	movk	x0, #0x40f8, lsl #16
+   9612c: 91000042     	add	x2, x2, #0x0
+   96130: f2d35c60     	movk	x0, #0x9ae3, lsl #32
+   96134: aa0803e1     	mov	x1, x8
+   96138: f2e9afc0     	movk	x0, #0x4d7e, lsl #48
+   9613c: f90007e8     	str	x8, [sp, #0x8]
+   96140: 94000000     	bl	0x96140 <sde_encoder_phys_cmd_cont_splash_mode_set+0x20c>
+   96144: f94007e8     	ldr	x8, [sp, #0x8]
+   96148: 17ffffac     	b	0x95ff8 <sde_encoder_phys_cmd_cont_splash_mode_set+0xc4>
+
+000000000009614c <sde_encoder_phys_cmd_mode_fixup>:
+   9614c: d503233f     	paciasp
+   96150: f800865e     	str	x30, [x18], #0x8
+   96154: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   96158: f9000bf3     	str	x19, [sp, #0x10]
+   9615c: 910003fd     	mov	x29, sp
+   96160: b40006a0     	cbz	x0, 0x96234 <sde_encoder_phys_cmd_mode_fixup+0xe8>
+   96164: 90000008     	adrp	x8, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96168: aa0003f3     	mov	x19, x0
+   9616c: 39400108     	ldrb	w8, [x8]
+   96170: 36100188     	tbz	w8, #0x2, 0x961a0 <sde_encoder_phys_cmd_mode_fixup+0x54>
+   96174: f9400268     	ldr	x8, [x19]
+   96178: b4000068     	cbz	x8, 0x96184 <sde_encoder_phys_cmd_mode_fixup+0x38>
+   9617c: b9401902     	ldr	w2, [x8, #0x18]
+   96180: 14000002     	b	0x96188 <sde_encoder_phys_cmd_mode_fixup+0x3c>
+   96184: 12800002     	mov	w2, #-0x1               // =-1
+   96188: b9424268     	ldr	w8, [x19, #0x240]
+   9618c: 90000001     	adrp	x1, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96190: 91000021     	add	x1, x1, #0x0
+   96194: 52800020     	mov	w0, #0x1                // =1
+   96198: 51000503     	sub	w3, w8, #0x1
+   9619c: 94000000     	bl	0x9619c <sde_encoder_phys_cmd_mode_fixup+0x50>
+   961a0: f9400669     	ldr	x9, [x19, #0x8]
+   961a4: b4000489     	cbz	x9, 0x96234 <sde_encoder_phys_cmd_mode_fixup+0xe8>
+   961a8: f9437528     	ldr	x8, [x9, #0x6e8]
+   961ac: f9400508     	ldr	x8, [x8, #0x8]
+   961b0: b40006a8     	cbz	x8, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   961b4: b94b7108     	ldr	w8, [x8, #0xb70]
+   961b8: f943a529     	ldr	x9, [x9, #0x748]
+   961bc: 7100251f     	cmp	w8, #0x9
+   961c0: 54000248     	b.hi	0x96208 <sde_encoder_phys_cmd_mode_fixup+0xbc>
+   961c4: b4000609     	cbz	x9, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   961c8: f9408520     	ldr	x0, [x9, #0x108]
+   961cc: b40005c0     	cbz	x0, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   961d0: 39611008     	ldrb	w8, [x0, #0x844]
+   961d4: 34000588     	cbz	w8, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   961d8: 90000008     	adrp	x8, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   961dc: b9400108     	ldr	w8, [x8]
+   961e0: 7101911f     	cmp	w8, #0x64
+   961e4: 5400024b     	b.lt	0x9622c <sde_encoder_phys_cmd_mode_fixup+0xe0>
+   961e8: 90000008     	adrp	x8, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   961ec: b9400108     	ldr	w8, [x8]
+   961f0: 7101911f     	cmp	w8, #0x64
+   961f4: 5400036b     	b.lt	0x96260 <sde_encoder_phys_cmd_mode_fixup+0x114>
+   961f8: 90000008     	adrp	x8, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   961fc: b9400108     	ldr	w8, [x8]
+   96200: 7101911f     	cmp	w8, #0x64
+   96204: 1400001c     	b	0x96274 <sde_encoder_phys_cmd_mode_fixup+0x128>
+   96208: b40003e9     	cbz	x9, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   9620c: f9408520     	ldr	x0, [x9, #0x108]
+   96210: b40003a0     	cbz	x0, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   96214: 39611009     	ldrb	w9, [x0, #0x844]
+   96218: 34000369     	cbz	w9, 0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   9621c: 90000009     	adrp	x9, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96220: b9400129     	ldr	w9, [x9]
+   96224: 6b08013f     	cmp	w9, w8
+   96228: 5400014a     	b.ge	0x96250 <sde_encoder_phys_cmd_mode_fixup+0x104>
+   9622c: 528003c1     	mov	w1, #0x1e               // =30
+   96230: 14000013     	b	0x9627c <sde_encoder_phys_cmd_mode_fixup+0x130>
+   96234: 90000000     	adrp	x0, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96238: 90000001     	adrp	x1, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   9623c: 91000000     	add	x0, x0, #0x0
+   96240: 91000021     	add	x1, x1, #0x0
+   96244: 52800a62     	mov	w2, #0x53               // =83
+   96248: 94000000     	bl	0x96248 <sde_encoder_phys_cmd_mode_fixup+0xfc>
+   9624c: 1400000e     	b	0x96284 <sde_encoder_phys_cmd_mode_fixup+0x138>
+   96250: 90000009     	adrp	x9, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   96254: b9400129     	ldr	w9, [x9]
+   96258: 6b08013f     	cmp	w9, w8
+   9625c: 5400006a     	b.ge	0x96268 <sde_encoder_phys_cmd_mode_fixup+0x11c>
+   96260: 52800281     	mov	w1, #0x14               // =20
+   96264: 14000006     	b	0x9627c <sde_encoder_phys_cmd_mode_fixup+0x130>
+   96268: 90000009     	adrp	x9, 0x96000 <sde_encoder_phys_cmd_cont_splash_mode_set+0xcc>
+   9626c: b9400129     	ldr	w9, [x9]
+   96270: 6b08013f     	cmp	w9, w8
+   96274: 52800148     	mov	w8, #0xa                // =10
+   96278: 1a9fb501     	csinc	w1, w8, wzr, lt
+   9627c: 2a1f03e2     	mov	w2, wzr
+   96280: 94000000     	bl	0x96280 <sde_encoder_phys_cmd_mode_fixup+0x134>
+   96284: f9400bf3     	ldr	x19, [sp, #0x10]
+   96288: 52800020     	mov	w0, #0x1                // =1
+   9628c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+
+/sdcard/Download/msm_drm_original.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+00000000000c5e3c <sde_connector_handle_panel_id>:
+   c5f80: aa1403e8     	mov	x8, x20
+   c5f84: f943a663     	ldr	x3, [x19, #0x748]
+   c5f88: 17ffffe2     	b	0xc5f10 <sde_connector_handle_panel_id+0xd4>
+
+00000000000c5f8c <sde_connector_check_status_work>:
+   c5f8c: d503233f     	paciasp
+   c5f90: f800865e     	str	x30, [x18], #0x8
+   c5f94: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   c5f98: a90157f6     	stp	x22, x21, [sp, #0x10]
+   c5f9c: 910003fd     	mov	x29, sp
+   c5fa0: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   c5fa4: f132a013     	subs	x19, x0, #0xca8
+   c5fa8: 54000740     	b.eq	0xc6090 <sde_connector_check_status_work+0x104>
+   c5fac: 911e0274     	add	x20, x19, #0x780
+   c5fb0: aa1403e0     	mov	x0, x20
+   c5fb4: 94000000     	bl	0xc5fb4 <sde_connector_check_status_work+0x28>
+   c5fb8: f9443268     	ldr	x8, [x19, #0x860]
+   c5fbc: b4000108     	cbz	x8, 0xc5fdc <sde_connector_check_status_work+0x50>
+   c5fc0: f9400269     	ldr	x9, [x19]
+   c5fc4: f9400529     	ldr	x9, [x9, #0x8]
+   c5fc8: 79421929     	ldrh	w9, [x9, #0x10c]
+   c5fcc: 37200089     	tbnz	w9, #0x4, 0xc5fdc <sde_connector_check_status_work+0x50>
+   c5fd0: b9490669     	ldr	w9, [x19, #0x904]
+   c5fd4: 7100153f     	cmp	w9, #0x5
+   c5fd8: 54000221     	b.ne	0xc601c <sde_connector_check_status_work+0x90>
+   c5fdc: 90000008     	adrp	x8, 0xc5000 <sde_connector_init+0x38c>
+   c5fe0: 39400108     	ldrb	w8, [x8]
+   c5fe4: 361000c8     	tbz	w8, #0x2, 0xc5ffc <sde_connector_check_status_work+0x70>
+   c5fe8: 90000001     	adrp	x1, 0xc5000 <sde_connector_init+0x38c>
+   c5fec: b9490262     	ldr	w2, [x19, #0x900]
+   c5ff0: 91000021     	add	x1, x1, #0x0
+   c5ff4: 52800020     	mov	w0, #0x1                // =1
+   c5ff8: 94000000     	bl	0xc5ff8 <sde_connector_check_status_work+0x6c>
+   c5ffc: aa1403e0     	mov	x0, x20
+   c6000: 94000000     	bl	0xc6000 <sde_connector_check_status_work+0x74>
+   c6004: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   c6008: a94157f6     	ldp	x22, x21, [sp, #0x10]
+   c600c: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   c6010: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   c6014: d50323bf     	autiasp
+   c6018: d65f03c0     	ret
+   c601c: f943a675     	ldr	x21, [x19, #0x748]
+   c6020: b4000795     	cbz	x21, 0xc6110 <sde_connector_check_status_work+0x184>
+   c6024: f9437669     	ldr	x9, [x19, #0x6e8]
+   c6028: f9400536     	ldr	x22, [x9, #0x8]
+   c602c: b4000736     	cbz	x22, 0xc6110 <sde_connector_check_status_work+0x184>
+   c6030: 94000000     	bl	0xc6030 <sde_connector_check_status_work+0xa4>
+   c6034: f945b6c8     	ldr	x8, [x22, #0xb68]
+   c6038: d29ef9e9     	mov	x9, #0xf7cf             // =63439
+   c603c: f2bc6a69     	movk	x9, #0xe353, lsl #16
+   c6040: f2d374a9     	movk	x9, #0x9ba5, lsl #32
+   c6044: cb080008     	sub	x8, x0, x8
+   c6048: f2e41889     	movk	x9, #0x20c4, lsl #48
+   c604c: 9b497d08     	smulh	x8, x8, x9
+   c6050: 9347fd09     	asr	x9, x8, #7
+   c6054: 8b48fd28     	add	x8, x9, x8, lsr #63
+   c6058: 528847e9     	mov	w9, #0x423f             // =16959
+   c605c: 72a001e9     	movk	w9, #0xf, lsl #16
+   c6060: eb09011f     	cmp	x8, x9
+   c6064: 54000249     	b.ls	0xc60ac <sde_connector_check_status_work+0x120>
+   c6068: b94b62c9     	ldr	w9, [x22, #0xb60]
+   c606c: 5292d00a     	mov	w10, #0x9680            // =38528
+   c6070: 72a0130a     	movk	w10, #0x98, lsl #16
+   c6074: 92407d08     	and	x8, x8, #0xffffffff
+   c6078: f905b6c0     	str	x0, [x22, #0xb68]
+   c607c: 9b0a7d29     	mul	x9, x9, x10
+   c6080: b90b62df     	str	wzr, [x22, #0xb60]
+   c6084: 9ac80928     	udiv	x8, x9, x8
+   c6088: b90b72c8     	str	w8, [x22, #0xb70]
+   c608c: 14000009     	b	0xc60b0 <sde_connector_check_status_work+0x124>
+   c6090: 90000000     	adrp	x0, 0xc6000 <sde_connector_check_status_work+0x74>
+   c6094: 90000001     	adrp	x1, 0xc6000 <sde_connector_check_status_work+0x74>
+   c6098: 91000000     	add	x0, x0, #0x0
+   c609c: 91000021     	add	x1, x1, #0x0
+   c60a0: 52816742     	mov	w2, #0xb3a              // =2874
+   c60a4: 94000000     	bl	0xc60a4 <sde_connector_check_status_work+0x118>
+   c60a8: 17ffffd7     	b	0xc6004 <sde_connector_check_status_work+0x78>
+   c60ac: b94b72c8     	ldr	w8, [x22, #0xb70]
+   c60b0: f94086a0     	ldr	x0, [x21, #0x108]
+   c60b4: b40002c0     	cbz	x0, 0xc610c <sde_connector_check_status_work+0x180>
+   c60b8: 39611009     	ldrb	w9, [x0, #0x844]
+   c60bc: 34000289     	cbz	w9, 0xc610c <sde_connector_check_status_work+0x180>
+   c60c0: 90000009     	adrp	x9, 0xc6000 <sde_connector_check_status_work+0x74>
+   c60c4: b9400129     	ldr	w9, [x9]
+   c60c8: 6b08013f     	cmp	w9, w8
+   c60cc: 5400006a     	b.ge	0xc60d8 <sde_connector_check_status_work+0x14c>
+   c60d0: 528003c1     	mov	w1, #0x1e               // =30
+   c60d4: 1400000c     	b	0xc6104 <sde_connector_check_status_work+0x178>
+   c60d8: 90000009     	adrp	x9, 0xc6000 <sde_connector_check_status_work+0x74>
+   c60dc: b9400129     	ldr	w9, [x9]
+   c60e0: 6b08013f     	cmp	w9, w8
+   c60e4: 5400006a     	b.ge	0xc60f0 <sde_connector_check_status_work+0x164>
+   c60e8: 52800281     	mov	w1, #0x14               // =20
+   c60ec: 14000006     	b	0xc6104 <sde_connector_check_status_work+0x178>
+   c60f0: 90000009     	adrp	x9, 0xc6000 <sde_connector_check_status_work+0x74>
+   c60f4: b9400129     	ldr	w9, [x9]
+   c60f8: 6b08013f     	cmp	w9, w8
+   c60fc: 52800148     	mov	w8, #0xa                // =10
+   c6100: 1a9fb501     	csinc	w1, w8, wzr, lt
+   c6104: 2a1f03e2     	mov	w2, wzr
+   c6108: 94000000     	bl	0xc6108 <sde_connector_check_status_work+0x17c>
+   c610c: f9443268     	ldr	x8, [x19, #0x860]
+   c6110: 90000009     	adrp	x9, 0xc6000 <sde_connector_check_status_work+0x74>
+   c6114: 91000129     	add	x9, x9, #0x0
+   c6118: eb09011f     	cmp	x8, x9
+   c611c: 540004a1     	b.ne	0xc61b0 <sde_connector_check_status_work+0x224>
+   c6120: f943a661     	ldr	x1, [x19, #0x748]
+   c6124: aa1303e0     	mov	x0, x19
+   c6128: 2a1f03e2     	mov	w2, wzr
+   c612c: d63f0100     	blr	x8
