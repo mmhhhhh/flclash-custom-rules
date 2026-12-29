@@ -1,0 +1,4 @@
+lrwxrwxrwx 1 root root 16 1970-05-05 00:57 /dev/block/bootdevice/by-name/dtbo_a -> /dev/block/sde17
+lrwxrwxrwx 1 root root 16 1970-05-05 00:57 /dev/block/bootdevice/by-name/dtbo_b -> /dev/block/sde47
+lrwxrwxrwx 1 root root 16 1970-05-05 00:57 /dev/block/by-name/dtbo_a -> /dev/block/sde17
+lrwxrwxrwx 1 root root 16 1970-05-05 00:57 /dev/block/by-name/dtbo_b -> /dev/block/sde47
