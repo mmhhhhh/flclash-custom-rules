@@ -1,0 +1,753 @@
+
+/sdcard/Download/msm_drm_original.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000176674 <dsi_panel_set_adfr>:
+  176674: d503233f     	paciasp
+  176678: f800865e     	str	x30, [x18], #0x8
+  17667c: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+  176680: f9000bf9     	str	x25, [sp, #0x10]
+  176684: 910003fd     	mov	x29, sp
+  176688: a9025ff8     	stp	x24, x23, [sp, #0x20]
+  17668c: a90357f6     	stp	x22, x21, [sp, #0x30]
+  176690: a9044ff4     	stp	x20, x19, [sp, #0x40]
+  176694: b4000960     	cbz	x0, 0x1767c0 <dsi_panel_set_adfr+0x14c>
+  176698: aa0003f5     	mov	x21, x0
+  17669c: f9429408     	ldr	x8, [x0, #0x528]
+  1766a0: b4000908     	cbz	x8, 0x1767c0 <dsi_panel_set_adfr+0x14c>
+  1766a4: 2a0103f4     	mov	w20, w1
+  1766a8: b9483aa9     	ldr	w9, [x21, #0x838]
+  1766ac: 35000949     	cbnz	w9, 0x1767d4 <dsi_panel_set_adfr+0x160>
+  1766b0: b9402d03     	ldr	w3, [x8, #0x2c]
+  1766b4: 7101e07f     	cmp	w3, #0x78
+  1766b8: 540009e1     	b.ne	0x1767f4 <dsi_panel_set_adfr+0x180>
+  1766bc: 910fc2b3     	add	x19, x21, #0x3f0
+  1766c0: 2a0203f6     	mov	w22, w2
+  1766c4: aa1303e0     	mov	x0, x19
+  1766c8: 94000000     	bl	0x1766c8 <dsi_panel_set_adfr+0x54>
+  1766cc: 395c52a8     	ldrb	w8, [x21, #0x714]
+  1766d0: 34000608     	cbz	w8, 0x176790 <dsi_panel_set_adfr+0x11c>
+  1766d4: 53107e88     	lsr	w8, w20, #16
+  1766d8: 90000019     	adrp	x25, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1766dc: 7100091f     	cmp	w8, #0x2
+  1766e0: 1a9f9518     	csinc	w24, w8, wzr, ls
+  1766e4: 370000f6     	tbnz	w22, #0x0, 0x176700 <dsi_panel_set_adfr+0x8c>
+  1766e8: 2a1f03f7     	mov	w23, wzr
+  1766ec: 52800028     	mov	w8, #0x1                // =1
+  1766f0: 34000258     	cbz	w24, 0x176738 <dsi_panel_set_adfr+0xc4>
+  1766f4: b9400329     	ldr	w9, [x25]
+  1766f8: 6b18013f     	cmp	w9, w24
+  1766fc: 540001e0     	b.eq	0x176738 <dsi_panel_set_adfr+0xc4>
+  176700: aa1503e0     	mov	x0, x21
+  176704: 528004e1     	mov	w1, #0x27               // =39
+  176708: 94000000     	bl	0x176708 <dsi_panel_set_adfr+0x94>
+  17670c: 2a0003f7     	mov	w23, w0
+  176710: 34000120     	cbz	w0, 0x176734 <dsi_panel_set_adfr+0xc0>
+  176714: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176718: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  17671c: f94002a3     	ldr	x3, [x21]
+  176720: 91000021     	add	x1, x1, #0x0
+  176724: 91000042     	add	x2, x2, #0x0
+  176728: aa1f03e0     	mov	x0, xzr
+  17672c: 2a1703e4     	mov	w4, w23
+  176730: 94000000     	bl	0x176730 <dsi_panel_set_adfr+0xbc>
+  176734: 2a1f03e8     	mov	w8, wzr
+  176738: 34000058     	cbz	w24, 0x176740 <dsi_panel_set_adfr+0xcc>
+  17673c: b9000338     	str	w24, [x25]
+  176740: 12003e96     	and	w22, w20, #0xffff
+  176744: 34000088     	cbz	w8, 0x176754 <dsi_panel_set_adfr+0xe0>
+  176748: b9483ea8     	ldr	w8, [x21, #0x83c]
+  17674c: 6b0802df     	cmp	w22, w8
+  176750: 54000220     	b.eq	0x176794 <dsi_panel_set_adfr+0x120>
+  176754: b9400322     	ldr	w2, [x25]
+  176758: 7100045f     	cmp	w2, #0x1
+  17675c: 540005c1     	b.ne	0x176814 <dsi_panel_set_adfr+0x1a0>
+  176760: b9483ea8     	ldr	w8, [x21, #0x83c]
+  176764: 6b0802df     	cmp	w22, w8
+  176768: 54000160     	b.eq	0x176794 <dsi_panel_set_adfr+0x120>
+  17676c: 12003e88     	and	w8, w20, #0xffff
+  176770: 7100051f     	cmp	w8, #0x1
+  176774: 540007e0     	b.eq	0x176870 <dsi_panel_set_adfr+0x1fc>
+  176778: 7100a11f     	cmp	w8, #0x28
+  17677c: 540007e0     	b.eq	0x176878 <dsi_panel_set_adfr+0x204>
+  176780: 7100291f     	cmp	w8, #0xa
+  176784: 540007e1     	b.ne	0x176880 <dsi_panel_set_adfr+0x20c>
+  176788: 52800521     	mov	w1, #0x29               // =41
+  17678c: 1400003e     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176790: 2a1f03f7     	mov	w23, wzr
+  176794: aa1303e0     	mov	x0, x19
+  176798: 94000000     	bl	0x176798 <dsi_panel_set_adfr+0x124>
+  17679c: 2a1703e0     	mov	w0, w23
+  1767a0: f9400bf9     	ldr	x25, [sp, #0x10]
+  1767a4: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+  1767a8: a94357f6     	ldp	x22, x21, [sp, #0x30]
+  1767ac: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+  1767b0: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+  1767b4: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  1767b8: d50323bf     	autiasp
+  1767bc: d65f03c0     	ret
+  1767c0: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1767c4: 91000000     	add	x0, x0, #0x0
+  1767c8: 94000000     	bl	0x1767c8 <dsi_panel_set_adfr+0x154>
+  1767cc: 128002b7     	mov	w23, #-0x16             // =-22
+  1767d0: 17fffff3     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  1767d4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1767d8: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1767dc: 91000000     	add	x0, x0, #0x0
+  1767e0: 91000021     	add	x1, x1, #0x0
+  1767e4: 2a1403e2     	mov	w2, w20
+  1767e8: 94000000     	bl	0x1767e8 <dsi_panel_set_adfr+0x174>
+  1767ec: 128002b7     	mov	w23, #-0x16             // =-22
+  1767f0: 17ffffeb     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  1767f4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1767f8: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1767fc: 91000000     	add	x0, x0, #0x0
+  176800: 91000021     	add	x1, x1, #0x0
+  176804: 2a1403e2     	mov	w2, w20
+  176808: 94000000     	bl	0x176808 <dsi_panel_set_adfr+0x194>
+  17680c: 128002b7     	mov	w23, #-0x16             // =-22
+  176810: 17ffffe3     	b	0x17679c <dsi_panel_set_adfr+0x128>
+  176814: 7100085f     	cmp	w2, #0x2
+  176818: 540001c1     	b.ne	0x176850 <dsi_panel_set_adfr+0x1dc>
+  17681c: 12003e89     	and	w9, w20, #0xffff
+  176820: 51000528     	sub	w8, w9, #0x1
+  176824: 7100ed1f     	cmp	w8, #0x3b
+  176828: 54000588     	b.hi	0x1768d8 <dsi_panel_set_adfr+0x264>
+  17682c: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176830: 91000129     	add	x9, x9, #0x0
+  176834: 1000008a     	adr	x10, 0x176844 <dsi_panel_set_adfr+0x1d0>
+  176838: 3868692b     	ldrb	w11, [x9, x8]
+  17683c: 8b0b094a     	add	x10, x10, x11, lsl #2
+  176840: d61f0140     	br	x10
+  176844: d503249f     	bti	j
+  176848: 528004c1     	mov	w1, #0x26               // =38
+  17684c: 1400003e     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176850: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176854: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176858: 91000000     	add	x0, x0, #0x0
+  17685c: 91000021     	add	x1, x1, #0x0
+  176860: 2a1803e3     	mov	w3, w24
+  176864: 2a1603e4     	mov	w4, w22
+  176868: 94000000     	bl	0x176868 <dsi_panel_set_adfr+0x1f4>
+  17686c: 17ffffca     	b	0x176794 <dsi_panel_set_adfr+0x120>
+  176870: 52800501     	mov	w1, #0x28               // =40
+  176874: 14000004     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176878: 52800581     	mov	w1, #0x2c               // =44
+  17687c: 14000002     	b	0x176884 <dsi_panel_set_adfr+0x210>
+  176880: 52800561     	mov	w1, #0x2b               // =43
+  176884: aa1503e0     	mov	x0, x21
+  176888: 94000000     	bl	0x176888 <dsi_panel_set_adfr+0x214>
+  17688c: 2a0003f7     	mov	w23, w0
+  176890: 35000060     	cbnz	w0, 0x17689c <dsi_panel_set_adfr+0x228>
+  176894: b9083eb6     	str	w22, [x21, #0x83c]
+  176898: 14000006     	b	0x1768b0 <dsi_panel_set_adfr+0x23c>
+  17689c: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1768a0: f94002a1     	ldr	x1, [x21]
+  1768a4: 91000000     	add	x0, x0, #0x0
+  1768a8: 2a1703e2     	mov	w2, w23
+  1768ac: 94000000     	bl	0x1768ac <dsi_panel_set_adfr+0x238>
+  1768b0: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1768b4: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1768b8: 91000000     	add	x0, x0, #0x0
+  1768bc: 91000021     	add	x1, x1, #0x0
+  1768c0: 2a1603e2     	mov	w2, w22
+  1768c4: 2a1403e3     	mov	w3, w20
+  1768c8: 94000000     	bl	0x1768c8 <dsi_panel_set_adfr+0x254>
+  1768cc: 52800028     	mov	w8, #0x1                // =1
+  1768d0: 392112a8     	strb	w8, [x21, #0x844]
+  1768d4: 17ffffb0     	b	0x176794 <dsi_panel_set_adfr+0x120>
+  1768d8: 7101e13f     	cmp	w9, #0x78
+  1768dc: 54000061     	b.ne	0x1768e8 <dsi_panel_set_adfr+0x274>
+  1768e0: 528003a1     	mov	w1, #0x1d               // =29
+  1768e4: 14000018     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  1768e8: d503249f     	bti	j
+  1768ec: 52800481     	mov	w1, #0x24               // =36
+  1768f0: 14000015     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  1768f4: d503249f     	bti	j
+  1768f8: 528004a1     	mov	w1, #0x25               // =37
+  1768fc: 14000012     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176900: d503249f     	bti	j
+  176904: 52800461     	mov	w1, #0x23               // =35
+  176908: 1400000f     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  17690c: d503249f     	bti	j
+  176910: 52800441     	mov	w1, #0x22               // =34
+  176914: 1400000c     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176918: d503249f     	bti	j
+  17691c: 52800421     	mov	w1, #0x21               // =33
+  176920: 14000009     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176924: d503249f     	bti	j
+  176928: 52800401     	mov	w1, #0x20               // =32
+  17692c: 14000006     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  176930: d503249f     	bti	j
+  176934: 528003e1     	mov	w1, #0x1f               // =31
+  176938: 14000003     	b	0x176944 <dsi_panel_set_adfr+0x2d0>
+  17693c: d503249f     	bti	j
+  176940: 528003c1     	mov	w1, #0x1e               // =30
+  176944: aa1503e0     	mov	x0, x21
+  176948: 94000000     	bl	0x176948 <dsi_panel_set_adfr+0x2d4>
+  17694c: 2a0003f7     	mov	w23, w0
+  176950: 35000060     	cbnz	w0, 0x17695c <dsi_panel_set_adfr+0x2e8>
+  176954: b9083eb6     	str	w22, [x21, #0x83c]
+  176958: 14000006     	b	0x176970 <dsi_panel_set_adfr+0x2fc>
+  17695c: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176960: f94002a1     	ldr	x1, [x21]
+  176964: 91000000     	add	x0, x0, #0x0
+  176968: 2a1703e2     	mov	w2, w23
+  17696c: 94000000     	bl	0x17696c <dsi_panel_set_adfr+0x2f8>
+  176970: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176974: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176978: 91000000     	add	x0, x0, #0x0
+  17697c: 91000021     	add	x1, x1, #0x0
+  176980: 2a1603e2     	mov	w2, w22
+  176984: 2a1403e3     	mov	w3, w20
+  176988: 94000000     	bl	0x176988 <dsi_panel_set_adfr+0x314>
+  17698c: 392112bf     	strb	wzr, [x21, #0x844]
+  176990: 17ffff81     	b	0x176794 <dsi_panel_set_adfr+0x120>
+
+0000000000176994 <dsi_panel_set_aod>:
+  176994: d503233f     	paciasp
+  176998: f800865e     	str	x30, [x18], #0x8
+  17699c: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+  1769a0: a90167fa     	stp	x26, x25, [sp, #0x10]
+  1769a4: 910003fd     	mov	x29, sp
+  1769a8: a9025ff8     	stp	x24, x23, [sp, #0x20]
+  1769ac: a90357f6     	stp	x22, x21, [sp, #0x30]
+  1769b0: a9044ff4     	stp	x20, x19, [sp, #0x40]
+  1769b4: b50000c0     	cbnz	x0, 0x1769cc <dsi_panel_set_aod+0x38>
+  1769b8: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1769bc: 91000000     	add	x0, x0, #0x0
+  1769c0: 94000000     	bl	0x1769c0 <dsi_panel_set_aod+0x2c>
+  1769c4: 128002b8     	mov	w24, #-0x16             // =-22
+  1769c8: 1400001b     	b	0x176a34 <dsi_panel_set_aod+0xa0>
+  1769cc: 910fc014     	add	x20, x0, #0x3f0
+  1769d0: aa0003f3     	mov	x19, x0
+  1769d4: aa1403e0     	mov	x0, x20
+  1769d8: 7100003f     	cmp	w1, #0x0
+  1769dc: 52800328     	mov	w8, #0x19               // =25
+  1769e0: 2a0103f5     	mov	w21, w1
+  1769e4: 1a881518     	cinc	w24, w8, eq
+  1769e8: 94000000     	bl	0x1769e8 <dsi_panel_set_aod+0x54>
+  1769ec: 395c5268     	ldrb	w8, [x19, #0x714]
+  1769f0: 35000088     	cbnz	w8, 0x176a00 <dsi_panel_set_aod+0x6c>
+  1769f4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  1769f8: 91000000     	add	x0, x0, #0x0
+  1769fc: 14000006     	b	0x176a14 <dsi_panel_set_aod+0x80>
+  176a00: b9483a68     	ldr	w8, [x19, #0x838]
+  176a04: 6b15011f     	cmp	w8, w21
+  176a08: 54000281     	b.ne	0x176a58 <dsi_panel_set_aod+0xc4>
+  176a0c: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176a10: 91000000     	add	x0, x0, #0x0
+  176a14: 94000000     	bl	0x176a14 <dsi_panel_set_aod+0x80>
+  176a18: 2a1f03f8     	mov	w24, wzr
+  176a1c: aa1403e0     	mov	x0, x20
+  176a20: 94000000     	bl	0x176a20 <dsi_panel_set_aod+0x8c>
+  176a24: b9483e61     	ldr	w1, [x19, #0x83c]
+  176a28: aa1303e0     	mov	x0, x19
+  176a2c: 52800022     	mov	w2, #0x1                // =1
+  176a30: 94000000     	bl	0x176a30 <dsi_panel_set_aod+0x9c>
+  176a34: 2a1803e0     	mov	w0, w24
+  176a38: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+  176a3c: a94357f6     	ldp	x22, x21, [sp, #0x30]
+  176a40: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+  176a44: a94167fa     	ldp	x26, x25, [sp, #0x10]
+  176a48: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+  176a4c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  176a50: d50323bf     	autiasp
+  176a54: d65f03c0     	ret
+  176a58: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176a5c: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176a60: 91000000     	add	x0, x0, #0x0
+  176a64: 91000021     	add	x1, x1, #0x0
+  176a68: 2a1503e2     	mov	w2, w21
+  176a6c: 94000000     	bl	0x176a6c <dsi_panel_set_aod+0xd8>
+  176a70: 90000008     	adrp	x8, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176a74: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176a78: 91000108     	add	x8, x8, #0x0
+  176a7c: 91000129     	add	x9, x9, #0x0
+  176a80: 710002bf     	cmp	w21, #0x0
+  176a84: 1280000a     	mov	w10, #-0x1              // =-1
+  176a88: 9a880137     	csel	x23, x9, x8, eq
+  176a8c: d5384116     	mrs	x22, SP_EL0
+  176a90: b908426a     	str	w10, [x19, #0x840]
+  176a94: d503201f     	nop
+  176a98: aa1303e0     	mov	x0, x19
+  176a9c: 2a1803e1     	mov	w1, w24
+  176aa0: 94000000     	bl	0x176aa0 <dsi_panel_set_aod+0x10c>
+  176aa4: 2a0003f8     	mov	w24, w0
+  176aa8: d503201f     	nop
+  176aac: 34000158     	cbz	w24, 0x176ad4 <dsi_panel_set_aod+0x140>
+  176ab0: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ab4: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ab8: f9400263     	ldr	x3, [x19]
+  176abc: 91000021     	add	x1, x1, #0x0
+  176ac0: 91000042     	add	x2, x2, #0x0
+  176ac4: aa1f03e0     	mov	x0, xzr
+  176ac8: 2a1803e4     	mov	w4, w24
+  176acc: 94000000     	bl	0x176acc <dsi_panel_set_aod+0x138>
+  176ad0: 17ffffd3     	b	0x176a1c <dsi_panel_set_aod+0x88>
+  176ad4: b9083a75     	str	w21, [x19, #0x838]
+  176ad8: 17ffffd1     	b	0x176a1c <dsi_panel_set_aod+0x88>
+  176adc: d503249f     	bti	j
+  176ae0: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ae4: d538d088     	mrs	x8, TPIDR_EL1
+  176ae8: 91000129     	add	x9, x9, #0x0
+  176aec: 9000000a     	adrp	x10, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176af0: 9100014a     	add	x10, x10, #0x0
+  176af4: b8696908     	ldr	w8, [x8, x9]
+  176af8: d343fd09     	lsr	x9, x8, #3
+  176afc: 927d6529     	and	x9, x9, #0x1ffffff8
+  176b00: f8696949     	ldr	x9, [x10, x9]
+  176b04: 9ac82528     	lsr	x8, x9, x8
+  176b08: 3607fc88     	tbz	w8, #0x0, 0x176a98 <dsi_panel_set_aod+0x104>
+  176b0c: 910042d9     	add	x25, x22, #0x10
+  176b10: 88dfff28     	ldar	w8, [x25]
+  176b14: 11000508     	add	w8, w8, #0x1
+  176b18: b90012c8     	str	w8, [x22, #0x10]
+  176b1c: 90000008     	adrp	x8, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176b20: 91000108     	add	x8, x8, #0x0
+  176b24: c8dffd1a     	ldar	x26, [x8]
+  176b28: b400015a     	cbz	x26, 0x176b50 <dsi_panel_set_aod+0x1bc>
+  176b2c: c8dfff48     	ldar	x8, [x26]
+  176b30: 52800841     	mov	w1, #0x42               // =66
+  176b34: f9400740     	ldr	x0, [x26, #0x8]
+  176b38: aa1603e2     	mov	x2, x22
+  176b3c: aa1703e3     	mov	x3, x23
+  176b40: 2a1f03e4     	mov	w4, wzr
+  176b44: d63f0100     	blr	x8
+  176b48: f8418f48     	ldr	x8, [x26, #0x18]!
+  176b4c: b5ffff08     	cbnz	x8, 0x176b2c <dsi_panel_set_aod+0x198>
+  176b50: c8dfff28     	ldar	x8, [x25]
+  176b54: f1000508     	subs	x8, x8, #0x1
+  176b58: b90012c8     	str	w8, [x22, #0x10]
+  176b5c: 54000080     	b.eq	0x176b6c <dsi_panel_set_aod+0x1d8>
+  176b60: 910042c8     	add	x8, x22, #0x10
+  176b64: c8dffd08     	ldar	x8, [x8]
+  176b68: b5fff988     	cbnz	x8, 0x176a98 <dsi_panel_set_aod+0x104>
+  176b6c: 94000000     	bl	0x176b6c <dsi_panel_set_aod+0x1d8>
+  176b70: 17ffffca     	b	0x176a98 <dsi_panel_set_aod+0x104>
+  176b74: d503249f     	bti	j
+  176b78: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176b7c: d538d088     	mrs	x8, TPIDR_EL1
+  176b80: 91000129     	add	x9, x9, #0x0
+  176b84: 9000000a     	adrp	x10, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176b88: 9100014a     	add	x10, x10, #0x0
+  176b8c: b8696908     	ldr	w8, [x8, x9]
+  176b90: d343fd09     	lsr	x9, x8, #3
+  176b94: 927d6529     	and	x9, x9, #0x1ffffff8
+  176b98: f8696949     	ldr	x9, [x10, x9]
+  176b9c: 9ac82528     	lsr	x8, x9, x8
+  176ba0: 3607f868     	tbz	w8, #0x0, 0x176aac <dsi_panel_set_aod+0x118>
+  176ba4: 910042d9     	add	x25, x22, #0x10
+  176ba8: 88dfff28     	ldar	w8, [x25]
+  176bac: 11000508     	add	w8, w8, #0x1
+  176bb0: b90012c8     	str	w8, [x22, #0x10]
+  176bb4: 90000008     	adrp	x8, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176bb8: 91000108     	add	x8, x8, #0x0
+  176bbc: c8dffd1a     	ldar	x26, [x8]
+  176bc0: b400015a     	cbz	x26, 0x176be8 <dsi_panel_set_aod+0x254>
+  176bc4: c8dfff48     	ldar	x8, [x26]
+  176bc8: 528008a1     	mov	w1, #0x45               // =69
+  176bcc: f9400740     	ldr	x0, [x26, #0x8]
+  176bd0: aa1603e2     	mov	x2, x22
+  176bd4: aa1703e3     	mov	x3, x23
+  176bd8: 2a1f03e4     	mov	w4, wzr
+  176bdc: d63f0100     	blr	x8
+  176be0: f8418f48     	ldr	x8, [x26, #0x18]!
+  176be4: b5ffff08     	cbnz	x8, 0x176bc4 <dsi_panel_set_aod+0x230>
+  176be8: c8dfff28     	ldar	x8, [x25]
+  176bec: f1000508     	subs	x8, x8, #0x1
+  176bf0: b90012c8     	str	w8, [x22, #0x10]
+  176bf4: 54000080     	b.eq	0x176c04 <dsi_panel_set_aod+0x270>
+  176bf8: 910042c8     	add	x8, x22, #0x10
+  176bfc: c8dffd08     	ldar	x8, [x8]
+  176c00: b5fff568     	cbnz	x8, 0x176aac <dsi_panel_set_aod+0x118>
+  176c04: 94000000     	bl	0x176c04 <dsi_panel_set_aod+0x270>
+  176c08: 17ffffa9     	b	0x176aac <dsi_panel_set_aod+0x118>
+  176c0c: d53cd048     	mrs	x8, TPIDR_EL2
+  176c10: b8bfc328     	ldapr	w8, [x25]
+  176c14: f8bfc11a     	ldapr	x26, [x8]
+  176c18: f8bfc348     	ldapr	x8, [x26]
+  176c1c: f8bfc328     	ldapr	x8, [x25]
+  176c20: f8bfc108     	ldapr	x8, [x8]
+  176c24: d53cd048     	mrs	x8, TPIDR_EL2
+  176c28: b8bfc328     	ldapr	w8, [x25]
+  176c2c: f8bfc11a     	ldapr	x26, [x8]
+  176c30: f8bfc348     	ldapr	x8, [x26]
+  176c34: f8bfc328     	ldapr	x8, [x25]
+  176c38: f8bfc108     	ldapr	x8, [x8]
+
+0000000000176c3c <dsi_panel_set_lp1>:
+  176c3c: d503233f     	paciasp
+  176c40: f800865e     	str	x30, [x18], #0x8
+  176c44: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+  176c48: f9000bf9     	str	x25, [sp, #0x10]
+  176c4c: 910003fd     	mov	x29, sp
+  176c50: a9025ff8     	stp	x24, x23, [sp, #0x20]
+  176c54: a90357f6     	stp	x22, x21, [sp, #0x30]
+  176c58: a9044ff4     	stp	x20, x19, [sp, #0x40]
+  176c5c: b4000160     	cbz	x0, 0x176c88 <dsi_panel_set_lp1+0x4c>
+  176c60: 910fc013     	add	x19, x0, #0x3f0
+  176c64: aa0003f4     	mov	x20, x0
+  176c68: aa1303e0     	mov	x0, x19
+  176c6c: 94000000     	bl	0x176c6c <dsi_panel_set_lp1+0x30>
+  176c70: 395c5288     	ldrb	w8, [x20, #0x714]
+  176c74: 35000288     	cbnz	w8, 0x176cc4 <dsi_panel_set_lp1+0x88>
+  176c78: 2a1f03f6     	mov	w22, wzr
+  176c7c: aa1303e0     	mov	x0, x19
+  176c80: 94000000     	bl	0x176c80 <dsi_panel_set_lp1+0x44>
+  176c84: 14000007     	b	0x176ca0 <dsi_panel_set_lp1+0x64>
+  176c88: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176c8c: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176c90: 91000021     	add	x1, x1, #0x0
+  176c94: 91000042     	add	x2, x2, #0x0
+  176c98: 94000000     	bl	0x176c98 <dsi_panel_set_lp1+0x5c>
+  176c9c: 128002b6     	mov	w22, #-0x16             // =-22
+  176ca0: 2a1603e0     	mov	w0, w22
+  176ca4: f9400bf9     	ldr	x25, [sp, #0x10]
+  176ca8: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+  176cac: a94357f6     	ldp	x22, x21, [sp, #0x30]
+  176cb0: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+  176cb4: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+  176cb8: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  176cbc: d50323bf     	autiasp
+  176cc0: d65f03c0     	ret
+  176cc4: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176cc8: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ccc: 91000000     	add	x0, x0, #0x0
+  176cd0: 91000021     	add	x1, x1, #0x0
+  176cd4: 52824882     	mov	w2, #0x1244             // =4676
+  176cd8: 94000000     	bl	0x176cd8 <dsi_panel_set_lp1+0x9c>
+  176cdc: d5384115     	mrs	x21, SP_EL0
+  176ce0: d503201f     	nop
+  176ce4: aa1403e0     	mov	x0, x20
+  176ce8: 52800321     	mov	w1, #0x19               // =25
+  176cec: 94000000     	bl	0x176cec <dsi_panel_set_lp1+0xb0>
+  176cf0: 2a0003f6     	mov	w22, w0
+  176cf4: d503201f     	nop
+  176cf8: 350000d6     	cbnz	w22, 0x176d10 <dsi_panel_set_lp1+0xd4>
+  176cfc: 52800028     	mov	w8, #0x1                // =1
+  176d00: b9083a88     	str	w8, [x20, #0x838]
+  176d04: 12800008     	mov	w8, #-0x1               // =-1
+  176d08: b9084288     	str	w8, [x20, #0x840]
+  176d0c: 17ffffdc     	b	0x176c7c <dsi_panel_set_lp1+0x40>
+  176d10: 90000000     	adrp	x0, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176d14: f9400281     	ldr	x1, [x20]
+  176d18: 91000000     	add	x0, x0, #0x0
+  176d1c: 2a1603e2     	mov	w2, w22
+  176d20: 94000000     	bl	0x176d20 <dsi_panel_set_lp1+0xe4>
+  176d24: 17fffff8     	b	0x176d04 <dsi_panel_set_lp1+0xc8>
+  176d28: d503249f     	bti	j
+  176d2c: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176d30: d538d088     	mrs	x8, TPIDR_EL1
+  176d34: 91000129     	add	x9, x9, #0x0
+  176d38: 9000000a     	adrp	x10, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176d3c: 9100014a     	add	x10, x10, #0x0
+  176d40: b8696908     	ldr	w8, [x8, x9]
+  176d44: d343fd09     	lsr	x9, x8, #3
+  176d48: 927d6529     	and	x9, x9, #0x1ffffff8
+  176d4c: f8696949     	ldr	x9, [x10, x9]
+  176d50: 9ac82528     	lsr	x8, x9, x8
+  176d54: 3607fc88     	tbz	w8, #0x0, 0x176ce4 <dsi_panel_set_lp1+0xa8>
+  176d58: 910042b7     	add	x23, x21, #0x10
+  176d5c: 88dffee8     	ldar	w8, [x23]
+  176d60: 11000508     	add	w8, w8, #0x1
+  176d64: b90012a8     	str	w8, [x21, #0x10]
+  176d68: 90000008     	adrp	x8, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176d6c: 91000108     	add	x8, x8, #0x0
+  176d70: c8dffd18     	ldar	x24, [x8]
+  176d74: b4000198     	cbz	x24, 0x176da4 <dsi_panel_set_lp1+0x168>
+  176d78: 90000016     	adrp	x22, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176d7c: 910002d6     	add	x22, x22, #0x0
+  176d80: c8dfff08     	ldar	x8, [x24]
+  176d84: 52800841     	mov	w1, #0x42               // =66
+  176d88: f9400700     	ldr	x0, [x24, #0x8]
+  176d8c: aa1503e2     	mov	x2, x21
+  176d90: aa1603e3     	mov	x3, x22
+  176d94: 2a1f03e4     	mov	w4, wzr
+  176d98: d63f0100     	blr	x8
+  176d9c: f8418f08     	ldr	x8, [x24, #0x18]!
+  176da0: b5ffff08     	cbnz	x8, 0x176d80 <dsi_panel_set_lp1+0x144>
+  176da4: c8dffee8     	ldar	x8, [x23]
+  176da8: f1000508     	subs	x8, x8, #0x1
+  176dac: b90012a8     	str	w8, [x21, #0x10]
+  176db0: 54000080     	b.eq	0x176dc0 <dsi_panel_set_lp1+0x184>
+  176db4: 910042a8     	add	x8, x21, #0x10
+  176db8: c8dffd08     	ldar	x8, [x8]
+  176dbc: b5fff948     	cbnz	x8, 0x176ce4 <dsi_panel_set_lp1+0xa8>
+  176dc0: 94000000     	bl	0x176dc0 <dsi_panel_set_lp1+0x184>
+  176dc4: 17ffffc8     	b	0x176ce4 <dsi_panel_set_lp1+0xa8>
+  176dc8: d503249f     	bti	j
+  176dcc: 90000009     	adrp	x9, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176dd0: d538d088     	mrs	x8, TPIDR_EL1
+  176dd4: 91000129     	add	x9, x9, #0x0
+  176dd8: 9000000a     	adrp	x10, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ddc: 9100014a     	add	x10, x10, #0x0
+  176de0: b8696908     	ldr	w8, [x8, x9]
+  176de4: d343fd09     	lsr	x9, x8, #3
+  176de8: 927d6529     	and	x9, x9, #0x1ffffff8
+  176dec: f8696949     	ldr	x9, [x10, x9]
+  176df0: 9ac82528     	lsr	x8, x9, x8
+  176df4: 3607f828     	tbz	w8, #0x0, 0x176cf8 <dsi_panel_set_lp1+0xbc>
+  176df8: 910042b8     	add	x24, x21, #0x10
+  176dfc: 88dfff08     	ldar	w8, [x24]
+  176e00: 11000508     	add	w8, w8, #0x1
+  176e04: b90012a8     	str	w8, [x21, #0x10]
+  176e08: 90000008     	adrp	x8, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176e0c: 91000108     	add	x8, x8, #0x0
+  176e10: c8dffd19     	ldar	x25, [x8]
+  176e14: b4000199     	cbz	x25, 0x176e44 <dsi_panel_set_lp1+0x208>
+  176e18: 90000017     	adrp	x23, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176e1c: 910002f7     	add	x23, x23, #0x0
+  176e20: c8dfff28     	ldar	x8, [x25]
+  176e24: 528008a1     	mov	w1, #0x45               // =69
+  176e28: f9400720     	ldr	x0, [x25, #0x8]
+  176e2c: aa1503e2     	mov	x2, x21
+  176e30: aa1703e3     	mov	x3, x23
+  176e34: 2a1f03e4     	mov	w4, wzr
+  176e38: d63f0100     	blr	x8
+  176e3c: f8418f28     	ldr	x8, [x25, #0x18]!
+  176e40: b5ffff08     	cbnz	x8, 0x176e20 <dsi_panel_set_lp1+0x1e4>
+  176e44: c8dfff08     	ldar	x8, [x24]
+  176e48: f1000508     	subs	x8, x8, #0x1
+  176e4c: b90012a8     	str	w8, [x21, #0x10]
+  176e50: 54000080     	b.eq	0x176e60 <dsi_panel_set_lp1+0x224>
+  176e54: 910042a8     	add	x8, x21, #0x10
+  176e58: c8dffd08     	ldar	x8, [x8]
+  176e5c: b5fff4e8     	cbnz	x8, 0x176cf8 <dsi_panel_set_lp1+0xbc>
+  176e60: 94000000     	bl	0x176e60 <dsi_panel_set_lp1+0x224>
+  176e64: 17ffffa5     	b	0x176cf8 <dsi_panel_set_lp1+0xbc>
+  176e68: d53cd048     	mrs	x8, TPIDR_EL2
+  176e6c: b8bfc2e8     	ldapr	w8, [x23]
+  176e70: f8bfc118     	ldapr	x24, [x8]
+  176e74: f8bfc308     	ldapr	x8, [x24]
+  176e78: f8bfc2e8     	ldapr	x8, [x23]
+  176e7c: f8bfc108     	ldapr	x8, [x8]
+  176e80: d53cd048     	mrs	x8, TPIDR_EL2
+  176e84: b8bfc308     	ldapr	w8, [x24]
+  176e88: f8bfc119     	ldapr	x25, [x8]
+  176e8c: f8bfc328     	ldapr	x8, [x25]
+  176e90: f8bfc308     	ldapr	x8, [x24]
+  176e94: f8bfc108     	ldapr	x8, [x8]
+
+0000000000176e98 <dsi_panel_set_lp2>:
+  176e98: d503233f     	paciasp
+  176e9c: f800865e     	str	x30, [x18], #0x8
+  176ea0: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+  176ea4: f9000bf5     	str	x21, [sp, #0x10]
+  176ea8: 910003fd     	mov	x29, sp
+  176eac: a9024ff4     	stp	x20, x19, [sp, #0x20]
+  176eb0: b40002a0     	cbz	x0, 0x176f04 <dsi_panel_set_lp2+0x6c>
+  176eb4: 910fc013     	add	x19, x0, #0x3f0
+  176eb8: aa0003f5     	mov	x21, x0
+  176ebc: aa1303e0     	mov	x0, x19
+  176ec0: 94000000     	bl	0x176ec0 <dsi_panel_set_lp2+0x28>
+  176ec4: 395c52a8     	ldrb	w8, [x21, #0x714]
+  176ec8: 340002c8     	cbz	w8, 0x176f20 <dsi_panel_set_lp2+0x88>
+  176ecc: aa1503e0     	mov	x0, x21
+  176ed0: 52800221     	mov	w1, #0x11               // =17
+  176ed4: 94000000     	bl	0x176ed4 <dsi_panel_set_lp2+0x3c>
+  176ed8: 2a0003f4     	mov	w20, w0
+  176edc: 34000240     	cbz	w0, 0x176f24 <dsi_panel_set_lp2+0x8c>
+  176ee0: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ee4: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176ee8: f94002a3     	ldr	x3, [x21]
+  176eec: 91000021     	add	x1, x1, #0x0
+  176ef0: 91000042     	add	x2, x2, #0x0
+  176ef4: aa1f03e0     	mov	x0, xzr
+  176ef8: 2a1403e4     	mov	w4, w20
+  176efc: 94000000     	bl	0x176efc <dsi_panel_set_lp2+0x64>
+  176f00: 14000009     	b	0x176f24 <dsi_panel_set_lp2+0x8c>
+  176f04: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176f08: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176f0c: 91000021     	add	x1, x1, #0x0
+  176f10: 91000042     	add	x2, x2, #0x0
+  176f14: 94000000     	bl	0x176f14 <dsi_panel_set_lp2+0x7c>
+  176f18: 128002b4     	mov	w20, #-0x16             // =-22
+  176f1c: 14000004     	b	0x176f2c <dsi_panel_set_lp2+0x94>
+  176f20: 2a1f03f4     	mov	w20, wzr
+  176f24: aa1303e0     	mov	x0, x19
+  176f28: 94000000     	bl	0x176f28 <dsi_panel_set_lp2+0x90>
+  176f2c: 2a1403e0     	mov	w0, w20
+  176f30: f9400bf5     	ldr	x21, [sp, #0x10]
+  176f34: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+  176f38: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+  176f3c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  176f40: d50323bf     	autiasp
+  176f44: d65f03c0     	ret
+
+0000000000176f48 <dsi_panel_set_nolp>:
+  176f48: d503233f     	paciasp
+  176f4c: f800865e     	str	x30, [x18], #0x8
+  176f50: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+  176f54: f9000bf9     	str	x25, [sp, #0x10]
+  176f58: 910003fd     	mov	x29, sp
+  176f5c: a9025ff8     	stp	x24, x23, [sp, #0x20]
+  176f60: a90357f6     	stp	x22, x21, [sp, #0x30]
+  176f64: a9044ff4     	stp	x20, x19, [sp, #0x40]
+  176f68: b4000360     	cbz	x0, 0x176fd4 <dsi_panel_set_nolp+0x8c>
+  176f6c: 910fc013     	add	x19, x0, #0x3f0
+  176f70: aa0003f4     	mov	x20, x0
+  176f74: aa1303e0     	mov	x0, x19
+  176f78: 94000000     	bl	0x176f78 <dsi_panel_set_nolp+0x30>
+  176f7c: 395c5288     	ldrb	w8, [x20, #0x714]
+  176f80: 34000388     	cbz	w8, 0x176ff0 <dsi_panel_set_nolp+0xa8>
+  176f84: d5384115     	mrs	x21, SP_EL0
+  176f88: d503201f     	nop
+  176f8c: aa1403e0     	mov	x0, x20
+  176f90: 52800341     	mov	w1, #0x1a               // =26
+  176f94: 94000000     	bl	0x176f94 <dsi_panel_set_nolp+0x4c>
+  176f98: 2a0003f6     	mov	w22, w0
+  176f9c: d503201f     	nop
+  176fa0: 35000416     	cbnz	w22, 0x177020 <dsi_panel_set_nolp+0xd8>
+  176fa4: b9083a9f     	str	wzr, [x20, #0x838]
+  176fa8: 12800008     	mov	w8, #-0x1               // =-1
+  176fac: b9084288     	str	w8, [x20, #0x840]
+  176fb0: d503201f     	nop
+  176fb4: aa1403e0     	mov	x0, x20
+  176fb8: 528004e1     	mov	w1, #0x27               // =39
+  176fbc: 94000000     	bl	0x176fbc <dsi_panel_set_nolp+0x74>
+  176fc0: 2a0003f6     	mov	w22, w0
+  176fc4: d503201f     	nop
+  176fc8: 35000396     	cbnz	w22, 0x177038 <dsi_panel_set_nolp+0xf0>
+  176fcc: 94000000     	bl	0x176fcc <dsi_panel_set_nolp+0x84>
+  176fd0: 14000009     	b	0x176ff4 <dsi_panel_set_nolp+0xac>
+  176fd4: 90000001     	adrp	x1, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176fd8: 90000002     	adrp	x2, 0x176000 <dsi_panel_pre_prepare+0x58>
+  176fdc: 91000021     	add	x1, x1, #0x0
+  176fe0: 91000042     	add	x2, x2, #0x0
+  176fe4: 94000000     	bl	0x176fe4 <dsi_panel_set_nolp+0x9c>
+  176fe8: 128002b6     	mov	w22, #-0x16             // =-22
+  176fec: 14000004     	b	0x176ffc <dsi_panel_set_nolp+0xb4>
+  176ff0: 2a1f03f6     	mov	w22, wzr
+  176ff4: aa1303e0     	mov	x0, x19
+  176ff8: 94000000     	bl	0x176ff8 <dsi_panel_set_nolp+0xb0>
+  176ffc: 2a1603e0     	mov	w0, w22
+  177000: f9400bf9     	ldr	x25, [sp, #0x10]
+  177004: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+  177008: a94357f6     	ldp	x22, x21, [sp, #0x30]
+  17700c: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+  177010: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+  177014: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  177018: d50323bf     	autiasp
+  17701c: d65f03c0     	ret
+  177020: 90000000     	adrp	x0, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177024: f9400281     	ldr	x1, [x20]
+  177028: 91000000     	add	x0, x0, #0x0
+  17702c: 2a1603e2     	mov	w2, w22
+  177030: 94000000     	bl	0x177030 <dsi_panel_set_nolp+0xe8>
+  177034: 17ffffdd     	b	0x176fa8 <dsi_panel_set_nolp+0x60>
+  177038: 90000000     	adrp	x0, 0x177000 <dsi_panel_set_nolp+0xb8>
+  17703c: f9400281     	ldr	x1, [x20]
+  177040: 91000000     	add	x0, x0, #0x0
+  177044: 2a1603e2     	mov	w2, w22
+  177048: 94000000     	bl	0x177048 <dsi_panel_set_nolp+0x100>
+  17704c: 17ffffe0     	b	0x176fcc <dsi_panel_set_nolp+0x84>
+  177050: d503249f     	bti	j
+  177054: 90000009     	adrp	x9, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177058: d538d088     	mrs	x8, TPIDR_EL1
+  17705c: 91000129     	add	x9, x9, #0x0
+  177060: 9000000a     	adrp	x10, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177064: 9100014a     	add	x10, x10, #0x0
+  177068: b8696908     	ldr	w8, [x8, x9]
+  17706c: d343fd09     	lsr	x9, x8, #3
+  177070: 927d6529     	and	x9, x9, #0x1ffffff8
+  177074: f8696949     	ldr	x9, [x10, x9]
+  177078: 9ac82528     	lsr	x8, x9, x8
+  17707c: 3607f888     	tbz	w8, #0x0, 0x176f8c <dsi_panel_set_nolp+0x44>
+  177080: 910042b7     	add	x23, x21, #0x10
+  177084: 88dffee8     	ldar	w8, [x23]
+  177088: 11000508     	add	w8, w8, #0x1
+  17708c: b90012a8     	str	w8, [x21, #0x10]
+  177090: 90000008     	adrp	x8, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177094: 91000108     	add	x8, x8, #0x0
+  177098: c8dffd18     	ldar	x24, [x8]
+  17709c: b4000198     	cbz	x24, 0x1770cc <dsi_panel_set_nolp+0x184>
+  1770a0: 90000016     	adrp	x22, 0x177000 <dsi_panel_set_nolp+0xb8>
+  1770a4: 910002d6     	add	x22, x22, #0x0
+  1770a8: c8dfff08     	ldar	x8, [x24]
+  1770ac: 52800841     	mov	w1, #0x42               // =66
+  1770b0: f9400700     	ldr	x0, [x24, #0x8]
+  1770b4: aa1503e2     	mov	x2, x21
+  1770b8: aa1603e3     	mov	x3, x22
+  1770bc: 2a1f03e4     	mov	w4, wzr
+  1770c0: d63f0100     	blr	x8
+  1770c4: f8418f08     	ldr	x8, [x24, #0x18]!
+  1770c8: b5ffff08     	cbnz	x8, 0x1770a8 <dsi_panel_set_nolp+0x160>
+  1770cc: c8dffee8     	ldar	x8, [x23]
+  1770d0: f1000508     	subs	x8, x8, #0x1
+  1770d4: b90012a8     	str	w8, [x21, #0x10]
+  1770d8: 54000080     	b.eq	0x1770e8 <dsi_panel_set_nolp+0x1a0>
+  1770dc: 910042a8     	add	x8, x21, #0x10
+  1770e0: c8dffd08     	ldar	x8, [x8]
+  1770e4: b5fff548     	cbnz	x8, 0x176f8c <dsi_panel_set_nolp+0x44>
+  1770e8: 94000000     	bl	0x1770e8 <dsi_panel_set_nolp+0x1a0>
+  1770ec: 17ffffa8     	b	0x176f8c <dsi_panel_set_nolp+0x44>
+  1770f0: d503249f     	bti	j
+  1770f4: 90000009     	adrp	x9, 0x177000 <dsi_panel_set_nolp+0xb8>
+  1770f8: d538d088     	mrs	x8, TPIDR_EL1
+  1770fc: 91000129     	add	x9, x9, #0x0
+  177100: 9000000a     	adrp	x10, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177104: 9100014a     	add	x10, x10, #0x0
+  177108: b8696908     	ldr	w8, [x8, x9]
+  17710c: d343fd09     	lsr	x9, x8, #3
+  177110: 927d6529     	and	x9, x9, #0x1ffffff8
+  177114: f8696949     	ldr	x9, [x10, x9]
+  177118: 9ac82528     	lsr	x8, x9, x8
+  17711c: 3607f428     	tbz	w8, #0x0, 0x176fa0 <dsi_panel_set_nolp+0x58>
+  177120: 910042b8     	add	x24, x21, #0x10
+  177124: 88dfff08     	ldar	w8, [x24]
+  177128: 11000508     	add	w8, w8, #0x1
+  17712c: b90012a8     	str	w8, [x21, #0x10]
+  177130: 90000008     	adrp	x8, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177134: 91000108     	add	x8, x8, #0x0
+  177138: c8dffd19     	ldar	x25, [x8]
+  17713c: b4000199     	cbz	x25, 0x17716c <dsi_panel_set_nolp+0x224>
+  177140: 90000017     	adrp	x23, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177144: 910002f7     	add	x23, x23, #0x0
+  177148: c8dfff28     	ldar	x8, [x25]
+  17714c: 528008a1     	mov	w1, #0x45               // =69
+  177150: f9400720     	ldr	x0, [x25, #0x8]
+  177154: aa1503e2     	mov	x2, x21
+  177158: aa1703e3     	mov	x3, x23
+  17715c: 2a1f03e4     	mov	w4, wzr
+  177160: d63f0100     	blr	x8
+  177164: f8418f28     	ldr	x8, [x25, #0x18]!
+  177168: b5ffff08     	cbnz	x8, 0x177148 <dsi_panel_set_nolp+0x200>
+  17716c: c8dfff08     	ldar	x8, [x24]
+  177170: f1000508     	subs	x8, x8, #0x1
+  177174: b90012a8     	str	w8, [x21, #0x10]
+  177178: 54000080     	b.eq	0x177188 <dsi_panel_set_nolp+0x240>
+  17717c: 910042a8     	add	x8, x21, #0x10
+  177180: c8dffd08     	ldar	x8, [x8]
+  177184: b5fff0e8     	cbnz	x8, 0x176fa0 <dsi_panel_set_nolp+0x58>
+  177188: 94000000     	bl	0x177188 <dsi_panel_set_nolp+0x240>
+  17718c: 17ffff85     	b	0x176fa0 <dsi_panel_set_nolp+0x58>
+  177190: d503249f     	bti	j
+  177194: 90000009     	adrp	x9, 0x177000 <dsi_panel_set_nolp+0xb8>
+  177198: d538d088     	mrs	x8, TPIDR_EL1
+  17719c: 91000129     	add	x9, x9, #0x0
+  1771a0: 9000000a     	adrp	x10, 0x177000 <dsi_panel_set_nolp+0xb8>
+  1771a4: 9100014a     	add	x10, x10, #0x0
+  1771a8: b8696908     	ldr	w8, [x8, x9]
+  1771ac: d343fd09     	lsr	x9, x8, #3
+  1771b0: 927d6529     	and	x9, x9, #0x1ffffff8
+  1771b4: f8696949     	ldr	x9, [x10, x9]
+  1771b8: 9ac82528     	lsr	x8, x9, x8
+  1771bc: 3607efc8     	tbz	w8, #0x0, 0x176fb4 <dsi_panel_set_nolp+0x6c>
+  1771c0: 910042b7     	add	x23, x21, #0x10
+  1771c4: 88dffee8     	ldar	w8, [x23]
+  1771c8: 11000508     	add	w8, w8, #0x1
+  1771cc: b90012a8     	str	w8, [x21, #0x10]
+  1771d0: 90000008     	adrp	x8, 0x177000 <dsi_panel_set_nolp+0xb8>
+  1771d4: 91000108     	add	x8, x8, #0x0
+  1771d8: c8dffd18     	ldar	x24, [x8]
+  1771dc: b4000198     	cbz	x24, 0x17720c <dsi_panel_set_nolp+0x2c4>
+  1771e0: 90000016     	adrp	x22, 0x177000 <dsi_panel_set_nolp+0xb8>
+  1771e4: 910002d6     	add	x22, x22, #0x0
+  1771e8: c8dfff08     	ldar	x8, [x24]
+  1771ec: 52800841     	mov	w1, #0x42               // =66
+  1771f0: f9400700     	ldr	x0, [x24, #0x8]
+  1771f4: aa1503e2     	mov	x2, x21
+  1771f8: aa1603e3     	mov	x3, x22
+  1771fc: 2a1f03e4     	mov	w4, wzr
