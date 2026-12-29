@@ -2,6 +2,7 @@
 #include <kpmodule.h>
 #include <linux/printk.h>
 #include <linux/string.h>
+#include <linux/kernel.h>
 #include <common.h>
 #include <kputils.h>
 #include <hook.h>
