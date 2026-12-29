@@ -1,0 +1,452 @@
+===== vendor_dlkm 模块目录 =====
+total 28756
+drwxr-xr-x 2 root root     8654 2009-01-01 08:00 .
+drwxr-xr-x 3 root root       46 2009-01-01 08:00 ..
+-rw-r--r-- 1 root root    21912 2009-01-01 08:00 adsp_loader_dlkm.ko
+-rw-r--r-- 1 root root    71840 2009-01-01 08:00 adsp_sleepmon.ko
+-rw-r--r-- 1 root root    75832 2009-01-01 08:00 ai11ba.ko
+-rw-r--r-- 1 root root   109528 2009-01-01 08:00 aks-adc-joystick.ko
+-rw-r--r-- 1 root root    49328 2009-01-01 08:00 aks-ads1015.ko
+-rw-r--r-- 1 root root    34816 2009-01-01 08:00 altmode-glink.ko
+-rw-r--r-- 1 root root    44696 2009-01-01 08:00 audio_pkt_dlkm.ko
+-rw-r--r-- 1 root root    27576 2009-01-01 08:00 audio_prm_dlkm.ko
+-rw-r--r-- 1 root root    35496 2009-01-01 08:00 audpkt_ion_dlkm.ko
+-rw-r--r-- 1 root root    66064 2009-01-01 08:00 bam_dma.ko
+-rw-r--r-- 1 root root    21176 2009-01-01 08:00 bcl_soc.ko
+-rw-r--r-- 1 root root    15384 2009-01-01 08:00 boot_mode.ko
+-rw-r--r-- 1 root root    14504 2009-01-01 08:00 boot_stats.ko
+-rw-r--r-- 1 root root    17728 2009-01-01 08:00 bootloader_log.ko
+-rw-r--r-- 1 root root    48280 2009-01-01 08:00 bt_fm_slim.ko
+-rw-r--r-- 1 root root    65128 2009-01-01 08:00 btpower.ko
+-rw-r--r-- 1 root root   139656 2009-01-01 08:00 camcc-crow.ko
+-rw-r--r-- 1 root root  7583640 2009-01-01 08:00 camera.ko
+-rw-r--r-- 1 root root    18176 2009-01-01 08:00 cdsp-loader.ko
+-rw-r--r-- 1 root root    72752 2009-01-01 08:00 cdsprm.ko
+-rw-r--r-- 1 root root  2432896 2009-01-01 08:00 cfg80211.ko
+-rw-r--r-- 1 root root    29144 2009-01-01 08:00 charger-ulog-glink.ko
+-rw-r--r-- 1 root root    29128 2009-01-01 08:00 cirrus_cali_dlkm.ko
+-rw-r--r-- 1 root root  1115968 2009-01-01 08:00 cnss2.ko
+-rw-r--r-- 1 root root    16736 2009-01-01 08:00 cnss_nl.ko
+-rw-r--r-- 1 root root    63048 2009-01-01 08:00 cnss_plat_ipc_qmi_svc.ko
+-rw-r--r-- 1 root root    21344 2009-01-01 08:00 cnss_prealloc.ko
+-rw-r--r-- 1 root root    35600 2009-01-01 08:00 cnss_utils.ko
+-rw-r--r-- 1 root root    24560 2009-01-01 08:00 core_hang_detect.ko
+-rw-r--r-- 1 root root    45280 2009-01-01 08:00 coresight-csr.ko
+-rw-r--r-- 1 root root   110552 2009-01-01 08:00 coresight-cti.ko
+-rw-r--r-- 1 root root    20992 2009-01-01 08:00 coresight-dummy.ko
+-rw-r--r-- 1 root root    32464 2009-01-01 08:00 coresight-funnel.ko
+-rw-r--r-- 1 root root    24112 2009-01-01 08:00 coresight-hwevent.ko
+-rw-r--r-- 1 root root    27488 2009-01-01 08:00 coresight-remote-etm.ko
+-rw-r--r-- 1 root root    33040 2009-01-01 08:00 coresight-replicator.ko
+-rw-r--r-- 1 root root    55000 2009-01-01 08:00 coresight-stm.ko
+-rw-r--r-- 1 root root    24776 2009-01-01 08:00 coresight-tgu.ko
+-rw-r--r-- 1 root root   185312 2009-01-01 08:00 coresight-tmc.ko
+-rw-r--r-- 1 root root    34360 2009-01-01 08:00 coresight-tpda.ko
+-rw-r--r-- 1 root root   128584 2009-01-01 08:00 coresight-tpdm.ko
+-rw-r--r-- 1 root root   156816 2009-01-01 08:00 coresight.ko
+-rw-r--r-- 1 root root    24704 2009-01-01 08:00 cpu_voltage_cooling.ko
+-rw-r--r-- 1 root root    21912 2009-01-01 08:00 cpufreq_stats_scmi.ko
+-rw-r--r-- 1 root root    14984 2009-01-01 08:00 cpufreq_stats_vendor.ko
+-rw-r--r-- 1 root root   275864 2009-01-01 08:00 cs35l45_dlkm.ko
+-rw-r--r-- 1 root root   141208 2009-01-01 08:00 cs_press_f71.ko
+-rw-r--r-- 1 root root   152232 2009-01-01 08:00 cs_press_m68.ko
+-rw-r--r-- 1 root root    15784 2009-01-01 08:00 ddr_cdev.ko
+-rw-r--r-- 1 root root    56232 2009-01-01 08:00 debugcc-crow.ko
+-rw-r--r-- 1 root root    46624 2009-01-01 08:00 debugcc-kalama.ko
+-rw-r--r-- 1 root root    30616 2009-01-01 08:00 dmesg_dumper.ko
+-rw-r--r-- 1 root root    12512 2009-01-01 08:00 dummy_dlkm.ko
+-rw-r--r-- 1 root root   222608 2009-01-01 08:00 dwc3-msm.ko
+-rw-r--r-- 1 root root    13936 2009-01-01 08:00 ehset.ko
+-rw-r--r-- 1 root root   288152 2009-01-01 08:00 ep_pcie_drv.ko
+-rw-r--r-- 1 root root    35480 2009-01-01 08:00 eud.ko
+-rw-r--r-- 1 root root    89320 2009-01-01 08:00 f_fs_ipc_log.ko
+-rw-r--r-- 1 root root   743576 2009-01-01 08:00 frpc-adsprpc.ko
+-rw-r--r-- 1 root root    26080 2009-01-01 08:00 fsa4480-i2c.ko
+-rw-r--r-- 1 root root    28904 2009-01-01 08:00 gh_irq_lend.ko
+-rw-r--r-- 1 root root    16416 2009-01-01 08:00 gh_mem_notifier.ko
+-rw-r--r-- 1 root root    23248 2009-01-01 08:00 gh_tlmm_vm_mem_access.ko
+-rw-r--r-- 1 root root    83264 2009-01-01 08:00 glink_pkt.ko
+-rw-r--r-- 1 root root    24512 2009-01-01 08:00 glink_probe.ko
+-rw-r--r-- 1 root root   446256 2009-01-01 08:00 goodix_ts.ko
+-rw-r--r-- 1 root root    42504 2009-01-01 08:00 gpr_dlkm.ko
+-rw-r--r-- 1 root root    42840 2009-01-01 08:00 gpucc-crow.ko
+-rw-r--r-- 1 root root    43912 2009-01-01 08:00 gpucc-kalama.ko
+-rw-r--r-- 1 root root   549984 2009-01-01 08:00 gsim.ko
+-rw-r--r-- 1 root root   294328 2009-01-01 08:00 haptic_hv.ko
+-rw-r--r-- 1 root root    56208 2009-01-01 08:00 hdcp_qseecom_dlkm.ko
+-rw-r--r-- 1 root root    43808 2009-01-01 08:00 hdmi_dlkm.ko
+-rw-r--r-- 1 root root    13912 2009-01-01 08:00 heap_mem_ext_v01.ko
+-rw-r--r-- 1 root root    20296 2009-01-01 08:00 hung_task_enh.ko
+-rw-r--r-- 1 root root    21704 2009-01-01 08:00 hvc_gunyah.ko
+-rw-r--r-- 1 root root    69056 2009-01-01 08:00 hwmon.ko
+-rw-r--r-- 1 root root   112488 2009-01-01 08:00 i2c-msm-geni.ko
+-rw-r--r-- 1 root root   114872 2009-01-01 08:00 i3c-master-msm-geni.ko
+-rw-r--r-- 1 root root    15592 2009-01-01 08:00 icc-test.ko
+-rw-r--r-- 1 root root    19032 2009-01-01 08:00 industrialio-buffer-cb.ko
+-rw-r--r-- 1 root root   744216 2009-01-01 08:00 ipa_clientsm.ko
+-rw-r--r-- 1 root root   314784 2009-01-01 08:00 ipa_fmwk.ko
+-rw-r--r-- 1 root root  5684416 2009-01-01 08:00 ipam.ko
+-rw-r--r-- 1 root root    11984 2009-01-01 08:00 ipanetm.ko
+-rw-r--r-- 1 root root    77920 2009-01-01 08:00 kunit.ko
+-rw-r--r-- 1 root root    25208 2009-01-01 08:00 leds-qpnp-vibrator-ldo.ko
+-rw-r--r-- 1 root root    60952 2009-01-01 08:00 leds-qti-flash.ko
+-rw-r--r-- 1 root root    24856 2009-01-01 08:00 leds-qti-tri-led.ko
+-rw-r--r-- 1 root root    51952 2009-01-01 08:00 llcc_perfmon.ko
+-rw-r--r-- 1 root root   133496 2009-01-01 08:00 lpass_cdc_dlkm.ko
+-rw-r--r-- 1 root root   231592 2009-01-01 08:00 lpass_cdc_rx_macro_dlkm.ko
+-rw-r--r-- 1 root root   145920 2009-01-01 08:00 lpass_cdc_tx_macro_dlkm.ko
+-rw-r--r-- 1 root root   127184 2009-01-01 08:00 lpass_cdc_va_macro_dlkm.ko
+-rw-r--r-- 1 root root   212120 2009-01-01 08:00 lpass_cdc_wsa2_macro_dlkm.ko
+-rw-r--r-- 1 root root   212168 2009-01-01 08:00 lpass_cdc_wsa_macro_dlkm.ko
+-rw-r--r-- 1 root root    95352 2009-01-01 08:00 lt9611uxc.ko
+-rw-r--r-- 1 root root  2283760 2009-01-01 08:00 mac80211.ko
+-rw-r--r-- 1 root root   164224 2009-01-01 08:00 machine_dlkm.ko
+-rw-r--r-- 1 root root    46952 2009-01-01 08:00 maudit.ko
+-rw-r--r-- 1 root root    28528 2009-01-01 08:00 max31760_fan.ko
+-rw-r--r-- 1 root root   119352 2009-01-01 08:00 mbhc_dlkm.ko
+-rw-r--r-- 1 root root    66432 2009-01-01 08:00 meizu_key_value.ko
+-rw-r--r-- 1 root root    36712 2009-01-01 08:00 meizu_private.ko
+-rw-r--r-- 1 root root    98760 2009-01-01 08:00 memlat.ko
+-rw-r--r-- 1 root root    11872 2009-01-01 08:00 memlat_scmi.ko
+-rw-r--r-- 1 root root    30288 2009-01-01 08:00 memlat_vendor.ko
+-rw-r--r-- 1 root root   298872 2009-01-01 08:00 mhi.ko
+-rw-r--r-- 1 root root    91856 2009-01-01 08:00 mhi_cntrl_qcom.ko
+-rw-r--r-- 1 root root  1100120 2009-01-01 08:00 mhi_dev_drv.ko
+-rw-r--r-- 1 root root    27648 2009-01-01 08:00 mhi_dev_dtr.ko
+-rw-r--r-- 1 root root    74200 2009-01-01 08:00 mhi_dev_net.ko
+-rw-r--r-- 1 root root    64792 2009-01-01 08:00 mhi_dev_netdev.ko
+-rw-r--r-- 1 root root    47824 2009-01-01 08:00 mhi_dev_satellite.ko
+-rw-r--r-- 1 root root    51224 2009-01-01 08:00 mhi_dev_uci.ko
+-rw-r--r-- 1 root root    16984 2009-01-01 08:00 microdump_collector.ko
+-rw-r--r-- 1 root root    85328 2009-01-01 08:00 mmrm_test_module.ko
+-rw-r--r-- 1 root root    36620 2009-01-01 08:00 modules.alias
+-rw-r--r-- 1 root root     1374 2009-01-01 08:00 modules.blocklist
+-rw-r--r-- 1 root root    43820 2009-01-01 08:00 modules.dep
+-rw-r--r-- 1 root root     7307 2009-01-01 08:00 modules.load
+-rw-r--r-- 1 root root      742 2009-01-01 08:00 modules.softdep
+-rw-r--r-- 1 root root   935304 2009-01-01 08:00 msm-eva.ko
+-rw-r--r-- 1 root root   100680 2009-01-01 08:00 msm-mmrm.ko
+-rw-r--r-- 1 root root  5534048 2009-01-01 08:00 msm_drm.ko
+-rw-r--r-- 1 root root    26272 2009-01-01 08:00 msm_ext_display.ko
+-rw-r--r-- 1 root root   202536 2009-01-01 08:00 msm_geni_serial.ko
+-rw-r--r-- 1 root root   114312 2009-01-01 08:00 msm_gpi.ko
+-rw-r--r-- 1 root root   234904 2009-01-01 08:00 msm_hw_fence.ko
+-rw-r--r-- 1 root root  3064032 2009-01-01 08:00 msm_kgsl.ko
+-rw-r--r-- 1 root root    26328 2009-01-01 08:00 msm_lmh_dcvs.ko
+-rw-r--r-- 1 root root    47136 2009-01-01 08:00 msm_memshare.ko
+-rw-r--r-- 1 root root    73256 2009-01-01 08:00 msm_performance.ko
+-rw-r--r-- 1 root root    16472 2009-01-01 08:00 msm_sharedmem.ko
+-rw-r--r-- 1 root root    11232 2009-01-01 08:00 msm_show_epoch.ko
+-rw-r--r-- 1 root root    21808 2009-01-01 08:00 msm_show_resume_irq.ko
+-rw-r--r-- 1 root root    45536 2009-01-01 08:00 msm_sysstats.ko
+-rw-r--r-- 1 root root  1536056 2009-01-01 08:00 msm_video.ko
+-rw-r--r-- 1 root root    14664 2009-01-01 08:00 mz_bl_lock.ko
+-rw-r--r-- 1 root root    14552 2009-01-01 08:00 mz_debug_vendor_hooks.ko
+-rw-r--r-- 1 root root    23936 2009-01-01 08:00 mz_gesture_ts.ko
+-rw-r--r-- 1 root root    24448 2009-01-01 08:00 mz_hang_dump.ko
+-rw-r--r-- 1 root root    26312 2009-01-01 08:00 mz_reclaim_opt.ko
+-rw-r--r-- 1 root root    60360 2009-01-01 08:00 mz_rpmb_ctl.ko
+-rw-r--r-- 1 root root    94432 2009-01-01 08:00 mz_rstinfo.ko
+-rw-r--r-- 1 root root    37448 2009-01-01 08:00 mz_thermal_log.ko
+-rw-r--r-- 1 root root    12720 2009-01-01 08:00 mzprobe.ko
+-rw-r--r-- 1 root root    47608 2009-01-01 08:00 nb7vpq904m.ko
+-rw-r--r-- 1 root root   231864 2009-01-01 08:00 nt36xxx-i2c.ko
+-rw-r--r-- 1 root root    26616 2009-01-01 08:00 nvmem_qfprom.ko
+-rw-r--r-- 1 root root   115672 2009-01-01 08:00 nxp-nci.ko
+-rw-r--r-- 1 root root    72192 2009-01-01 08:00 nxp-sr100.ko
+-rw-r--r-- 1 root root    16744 2009-01-01 08:00 panel_event_notifier.ko
+-rw-r--r-- 1 root root   511504 2009-01-01 08:00 pci-msm-drv.ko
+-rw-r--r-- 1 root root    36616 2009-01-01 08:00 pdr_interface.ko
+-rw-r--r-- 1 root root    25152 2009-01-01 08:00 phy-generic.ko
+-rw-r--r-- 1 root root    34256 2009-01-01 08:00 phy-msm-m31-eusb2.ko
+-rw-r--r-- 1 root root    51824 2009-01-01 08:00 phy-msm-snps-eusb2.ko
+-rw-r--r-- 1 root root    35680 2009-01-01 08:00 phy-msm-ssusb-qmp.ko
+-rw-r--r-- 1 root root    17336 2009-01-01 08:00 phy-qcom-emu.ko
+-rw-r--r-- 1 root root    24768 2009-01-01 08:00 phy-qcom-ufs-qmp-v4-khaje.ko
+-rw-r--r-- 1 root root    25488 2009-01-01 08:00 phy-qcom-ufs-qmp-v4-kona.ko
+-rw-r--r-- 1 root root    25464 2009-01-01 08:00 phy-qcom-ufs-qmp-v4-lahaina.ko
+-rw-r--r-- 1 root root    25464 2009-01-01 08:00 phy-qcom-ufs-qmp-v4-waipio.ko
+-rw-r--r-- 1 root root    26128 2009-01-01 08:00 phy-qcom-ufs-qmp-v4.ko
+-rw-r--r-- 1 root root    60984 2009-01-01 08:00 pinctrl-spmi-gpio.ko
+-rw-r--r-- 1 root root    38216 2009-01-01 08:00 pinctrl-spmi-mpp.ko
+-rw-r--r-- 1 root root    50184 2009-01-01 08:00 pinctrl_lpi_dlkm.ko
+-rw-r--r-- 1 root root    13424 2009-01-01 08:00 plh_scmi.ko
+-rw-r--r-- 1 root root    17128 2009-01-01 08:00 plh_vendor.ko
+-rw-r--r-- 1 root root    26800 2009-01-01 08:00 pm8941-pwrkey.ko
+-rw-r--r-- 1 root root    25056 2009-01-01 08:00 pmic-glink-debug.ko
+-rw-r--r-- 1 root root    28128 2009-01-01 08:00 pmic-pon-log.ko
+-rw-r--r-- 1 root root    42792 2009-01-01 08:00 pmic_glink.ko
+-rw-r--r-- 1 root root    19088 2009-01-01 08:00 policy_engine.ko
+-rw-r--r-- 1 root root    59080 2009-01-01 08:00 pwm-qti-lpg.ko
+-rw-r--r-- 1 root root    19696 2009-01-01 08:00 pwm_ir.ko
+-rw-r--r-- 1 root root    16672 2009-01-01 08:00 q6_dlkm.ko
+-rw-r--r-- 1 root root    42488 2009-01-01 08:00 q6_notifier_dlkm.ko
+-rw-r--r-- 1 root root    12984 2009-01-01 08:00 q6_pdr_dlkm.ko
+-rw-r--r-- 1 root root    67704 2009-01-01 08:00 qbt_handler.ko
+-rw-r--r-- 1 root root 25513416 2009-01-01 08:00 qca_cld3_kiwi_v2.ko
+-rw-r--r-- 1 root root   154624 2009-01-01 08:00 qce50_dlkm.ko
+-rw-r--r-- 1 root root   286448 2009-01-01 08:00 qcedev-mod_dlkm.ko
+-rw-r--r-- 1 root root    21232 2009-01-01 08:00 qcom-cpufreq-hw-debug.ko
+-rw-r--r-- 1 root root   172344 2009-01-01 08:00 qcom-hv-haptics.ko
+-rw-r--r-- 1 root root    14248 2009-01-01 08:00 qcom-pon.ko
+-rw-r--r-- 1 root root    58872 2009-01-01 08:00 qcom-spmi-adc5-gen3.ko
+-rw-r--r-- 1 root root    27256 2009-01-01 08:00 qcom-spmi-temp-alarm.ko
+-rw-r--r-- 1 root root    37344 2009-01-01 08:00 qcom-vadc-common.ko
+-rw-r--r-- 1 root root    27848 2009-01-01 08:00 qcom_cpuss_sleep_stats.ko
+-rw-r--r-- 1 root root    20664 2009-01-01 08:00 qcom_edac.ko
+-rw-r--r-- 1 root root   195592 2009-01-01 08:00 qcom_esoc.ko
+-rw-r--r-- 1 root root   102832 2009-01-01 08:00 qcom_glink.ko
+-rw-r--r-- 1 root root    21648 2009-01-01 08:00 qcom_glink_smem.ko
+-rw-r--r-- 1 root root    20904 2009-01-01 08:00 qcom_glink_spss.ko
+-rw-r--r-- 1 root root    97840 2009-01-01 08:00 qcom_iommu_debug.ko
+-rw-r--r-- 1 root root    16400 2009-01-01 08:00 qcom_ipc_lite.ko
+-rw-r--r-- 1 root root   105168 2009-01-01 08:00 qcom_lpm.ko
+-rw-r--r-- 1 root root    18472 2009-01-01 08:00 qcom_pil_info.ko
+-rw-r--r-- 1 root root    30016 2009-01-01 08:00 qcom_q6v5.ko
+-rw-r--r-- 1 root root   112352 2009-01-01 08:00 qcom_q6v5_pas.ko
+-rw-r--r-- 1 root root    24824 2009-01-01 08:00 qcom_ramdump.ko
+-rw-r--r-- 1 root root    44992 2009-01-01 08:00 qcom_smd.ko
+-rw-r--r-- 1 root root    38048 2009-01-01 08:00 qcom_spss.ko
+-rw-r--r-- 1 root root    46960 2009-01-01 08:00 qcom_sysmon.ko
+-rw-r--r-- 1 root root    39600 2009-01-01 08:00 qcom_va_minidump.ko
+-rw-r--r-- 1 root root   148304 2009-01-01 08:00 qcrypto-msm_dlkm.ko
+-rw-r--r-- 1 root root    48568 2009-01-01 08:00 qdss_bridge.ko
+-rw-r--r-- 1 root root    15040 2009-01-01 08:00 qfprom-sys.ko
+-rw-r--r-- 1 root root    44320 2009-01-01 08:00 qmi_helpers.ko
+-rw-r--r-- 1 root root    31128 2009-01-01 08:00 qpnp-amoled-regulator.ko
+-rw-r--r-- 1 root root    25304 2009-01-01 08:00 qrng_dlkm.ko
+-rw-r--r-- 1 root root    33200 2009-01-01 08:00 qrtr-gunyah.ko
+-rw-r--r-- 1 root root    23536 2009-01-01 08:00 qrtr-mhi.ko
+-rw-r--r-- 1 root root    16824 2009-01-01 08:00 qrtr-smd.ko
+-rw-r--r-- 1 root root    34808 2009-01-01 08:00 qsee_ipc_irq_bridge.ko
+-rw-r--r-- 1 root root    16288 2009-01-01 08:00 qseecom_proxy.ko
+-rw-r--r-- 1 root root    19688 2009-01-01 08:00 qti-fixed-regulator.ko
+-rw-r--r-- 1 root root    20112 2009-01-01 08:00 qti-glink-adc.ko
+-rw-r--r-- 1 root root    17968 2009-01-01 08:00 qti-ocp-notifier.ko
+-rw-r--r-- 1 root root    39872 2009-01-01 08:00 qti_amoled_ecm.ko
+-rw-r--r-- 1 root root    78184 2009-01-01 08:00 qti_battery_charger.ko
+-rw-r--r-- 1 root root    39744 2009-01-01 08:00 qti_battery_debug.ko
+-rw-r--r-- 1 root root    21680 2009-01-01 08:00 qti_cpufreq_cdev.ko
+-rw-r--r-- 1 root root    17912 2009-01-01 08:00 qti_devfreq_cdev.ko
+-rw-r--r-- 1 root root    34008 2009-01-01 08:00 qti_qmi_cdev.ko
+-rw-r--r-- 1 root root    42128 2009-01-01 08:00 qti_qmi_sensor_v2.ko
+-rw-r--r-- 1 root root    15952 2009-01-01 08:00 qti_userspace_cdev.ko
+-rw-r--r-- 1 root root    91784 2009-01-01 08:00 radio-i2c-rtc6226-qca.ko
+-rw-r--r-- 1 root root    35816 2009-01-01 08:00 rdbg.ko
+-rw-r--r-- 1 root root    18592 2009-01-01 08:00 reboot-mode.ko
+-rw-r--r-- 1 root root    23672 2009-01-01 08:00 redriver.ko
+-rw-r--r-- 1 root root    21336 2009-01-01 08:00 repeater-i2c-eusb2.ko
+-rw-r--r-- 1 root root    25968 2009-01-01 08:00 repeater-qti-pmic-eusb2.ko
+-rw-r--r-- 1 root root    17368 2009-01-01 08:00 repeater.ko
+-rw-r--r-- 1 root root    30232 2009-01-01 08:00 rimps_log.ko
+-rw-r--r-- 1 root root    39288 2009-01-01 08:00 rmnet_aps.ko
+-rw-r--r-- 1 root root   543216 2009-01-01 08:00 rmnet_core.ko
+-rw-r--r-- 1 root root    28264 2009-01-01 08:00 rmnet_ctl.ko
+-rw-r--r-- 1 root root    43808 2009-01-01 08:00 rmnet_offload.ko
+-rw-r--r-- 1 root root    15608 2009-01-01 08:00 rmnet_perf.ko
+-rw-r--r-- 1 root root    27176 2009-01-01 08:00 rmnet_perf_tether.ko
+-rw-r--r-- 1 root root    19840 2009-01-01 08:00 rmnet_sch.ko
+-rw-r--r-- 1 root root   337144 2009-01-01 08:00 rmnet_shs.ko
+-rw-r--r-- 1 root root   104464 2009-01-01 08:00 rmnet_wlan.ko
+-rw-r--r-- 1 root root   127264 2009-01-01 08:00 rndisipam.ko
+-rw-r--r-- 1 root root    73608 2009-01-01 08:00 rproc_qcom_common.ko
+-rw-r--r-- 1 root root    15624 2009-01-01 08:00 rq_stats.ko
+-rw-r--r-- 1 root root    18248 2009-01-01 08:00 sdpm_clk.ko
+-rw-r--r-- 1 root root   145208 2009-01-01 08:00 sg.ko
+-rw-r--r-- 1 root root   129880 2009-01-01 08:00 slim-qcom-ngd-ctrl.ko
+-rw-r--r-- 1 root root    63520 2009-01-01 08:00 slimbus.ko
+-rw-r--r-- 1 root root    81664 2009-01-01 08:00 smart_zsmalloc.ko
+-rw-r--r-- 1 root root   733560 2009-01-01 08:00 smartswap_zram.ko
+-rw-r--r-- 1 root root   291248 2009-01-01 08:00 smcinvoke_dlkm.ko
+-rw-r--r-- 1 root root    35600 2009-01-01 08:00 smp2p.ko
+-rw-r--r-- 1 root root    14440 2009-01-01 08:00 smp2p_sleepstate.ko
+-rw-r--r-- 1 root root    37208 2009-01-01 08:00 snd-soc-hdmi-codec.ko
+-rw-r--r-- 1 root root    99648 2009-01-01 08:00 snd-usb-audio-qmi.ko
+-rw-r--r-- 1 root root    25584 2009-01-01 08:00 snd_event_dlkm.ko
+-rw-r--r-- 1 root root    45192 2009-01-01 08:00 soc_sleep_stats.ko
+-rw-r--r-- 1 root root   178480 2009-01-01 08:00 spcom.ko
+-rw-r--r-- 1 root root    35864 2009-01-01 08:00 spf_core_dlkm.ko
+-rw-r--r-- 1 root root   115640 2009-01-01 08:00 spi-msm-geni.ko
+-rw-r--r-- 1 root root    22680 2009-01-01 08:00 spmi-pmic-arb-debug.ko
+-rw-r--r-- 1 root root   504872 2009-01-01 08:00 sps_drv.ko
+-rw-r--r-- 1 root root    58368 2009-01-01 08:00 spss_utils.ko
+-rw-r--r-- 1 root root    12672 2009-01-01 08:00 stm_console.ko
+-rw-r--r-- 1 root root    72848 2009-01-01 08:00 stm_core.ko
+-rw-r--r-- 1 root root    13896 2009-01-01 08:00 stm_ftrace.ko
+-rw-r--r-- 1 root root    53152 2009-01-01 08:00 stm_nfc_i2c.ko
+-rw-r--r-- 1 root root    13536 2009-01-01 08:00 stm_p_basic.ko
+-rw-r--r-- 1 root root    13720 2009-01-01 08:00 stm_p_ost.ko
+-rw-r--r-- 1 root root    19664 2009-01-01 08:00 stm_st54se_gpio.ko
+-rw-r--r-- 1 root root    12208 2009-01-01 08:00 stub_dlkm.ko
+-rw-r--r-- 1 root root    32960 2009-01-01 08:00 subsystem_sleep_stats.ko
+-rw-r--r-- 1 root root   141304 2009-01-01 08:00 swr_ctrl_dlkm.ko
+-rw-r--r-- 1 root root    67784 2009-01-01 08:00 swr_dlkm.ko
+-rw-r--r-- 1 root root    40264 2009-01-01 08:00 swr_dmic_dlkm.ko
+-rw-r--r-- 1 root root    39808 2009-01-01 08:00 swr_haptics_dlkm.ko
+-rw-r--r-- 1 root root    40984 2009-01-01 08:00 sync_fence.ko
+-rw-r--r-- 1 root root   148696 2009-01-01 08:00 synx-driver.ko
+-rw-r--r-- 1 root root    29152 2009-01-01 08:00 sys_pm_vx.ko
+-rw-r--r-- 1 root root    48008 2009-01-01 08:00 sysmon_subsystem_stats.ko
+-rw-r--r-- 1 root root      117 2009-01-01 08:00 system_dlkm.modules.blocklist
+-rw-r--r-- 1 root root    50392 2009-01-01 08:00 tz_log_dlkm.ko
+-rw-r--r-- 1 root root    37608 2009-01-01 08:00 ucsi_glink.ko
+-rw-r--r-- 1 root root    97712 2009-01-01 08:00 usb_bam.ko
+-rw-r--r-- 1 root root    53504 2009-01-01 08:00 usb_f_ccid.ko
+-rw-r--r-- 1 root root    79136 2009-01-01 08:00 usb_f_cdev.ko
+-rw-r--r-- 1 root root    48344 2009-01-01 08:00 usb_f_diag.ko
+-rw-r--r-- 1 root root   203192 2009-01-01 08:00 usb_f_gsi.ko
+-rw-r--r-- 1 root root    58952 2009-01-01 08:00 usb_f_qdss.ko
+-rw-r--r-- 1 root root    88056 2009-01-01 08:00 usbmon.ko
+-rw-r--r-- 1 root root   105064 2009-01-01 08:00 v4l2loopback.ko
+-rw-r--r-- 1 root root    36160 2009-01-01 08:00 videocc-crow.ko
+-rw-r--r-- 1 root root   418616 2009-01-01 08:00 vl53l1.ko
+-rw-r--r-- 1 root root   194408 2009-01-01 08:00 wcd937x_dlkm.ko
+-rw-r--r-- 1 root root    26424 2009-01-01 08:00 wcd937x_slave_dlkm.ko
+-rw-r--r-- 1 root root   266408 2009-01-01 08:00 wcd938x_dlkm.ko
+-rw-r--r-- 1 root root    27016 2009-01-01 08:00 wcd938x_slave_dlkm.ko
+-rw-r--r-- 1 root root   290976 2009-01-01 08:00 wcd939x_dlkm.ko
+-rw-r--r-- 1 root root    27144 2009-01-01 08:00 wcd939x_slave_dlkm.ko
+-rw-r--r-- 1 root root    57664 2009-01-01 08:00 wcd9xxx_dlkm.ko
+-rw-r--r-- 1 root root    73552 2009-01-01 08:00 wcd_core_dlkm.ko
+-rw-r--r-- 1 root root    70392 2009-01-01 08:00 wcd_usbss_i2c.ko
+-rw-r--r-- 1 root root    90016 2009-01-01 08:00 wlan_firmware_service.ko
+-rw-r--r-- 1 root root   100504 2009-01-01 08:00 wsa883x_dlkm.ko
+-rw-r--r-- 1 root root   147928 2009-01-01 08:00 wsa884x_dlkm.ko
+-rw-r--r-- 1 root root    23408 2009-01-01 08:00 xcharge_chg_manager.ko
+===== msm_drm 加载配置 =====
+--- /vendor_dlkm/lib/modules/modules.load
+398:msm_drm.ko
+--- /vendor_dlkm/lib/modules/modules.dep
+225:/vendor/lib/modules/msm_drm.ko: /vendor/lib/modules/pm8941-pwrkey.ko /vendor/lib/modules/msm_hw_fence.ko /vendor/lib/modules/sync_fence.ko /vendor/lib/modules/hdcp_qseecom_dlkm.ko /vendor/lib/modules/altmode-glink.ko /vendor/lib/modules/gh_irq_lend.ko /vendor/lib/modules/msm-mmrm.ko /vendor/lib/modules/gh_mem_notifier.ko /vendor/lib/modules/qcom_va_minidump.ko /vendor/lib/modules/dwc3-msm.ko /vendor/lib/modules/redriver.ko /vendor/lib/modules/panel_event_notifier.ko /vendor/lib/modules/fsa4480-i2c.ko /vendor/lib/modules/wcd_usbss_i2c.ko /vendor/lib/modules/ucsi_glink.ko /vendor/lib/modules/pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/qseecom_proxy.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko /vendor/lib/modules/msm_ext_display.ko
+===== APatch 已安装模块 =====
+--- /data/adb/modules/Gregory20240607/module.prop
+id=Gregory20240607
+name=IOS18充电锁屏提示音替换（可添加修改）
+version=[HyperOS2]1.0
+versionCode=1
+author=@JZzz
+description=IOS18的UI和提示音为我所用！！！
+minMagisk=1500--- /data/adb/modules/LibNoActive/module.prop
+id=LibNoActive
+name=NoActive附加模块
+version=v1.2
+versionCode=3
+author=myflavor
+description=为NoActive提供运行环境--- /data/adb/modules/Surfing/module.prop
+id=Surfing
+name=Surfing
+version=v7.10.0 (release-a0ee0a9)
+versionCode=1656
+author=GitMetaio
+description=This project is a Magisk 、 Kernelsu and APatch module for Clash/mihomo. It supports REDIRECT (TCP only), TPROXY (TCP + UDP) transparent proxy, TUN (TCP + UDP), and a mixed mode proxy with REDIRECT (TCP) + TUN (UDP).实现安卓软路由
+updateJson=https://raw.githubusercontent.com/GitMetaio/Surfing/main/Surfing.json
+--- /data/adb/modules/com.omarea.vtools/module.prop
+id=com.omarea.vtools
+name=Scene
+author=@爱玩机工具箱
+version=N1 2026.11
+versionCode=920261204
+description=将应用转系统应用，有效解除系统级限制，应用固化不解释！
+--- /data/adb/modules/com.xiaomi.xmsf/module.prop
+id=com.xiaomi.xmsf
+name=推送服务
+author=@爱玩机工具箱
+version=1.1.5
+versionCode=1003003000
+description=将应用转系统应用，有效解除系统级限制，应用固化不解释！
+--- /data/adb/modules/hybrid_mount/module.prop
+id=hybrid_mount
+name=Hybrid Mount
+version=6.3.0
+versionCode=603000999
+author=Hybrid Mount Developers
+description=Hybrid Mount: mixed OverlayFS, Magic Mount, and VFS for KernelSU and APatch
+updateJson=https://raw.githubusercontent.com/Hybrid-Mount/meta-hybrid_mount/dev/update.json
+packageFlavor=normal
+metamodule=1
+--- /data/adb/modules/iwan_20261108182051/module.prop
+id=iwan_20261108182051
+name=系统应用精简
+author=爱玩机工具箱(小白杨&&鹅鹅鹅)
+version=S-22.1.1.1
+versionCode=22111
+description=采用随机数字时间命名法，使之可以共存！--- /data/adb/modules/mipush_zygisk/module.prop
+id=mipush_zygisk
+name=MiPush Zygisk
+version=v1.1.5
+# NOTE: version/versionCode MUST follow MiPushFramework gradle/libs.versions.toml
+# (versionName/versionCode). Bump together on every framework release bump.
+# Do NOT keep a separate sequence - it was forgotten before (stuck at 15 while framework reached 17).
+# Enforced by scripts/check_version_axis.sh (this repo) and by the framework-side
+# scripts/check_zygisk_version_sync.sh, which no longer skips the comparison.
+versionCode=24
+author=magisk317
+description=MiPush spoofing and slim module framework hiding
+--- /data/adb/modules/playintegrityfix/module.prop
+id=playintegrityfix
+name=Play Integrity Fix [INJECT]
+version=v4.10-inject-s
+versionCode=4100
+author=chiteroman, KOWX712
+description=Universal modular fix for Play Integrity on devices running Android 8-17
+updateJson=https://fastly.jsdelivr.net/gh/KOWX712/playintegrityfix@inject_s/update.json
+--- /data/adb/modules/rekernel_x/module.prop
+id=rekernel_x
+name=ReKernel-X
+version=1.6
+versionCode=7
+author=myflavor, Sakion Team
+description=在开机后加载ReKernel-X模块至系统
+updateJson=https://raw.githubusercontent.com/myflavor/ReKernel-X/magisk/update.json
+--- /data/adb/modules/tricky_store/module.prop
+id=tricky_store
+name=Tricky Store OSS
+version=v3.1.0 (172-41383f5-release)
+versionCode=172
+author=beakthoven
+description=A trick of keystore but open source.
+updateJson=https://raw.githubusercontent.com/beakthoven/TrickyStoreOSS/main/update.json
+--- /data/adb/modules/zygisk-module-xfingerprint-pay-all/module.prop
+id=zygisk-module-xfingerprint-pay-all
+name=Zygisk - 指纹支付
+version=v7.1.1
+versionCode=148
+author=Jason Eric
+description=让微信、支付宝、淘宝、QQ、云闪付支持指纹支付 Fingerprint pay for WeChat, Alipay, Taobao, QQ and UnionPay.
+updateJson=https://gitee.com/eritpchy/FingerprintPay/raw/main/release/update_zygisk_all.json
+--- /data/adb/modules/zygisk_lsposed/module.prop
+id=zygisk_lsposed
+name=LSPosed
+version=v2.2.3 (7982)
+versionCode=7982
+author=LSPosed Developers
+description=Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.
+updateJson=https://lsposed.zip/update.json
+actionIcon=launcher.png
+--- /data/adb/modules/zygisksu/module.prop
+id=zygisksu
+name=Zygisk Next
+version=1.5.2 (864-a4a72ce-release)
+versionCode=864
+author=LSPosed Developers
+description=[✅zygote, ✅zygote_secondary, Root: ✅APatch (11307), DE, AM, ZL, 1 service(s) injected] Standalone implementation of Zygisk.
+updateJson=https://lsposed.zip/zygisk-next/update.json
+===== APatch 启动脚本 =====
+/data/adb/modules/zygisksu/post-fs-data.sh
+/data/adb/modules/zygisksu/service.sh
+/data/adb/modules/zygisk_lsposed/service.sh
+/data/adb/modules/tricky_store/post-fs-data.sh
+/data/adb/modules/tricky_store/service.sh
+/data/adb/modules/LibNoActive/post-fs-data.sh
+/data/adb/modules/playintegrityfix/post-fs-data.sh
+/data/adb/modules/playintegrityfix/service.sh
+/data/adb/modules/mipush_zygisk/post-fs-data.sh
+/data/adb/modules/mipush_zygisk/service.sh
+/data/adb/modules/rekernel_x/post-fs-data.sh
+/data/adb/modules/Gregory20240607/common/post-fs-data.sh
+/data/adb/modules/Gregory20240607/common/service.sh
+/data/adb/modules/zygisk-module-xfingerprint-pay-all/service.sh
+===== 启动属性 =====
+_b
+green
+enforcing
