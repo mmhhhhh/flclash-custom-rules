@@ -1,0 +1,3 @@
+qcom,mdss_dsi_meizu_amoled_samsung_cmd {
+						qcom,panel-supply-entries = <0x00>;
+					}
