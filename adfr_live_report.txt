@@ -1,0 +1,643 @@
+===== Tue Dec 29 20:03:30 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 6.4 duration:1000000 frame_count:7
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:31 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 62.6 duration:1000000 frame_count:63
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:32 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 88.9 duration:1000000 frame_count:90
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:33 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 39.6 duration:1000000 frame_count:40
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:34 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 72.7 duration:1000000 frame_count:74
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:35 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.2 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:36 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.2 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:37 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.8 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:39 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.5 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:40 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 43.7 duration:1000000 frame_count:45
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:41 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 49.1 duration:1000000 frame_count:50
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:42 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 49.6 duration:1000000 frame_count:50
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:43 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 47.5 duration:1000000 frame_count:48
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:44 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 41.7 duration:1000000 frame_count:42
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:45 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 51.7 duration:1000000 frame_count:52
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:46 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 53.5 duration:1000000 frame_count:54
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:47 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 48.5 duration:1000000 frame_count:49
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:49 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 39.6 duration:1000000 frame_count:40
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:50 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 51.2 duration:1000000 frame_count:52
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:51 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 51.5 duration:1000000 frame_count:53
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:52 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 50.7 duration:1000000 frame_count:51
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:53 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 53.9 duration:1000000 frame_count:55
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:54 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 37.8 duration:1000000 frame_count:38
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:55 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 49.1 duration:1000000 frame_count:50
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:56 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 51.3 duration:1000000 frame_count:53
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:58 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 43.6 duration:1000000 frame_count:44
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:03:59 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.9 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:00 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:01 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.5 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:02 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 15.9 duration:1000000 frame_count:16
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:03 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 15.4 duration:1000000 frame_count:16
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:04 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 15.7 duration:1000000 frame_count:16
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:06 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:07 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.8 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:08 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.3 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:09 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:10 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.9 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:11 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.6 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:12 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.8 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:14 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.1 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:15 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 12.8 duration:1000000 frame_count:13
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:16 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 15.3 duration:1000000 frame_count:16
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:17 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 17.8 duration:1000000 frame_count:20
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:18 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.4 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:19 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.4 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:20 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:21 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 28.3 duration:1000000 frame_count:29
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:23 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 45.6 duration:1000000 frame_count:46
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:24 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 41.9 duration:1000000 frame_count:42
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:25 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 47.6 duration:1000000 frame_count:48
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:26 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 81.3 duration:1000000 frame_count:82
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:27 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 65.9 duration:1000000 frame_count:66
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:28 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 55.4 duration:1000000 frame_count:67
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:29 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 42.5 duration:1000000 frame_count:43
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:30 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 87.6 duration:1000000 frame_count:88
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:31 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 43.8 duration:1000000 frame_count:44
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:32 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 37.8 duration:1000000 frame_count:38
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:33 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:35 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 52.7 duration:1000000 frame_count:54
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:36 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 24.2 duration:1000000 frame_count:25
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:37 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.6 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:38 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 19.7 duration:1000000 frame_count:20
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:39 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 16.6 duration:1000000 frame_count:18
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:40 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 12.7 duration:1000000 frame_count:13
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:41 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.2 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:42 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.3 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:44 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.6 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:45 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.6 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:46 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.5 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:47 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.1 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:48 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.5 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:49 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 71.0 duration:1000000 frame_count:74
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:50 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 47.5 duration:1000000 frame_count:48
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:51 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 47.9 duration:1000000 frame_count:48
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:52 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 19.9 duration:1000000 frame_count:20
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:54 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.3 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:55 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.8 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:56 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.1 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:57 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.2 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:58 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.4 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:04:59 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.8 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:00 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 26.2 duration:1000000 frame_count:27
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:01 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 56.7 duration:1000000 frame_count:57
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:03 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 24.7 duration:1000000 frame_count:25
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:04 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 14.3 duration:1000000 frame_count:15
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:05 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 14.5 duration:1000000 frame_count:15
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:06 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.6 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:07 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 36.5 duration:1000000 frame_count:38
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:08 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 22.3 duration:1000000 frame_count:23
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+===== Tue Dec 29 20:05:09 CST 2026 =====
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps = fps: 21.7 duration:1000000 frame_count:22
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-1/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-2/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-3/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-4/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+/sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-5/measured_fps = fps: 0.0 duration:1000000 frame_count:0
+[ 9414.623352] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9525.623012] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9531.829373] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9592.447555] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9649.607778] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9671.304811] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9753.304450] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9760.018921] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9762.600378] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9781.590574] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9803.357704] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9826.888039] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
+[ 9834.237212] [DDI] dsi_panel_set_adfr adfr fps set 0 is skiped, not allowed at fps=90
