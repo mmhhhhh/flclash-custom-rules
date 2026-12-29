@@ -1,0 +1,218 @@
+===== APatch dmesg：驱动加载与挂载 =====
+216:[    0.000000] Kernel command line: stack_depot_disable=on kasan.stacktrace=off kvm-arm.mode=protected cgroup_disable=pressure console=ttyMSM0,115200n8 loglevel=7 kpti=0 log_buf_len=512K kernel.panic_on_rcu_stall=1 service_locator.enable=1 msm_rtb.filter=0x237 rcupdate.rcu_expedited=1 rcu_nocbs=0-7 ftrace_dump_on_oops swiotlb=noforce loop.max_part=7 fw_devlink.strict=1 allow_mismatched_32bit_el0 cpufreq.default_governor=performance printk.console_no_auto_verbose=1 kasan=off sysctl.kernel.sched_pelt_multiplier=4 can.stats_timer=0 pcie_ports=compat irqaffinity=0-2 disable_dma32=on no-steal-acc cgroup.memory=nokmem,nosocket slub_debug=- video=vfb:640x400,bpp=32,memsize=3072000 qcom_geni_serial.con_enabled=1 nosoftlockup page_poison=1 sysrq_always_enabled bootconfig buildvariant=user  msm_drm.dsi_display0=qcom,mdss_dsi_meizu_amoled_samsung_cmd: dis_id=02B600 rootwait ro init=/ini verify_sn=1 verify_imei=1 verify_rpmbkey=-7 memtest=0 mz_mem.zram_enable=0 silent_boot.mode=nonsile
+1984:[    2.897755] [drm:dsi_pll_init [msm_drm]] [msm-dsi-info]: DSI_PLL_0: DSI pll label = dsi_pll_4nm
+1986:[    2.898125] [drm:dsi_pll_init [msm_drm]] [msm-dsi-info]: DSI_PLL_0: PLL SSC enabled
+1989:[    2.898557] [drm:dsi_pll_clock_register_4nm [msm_drm]] [msm-dsi-info]: DSI_PLL_0: Registered clocks successfully
+1991:[    2.898779] [drm:dsi_phy_driver_probe [msm_drm]] [msm-dsi-info]: DSI_0: Probe successful
+1995:[    2.899331] [drm:dsi_pll_init [msm_drm]] [msm-dsi-info]: DSI_PLL_0: DSI pll label = dsi_pll_4nm
+1997:[    2.899535] [drm:dsi_pll_init [msm_drm]] [msm-dsi-info]: DSI_PLL_1: PLL SSC enabled
+2001:[    2.899865] [drm:dsi_pll_clock_register_4nm [msm_drm]] [msm-dsi-info]: DSI_PLL_1: Registered clocks successfully
+2002:[    2.900055] [drm:dsi_phy_driver_probe [msm_drm]] [msm-dsi-info]: DSI_1: Probe successful
+2009:[    2.901093] [drm:dsi_ctrl_dev_probe [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: Probe successful
+2012:[    2.901498] [drm:dsi_ctrl_dev_probe [msm_drm]] [msm-dsi-info]: dsi-ctrl-1: Probe successful
+2124:[    2.940074] [drm:dsi_display_bind [msm_drm]] [msm-dsi-info]: Successfully bind display panel 'qcom,mdss_dsi_meizu_amoled_samsung_cmd '
+2125:[    2.940430] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,dsi-display-primary (ops dsi_display_comp_ops [msm_drm])
+2126:[    2.940629] msm_drm ae00000.qcom,mdss_mdp: bound soc:qcom,wb-display@1 (ops sde_wb_comp_ops [msm_drm])
+2130:[    2.942587] [drm:dsi_panel_get_mode [msm_drm]] [msm-dsi-info]: default topology: lm: 2 comp_enc:2 intf: 1
+2131:[    2.942934] [drm:dsi_panel_get_mode [msm_drm]] [msm-dsi-info]: default topology: lm: 2 comp_enc:2 intf: 1
+2132:[    2.943207] [drm:dsi_panel_get_mode [msm_drm]] [msm-dsi-info]: default topology: lm: 2 comp_enc:2 intf: 1
+2133:[    2.943509] [drm:dsi_panel_get_mode [msm_drm]] [msm-dsi-info]: default topology: lm: 2 comp_enc:2 intf: 1
+2137:[    2.946117] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 388 registered
+2138:[    2.946838] [drm] Initialized msm_drm 1.4.0 20130625 for ae00000.qcom,mdss_mdp on minor 0
+2140:[    2.947310] [drm:dsi_display_dev_probe [msm_drm]] [msm-dsi-info]: secondary default panel not found
+2144:[    2.948913] 2948.808601: initcall: (init_module.cfi_jt [msm_drm])    56.537083ms
+2146:[    2.956075] MZ VendorHooks: [1:init] sig 9 to [335:vendor_modprobe] state=Z
+3241:[   12.225842] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=6281, hactive=1080, vactive=2400, fps=120, clk_rate=836000000
+3701:[   19.934012] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=6576, hactive=1440, vactive=3200, fps=90, clk_rate=1415000000
+4059:[   31.734421] msm_drm(245):3262
+4074:[   31.735232] (virq:irq_count)- GICv3:IPI(1):183631 GICv3:IPI(6):67720 GICv3:arch_timer(11):52444 GICv3:ufshcd(33):34174 GICv3:IPI(2):26106 GICv3:ipcc_0(35):16630 ipcc:glink-native-adsp(390):13765 GICv3:i2c_geni(283):10020 GICv3:msm_drm(245):4004 GICv3:i2c_geni(249):3872 
+6494:[   78.364452] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=6576, hactive=1440, vactive=3200, fps=90, clk_rate=1415000000
+6495:[   78.365702] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 388 registered
+7454:[   88.387686] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=6576, hactive=1440, vactive=3200, fps=90, clk_rate=1415000000
+7455:[   88.388391] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 388 registered
+===== APatch logcat：驱动加载与挂载 =====
+3473:05-05 00:57:34.403  1046  1046 W setprop : type=1400 audit(0.0:380): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+4090:05-05 00:57:35.478  1225  1225 D APatchD : apd::module_config: Cleared temp config: /data/adb/ap/module_configs/hybrid_mount/tmp.config
+4097:05-05 00:57:35.507  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+4119:05-05 00:57:38.989  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+4121:05-05 00:57:38.990  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+4122:05-05 00:57:38.996  1323  1323 I HybridMount: hybrid_mount::framework::boot::hook: skip boot stage Metamount: apatch=true
+4182:05-05 00:57:39.291  1225  1225 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+4183:05-05 00:57:39.291  1225  1225 I APatchD : apd::metamodule: Executing metamodule post-mount.sh
+4184:05-05 00:57:39.291  1225  1225 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/post-mount.sh
+4185:05-05 00:57:39.301  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=startup
+4186:05-05 00:57:39.301  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=startup, status=ok, elapsed_ms=0.3
+4187:05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=config
+4188:05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::config: module blacklist loaded: entries=8
+4189:05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::boot: config info: moduledir = "/data/adb/modules"
+4198:05-05 00:57:39.302  1385  1385 I HybridMount: hybrid_mount::framework::boot: runtime: pid=1385, effective_mount_source=APatch, ksu_ioctl_active=false
+4199:05-05 00:57:39.303  1385  1385 I HybridMount: hybrid_mount::framework::boot: capability: overlayfs_supported=true
+4200:05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::framework::boot: capability: tmpfs_xattr_supported=false
+4201:05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=config, status=ok, elapsed_ms=2.0
+4202:05-05 00:57:39.304  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=scan
+4203:05-05 00:57:39.306  1385  1385 I HybridMount: hybrid_mount::framework::boot: scanned modules: 14
+4204:05-05 00:57:39.306  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=scan, status=ok, elapsed_ms=2.5
+4205:05-05 00:57:39.307  1385  1385 I HybridMount: hybrid_mount::mount::vfs: vfs key type does not answer; checking the bundled module (wants_vfs=false)
+4206:05-05 00:57:39.307  1385  1385 I HybridMount: hybrid_mount::mount::vfs::lkm: trying VFS module candidate: /data/adb/modules/hybrid_mount/vfs/binaries/hybridmount-android13-5.15.ko
+4207:05-05 00:57:39.313  1387  1387 I APatchD : apd::cli: command: Insmod { module: "/data/adb/modules/hybrid_mount/vfs/binaries/hybridmount-android13-5.15.ko", params: [] }
+4208:05-05 00:57:39.400  1385  1385 I HybridMount: hybrid_mount::platform::sys::lkm: kernel module effect confirmed: loader=/data/adb/apd
+4209:05-05 00:57:39.401  1385  1385 I HybridMount: hybrid_mount::framework::boot: vfs provider probe: wants_vfs=false, available=true, foreign_nomount=false, strict=false
+4210:05-05 00:57:39.401  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=plan
+4211:05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::framework::boot: plan: overlay_ops=9, overlay_modules=5, magic_modules=0, vfs_modules=0
+4212:05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::framework::boot: plan metrics: modules=14, nodes=81, overlay_ops=9, shallow_targets=0, overlay_modules=5, magic_modules=0, vfs_modules=0
+4213:05-05 00:57:39.402  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=plan, status=ok, elapsed_ms=0.7
+4214:05-05 00:57:39.403  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+4215:05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::framework::boot: module snapshot saved: modules=14
+4216:05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=1.7
+4217:05-05 00:57:39.404  1385  1385 I HybridMount: hybrid_mount::framework::boot: planned state saved: overlay_modules=5, magic_modules=0
+4218:05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay storage sizing inputs: overlay_module_roots=5, shallow_copy_roots=0, total_paths=5
+4219:05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::platform::sys::temp: runtime temporary directory created: base=/mnt, path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF
+4220:05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=storage
+4221:05-05 00:57:39.405  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage setup start: mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, requested_mode=ext4, sizing_paths=5, image=/data/adb/hybrid-mount/modules.img
+4222:05-05 00:57:39.406  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: storage backend select: mode=ext4
+4223:05-05 00:57:39.407  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image plan: source_bytes=26702848, source_entries=120, image_bytes=67108864, block_size=1024, sizing_paths=5
+4224:05-05 00:57:39.407  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image format start: path=/data/adb/hybrid-mount/modules.img
+4225:05-05 00:57:39.418  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image format complete: path=/data/adb/hybrid-mount/modules.img, implementation=/system/bin/mke2fs, block_size=1024, bytes_per_inode=4096, features=^has_journal
+4226:05-05 00:57:39.418  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image check start: path=/data/adb/hybrid-mount/modules.img, implementation=system_e2fsck
+4227:05-05 00:57:39.430  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image check complete: path=/data/adb/hybrid-mount/modules.img
+4236:05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::mount::storage::ext4: ext4 image mounted: image=/data/adb/hybrid-mount/modules.img, target=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4237:05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke start: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4238:05-05 00:57:39.454  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke ioctl skipped: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, reason=non_ksu, fallback=lkm
+4239:05-05 00:57:39.976  1398  1398 I APatchD : apd::cli: command: Insmod { module: "/data/adb/modules/hybrid_mount/lkm/binaries/nuke-android13-5.15.ko", params: ["mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK", "symaddr=0xffffffd987d01140"] }
+4240:05-05 00:57:40.053  1398  1398 E APatchD : apd::cli: Error: load module failed: /data/adb/modules/hybrid_mount/lkm/binaries/nuke-android13-5.15.ko
+4245:05-05 00:57:40.063  1385  1385 I HybridMount: hybrid_mount::platform::sys::lkm: kernel module effect confirmed: loader=/data/adb/apd
+4246:05-05 00:57:40.064  1385  1385 I HybridMount: hybrid_mount::platform::sys::nuke: ext4 sysfs nuke complete: backend=lkm, path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4247:05-05 00:57:40.064  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage setup complete: mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4248:05-05 00:57:40.065  1385  1385 I HybridMount: hybrid_mount::framework::boot: storage state saved: requested_mode=ext4, actual_mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4249:05-05 00:57:40.065  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging start: root=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, modules=5
+4250:05-05 00:57:40.091  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging tree complete: dirs=74, files=9, symlinks=0, whiteouts=0, opaque=48, bytes=26183185, destination_mount=fs=ext4,mount=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK,source=/dev/block/loop45,device=7:360,propagation=private
+4251:05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::framework::boot: overlay staging complete: root=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK, operations=9, shallow_targets=0, normalized_layer_roots=12
+4252:05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=storage, status=ok, elapsed_ms=686.4
+4253:05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::framework::boot: magic staging skipped: reason=no_magic_modules
+4254:05-05 00:57:40.092  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=overlay
+4255:05-05 00:57:40.094  1385  1385 W HybridMount: hybrid_mount::mount::overlayfs::exec: fsopen failed, fallback to legacy mount: fsconfig lowerdir /mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/com.omarea.vtools/system/app:/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/com.xiaomi.xmsf/system/app:/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK/iwan_20261108182051/system/app:/system/app: Invalid argument (os error 22)
+4256:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=overlay, status=ok, elapsed_ms=4.4
+4257:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=magic
+4258:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=magic, status=ok, elapsed_ms=0.0
+4259:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=vfs
+4260:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::framework::boot: vfs phase skipped: reason=no_vfs_modules
+4261:05-05 00:57:40.096  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=vfs, status=ok, elapsed_ms=0.0
+4262:05-05 00:57:40.098  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+4263:05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=0.7
+4264:05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=cleanup
+4265:05-05 00:57:40.099  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage teardown start: mode=ext4, mount_point=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF/afZE3b2dukQnF4rmf3SjfCK
+4266:05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::mount::storage: storage teardown complete: mode=ext4
+4267:05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::platform::sys::temp: runtime temporary directory removed: path=/mnt/uaqNB2N7BruTsvaSjcY1nWaqIraF
+4268:05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=cleanup, status=ok, elapsed_ms=1.3
+4269:05-05 00:57:40.100  1385  1385 I HybridMount: hybrid_mount::timing: phase start: phase=state
+4270:05-05 00:57:40.101  1385  1385 I HybridMount: hybrid_mount::timing: phase complete: phase=state, status=ok, elapsed_ms=0.8
+4272:05-05 00:57:40.105  1400  1400 D APatchD : apd::module_config: Config file not found: /data/adb/ap/module_configs/hybrid_mount/tmp.config
+4273:05-05 00:57:40.105  1400  1400 D APatchD : apd::module_config: Saved 1 entries to /data/adb/ap/module_configs/hybrid_mount/tmp.config
+4274:05-05 00:57:40.115  1385  1385 I HybridMount: hybrid_mount::framework::boot: mount pipeline completed
+4275:05-05 00:57:40.118  1225  1225 I APatchD : apd::metamodule: Metamodule post-mount.sh executed successfully
+4276:05-05 00:57:40.118  1225  1225 I APatchD : apd::module: /data/adb/post-mount.d not exists, skip
+4277:05-05 00:57:40.118  1225  1225 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/post-mount.sh
+4278:05-05 00:57:40.122  1401  1401 I HybridMount: hybrid_mount::framework::boot: boot generation already applied; skipping duplicate mount hook
+9022:12-29 16:06:01.492  1982  1982 W modprobe: type=1400 audit(0.0:494): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+9222:12-29 16:06:01.516  1994  1994 W modprobe: type=1400 audit(0.0:495): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+9555:12-29 16:06:01.576  2023  2023 W modprobe: type=1400 audit(0.0:496): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+10210:12-29 16:06:01.652  2065  2065 W modprobe: type=1400 audit(0.0:497): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+10913:12-29 16:06:01.940  2206  2206 W modprobe: type=1400 audit(0.0:521): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=194 scontext=u:r:vendor_modprobe:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+13700:12-29 16:06:02.525  2676  2676 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+64701:12-29 16:06:12.257  5560  5560 I APatchD : apd::metamodule: Found metamodule in modules directory: /data/adb/modules/hybrid_mount
+64704:12-29 16:06:12.257  5560  5560 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/boot-completed.sh
+65027:12-29 16:06:12.285  5560  5560 I APatchD : apd::module: exec /data/adb/modules/hybrid_mount/boot-completed.sh
+===== Hybrid Mount runtime 关键字段 =====
+67:    "errors": {
+267:      "mount_error": null,
+285:      "mount_error": null,
+303:      "mount_error": null,
+321:      "mount_error": null,
+339:      "mount_error": null,
+357:      "mount_error": null,
+375:      "mount_error": null,
+393:      "mount_error": null,
+411:      "mount_error": null,
+429:      "mount_error": null,
+447:      "mount_error": null,
+465:      "mount_error": null,
+483:      "mount_error": null,
+501:      "mount_error": null,
+510:  "error": null
+===== Hybrid Mount state =====
+{
+  "timestamp": 10688259,
+  "pid": 1385,
+  "storage_mode": "ext4",
+  "mount_point": "",
+  "overlay_modules": [
+    "Gregory20240607",
+    "com.omarea.vtools",
+    "com.xiaomi.xmsf",
+    "iwan_20261108182051",
+    "mipush_zygisk"
+  ],
+  "magic_modules": [],
+  "skip_mount_modules": [],
+  "active_mounts": [
+    "/product/app",
+    "/product/priv-app",
+    "/system/MzApp",
+    "/system/app",
+    "/system/etc",
+    "/system/media",
+    "/system/priv-app",
+    "/system_ext/app",
+    "/system_ext/priv-app"
+  ],
+  "overlay_active_mounts": [
+    "/product/app",
+    "/product/priv-app",
+    "/system/MzApp",
+    "/system/app",
+    "/system/etc",
+    "/system/media",
+    "/system/priv-app",
+    "/system_ext/app",
+    "/system_ext/priv-app"
+  ],
+  "magic_active_mounts": [],
+  "vfs_modules": [],
+  "vfs_active_mounts": [],
+  "vfs_foreign_nomount": false,
+  "confirmed_active_mounts": [
+    "/product/app",
+    "/product/priv-app",
+    "/system/MzApp",
+    "/system/app",
+    "/system/etc",
+    "/system/media",
+    "/system/priv-app",
+    "/system_ext/app",
+    "/system_ext/priv-app"
+  ],
+  "degraded": false,
+  "partition_errors": [],
+  "operation_errors": [],
+  "mount_error_modules": [],
+  "mount_error_reasons": {},
+  "mount_stats": {
+    "total_mounts": 9,
+    "successful_mounts": 9,
+    "failed_mounts": 0,
+    "files_mounted": 0,
+    "symlinks_created": 0,
+    "overlayfs_mounts": 9,
+    "ignored_entries": 0,
+    "magic_dirs": 0
+  },
+  "mode_stats": {
+    "overlayfs": 5,
+    "magicmount": 0,
+    "vfs": 0
+  },
+  "state_load": {
+    "kind": "loaded"
+  },
+  "rollback_status": "committed"
+}
