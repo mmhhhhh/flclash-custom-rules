@@ -22,7 +22,7 @@ static void adfr_before(hook_fargs3_t *fargs, void *udata)
 
     if (mode == 2 && fps >= 1 && fps <= 39) {
         unsigned int changed = (mode << 16) | 40;
-        fargs->arg1 = (void *)(unsigned long)changed;
+        fargs->arg1 = (uint64_t)changed;
         pr_info("adfr40: mode=%u fps %u -> 40\n", mode, fps);
     }
 }
