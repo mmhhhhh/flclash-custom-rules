@@ -1,0 +1,82 @@
+0000000000161488 <dsi_display_adfr_store>:
+  161488: d503233f     	paciasp
+  16148c: d100c3ff     	sub	sp, sp, #0x30
+  161490: f800865e     	str	x30, [x18], #0x8
+  161494: a9017bfd     	stp	x29, x30, [sp, #0x10]
+  161498: 910043fd     	add	x29, sp, #0x10
+  16149c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+  1614a0: d5384109     	mrs	x9, SP_EL0
+  1614a4: f942f129     	ldr	x9, [x9, #0x5e0]
+  1614a8: f90007e9     	str	x9, [sp, #0x8]
+  1614ac: b90007ff     	str	wzr, [sp, #0x4]
+  1614b0: b40004a0     	cbz	x0, 0x161544 <dsi_display_adfr_store+0xbc>
+  1614b4: d1004009     	sub	x9, x0, #0x10
+  1614b8: b4000469     	cbz	x9, 0x161544 <dsi_display_adfr_store+0xbc>
+  1614bc: f9405529     	ldr	x9, [x9, #0xa8]
+  1614c0: b4000349     	cbz	x9, 0x161528 <dsi_display_adfr_store+0xa0>
+  1614c4: f9408534     	ldr	x20, [x9, #0x108]
+  1614c8: b4000314     	cbz	x20, 0x161528 <dsi_display_adfr_store+0xa0>
+  1614cc: aa0203e8     	mov	x8, x2
+  1614d0: 910013e2     	add	x2, sp, #0x4
+  1614d4: aa0803e0     	mov	x0, x8
+  1614d8: 2a1f03e1     	mov	w1, wzr
+  1614dc: aa0303f3     	mov	x19, x3
+  1614e0: 94000000     	bl	0x1614e0 <dsi_display_adfr_store+0x58>
+		00000000001614e0:  R_AARCH64_CALL26	kstrtouint
+  1614e4: 350003e0     	cbnz	w0, 0x161560 <dsi_display_adfr_store+0xd8>
+  1614e8: b94007e1     	ldr	w1, [sp, #0x4]
+  1614ec: aa1403e0     	mov	x0, x20
+  1614f0: 2a1f03e2     	mov	w2, wzr
+  1614f4: 94000000     	bl	0x1614f4 <dsi_display_adfr_store+0x6c>
+		00000000001614f4:  R_AARCH64_CALL26	dsi_panel_set_adfr
+  1614f8: d5384108     	mrs	x8, SP_EL0
+  1614fc: f942f108     	ldr	x8, [x8, #0x5e0]
+  161500: f94007e9     	ldr	x9, [sp, #0x8]
+  161504: eb09011f     	cmp	x8, x9
+  161508: 540003a1     	b.ne	0x16157c <dsi_display_adfr_store+0xf4>
+  16150c: aa1303e0     	mov	x0, x19
+  161510: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+  161514: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+  161518: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+  16151c: 9100c3ff     	add	sp, sp, #0x30
+  161520: d50323bf     	autiasp
+  161524: d65f03c0     	ret
+  161528: 90000000     	adrp	x0, 0x161000 <dsi_display_unbind+0x4c>
+		0000000000161528:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2cf67
+  16152c: 90000001     	adrp	x1, 0x161000 <dsi_display_unbind+0x4c>
+		000000000016152c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1b986
+  161530: 91000000     	add	x0, x0, #0x0
+		0000000000161530:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2cf67
+  161534: 91000021     	add	x1, x1, #0x0
+		0000000000161534:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1b986
+  161538: 94000000     	bl	0x161538 <dsi_display_adfr_store+0xb0>
+		0000000000161538:  R_AARCH64_CALL26	_printk
+  16153c: 92800093     	mov	x19, #-0x5              // =-5
+  161540: 17ffffee     	b	0x1614f8 <dsi_display_adfr_store+0x70>
+  161544: 90000000     	adrp	x0, 0x161000 <dsi_display_unbind+0x4c>
+		0000000000161544:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f9e5
+  161548: 90000001     	adrp	x1, 0x161000 <dsi_display_unbind+0x4c>
+		0000000000161548:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1b986
+  16154c: 91000000     	add	x0, x0, #0x0
+		000000000016154c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f9e5
+  161550: 91000021     	add	x1, x1, #0x0
+		0000000000161550:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1b986
+  161554: 94000000     	bl	0x161554 <dsi_display_adfr_store+0xcc>
+		0000000000161554:  R_AARCH64_CALL26	_printk
+  161558: 928002b3     	mov	x19, #-0x16             // =-22
+  16155c: 17ffffe7     	b	0x1614f8 <dsi_display_adfr_store+0x70>
+  161560: 90000000     	adrp	x0, 0x161000 <dsi_display_unbind+0x4c>
+		0000000000161560:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2cf7e
+  161564: 90000001     	adrp	x1, 0x161000 <dsi_display_unbind+0x4c>
+		0000000000161564:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1b986
+  161568: 91000000     	add	x0, x0, #0x0
+		0000000000161568:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2cf7e
+  16156c: 91000021     	add	x1, x1, #0x0
+		000000000016156c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1b986
+  161570: 94000000     	bl	0x161570 <dsi_display_adfr_store+0xe8>
+		0000000000161570:  R_AARCH64_CALL26	_printk
+  161574: 928001b3     	mov	x19, #-0xe              // =-14
+  161578: 17ffffe0     	b	0x1614f8 <dsi_display_adfr_store+0x70>
+  16157c: 94000000     	bl	0x16157c <dsi_display_adfr_store+0xf4>
+		000000000016157c:  R_AARCH64_CALL26	__stack_chk_fail
+
