@@ -9,14 +9,28 @@
 #include <kallsyms.h>
 
 KPM_NAME("adfr40");
-KPM_VERSION("0.4.0");
+KPM_VERSION("0.5.0");
 KPM_LICENSE("GPL v2");
 KPM_AUTHOR("ChatGPT");
-KPM_DESCRIPTION("Deferred ADFR hook installation; preserve requests at or above 40Hz");
+KPM_DESCRIPTION("ADFR40 floor hook using module-aware kallsyms symbol enumeration");
 
 static void *adfr_target;
 static int hook_ready;
 static unsigned long last_lookup;
+static long last_hook_rc;
+static char last_event[32];
+
+static int adfr_find_symbol(void *data, const char *name,
+                            struct module *mod, unsigned long addr)
+{
+    unsigned long *found = (unsigned long *)data;
+
+    if (name && !strcmp(name, "dsi_panel_set_adfr") && addr) {
+        *found = addr;
+        return 1;
+    }
+    return 0;
+}
 
 static void adfr_before(hook_fargs3_t *fargs, void *udata)
 {
@@ -26,42 +40,61 @@ static void adfr_before(hook_fargs3_t *fargs, void *udata)
 
     if (mode == 2 && fps >= 1 && fps <= 39) {
         fargs->skip_origin = 1;
-        pr_info("adfr40: blocked low request mode=%u fps=%u\n", mode, fps);
+        pr_info("adfr40: blocked mode=%u fps=%u\n", mode, fps);
     }
+}
+
+static unsigned long adfr_resolve_target(void)
+{
+    unsigned long addr = 0;
+
+    /*
+     * kallsyms_lookup_name may not expose non-exported module symbols on
+     * every vendor kernel. Enumerating kallsyms includes module symbols.
+     */
+    if (kallsyms_on_each_symbol)
+        kallsyms_on_each_symbol(adfr_find_symbol, &addr);
+
+    if (!addr && kallsyms_lookup_name)
+        addr = kallsyms_lookup_name("dsi_panel_set_adfr");
+
+    return addr;
 }
 
 static int adfr_try_install(const char *reason)
 {
+    hook_err_t rc;
     unsigned long addr;
 
     if (hook_ready && adfr_target)
         return 1;
-    if (!kallsyms_lookup_name)
-        return 0;
 
-    addr = kallsyms_lookup_name("dsi_panel_set_adfr");
+    addr = adfr_resolve_target();
     last_lookup = addr;
     if (!addr) {
-        pr_info("adfr40: target not ready; retry later (%s)\n",
+        pr_info("adfr40: dsi_panel_set_adfr not found (%s)\n",
                 reason ? reason : "unknown");
         return 0;
     }
 
-    if (hook_wrap3((void *)addr, adfr_before, 0, 0)) {
-        pr_err("adfr40: hook_wrap3 failed at %px\n", (void *)addr);
+    rc = hook_wrap3((void *)addr, adfr_before, 0, 0);
+    last_hook_rc = (long)rc;
+    if (rc != HOOK_NO_ERR) {
+        pr_err("adfr40: hook failed rc=%ld target=%px\n",
+               last_hook_rc, (void *)addr);
         return -1;
     }
 
     adfr_target = (void *)addr;
     hook_ready = 1;
-    pr_info("adfr40: hook installed at %px (%s)\n", adfr_target,
-            reason ? reason : "unknown");
+    pr_info("adfr40: hook installed target=%px (%s)\n",
+            adfr_target, reason ? reason : "unknown");
     return 1;
 }
 
 static long adfr_init(const char *args, const char *event, void *__user reserved)
 {
-    pr_info("adfr40: loaded event=%s; deferred installation enabled\n",
+    pr_info("adfr40: v0.5.0 loaded event=%s\n",
             event ? event : "(null)");
     adfr_try_install("init");
     return 0;
@@ -69,6 +102,10 @@ static long adfr_init(const char *args, const char *event, void *__user reserved
 
 static long adfr_event(const char *event, const char *args, void *__user reserved)
 {
+    if (event) {
+        strlcpy(last_event, event, sizeof(last_event));
+        pr_info("adfr40: event=%s\n", event);
+    }
     if (!hook_ready)
         adfr_try_install(event ? event : "event");
     return 0;
@@ -76,15 +113,16 @@ static long adfr_event(const char *event, const char *args, void *__user reserve
 
 static long adfr_control0(const char *args, char *__user out_msg, int outlen)
 {
-    char msg[160];
+    char msg[192];
     int n;
 
     if (args && !strcmp(args, "retry"))
         adfr_try_install("manual-retry");
 
     n = snprintf(msg, sizeof(msg),
-                 "version=0.4.0\nhook_ready=%d\ntarget=%px\nlast_lookup=%lx\n",
-                 hook_ready, adfr_target, last_lookup);
+                 "version=0.5.0\nhook_ready=%d\ntarget=%px\nlast_lookup=%lx\nlast_hook_rc=%ld\nlast_event=%s\n",
+                 hook_ready, adfr_target, last_lookup, last_hook_rc,
+                 last_event[0] ? last_event : "(none)");
     if (n < 0 || outlen <= 0)
         return -1;
     if (n >= outlen)
@@ -99,7 +137,7 @@ static long adfr_exit(void *__user reserved)
         hook_unwrap(adfr_target, adfr_before, 0);
     adfr_target = 0;
     hook_ready = 0;
-    pr_info("adfr40: unloaded\n");
+    pr_info("adfr40: v0.5.0 unloaded\n");
     return 0;
 }
 
